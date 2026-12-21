@@ -1,4 +1,4 @@
-/* Portfolio interactivity: Theme, EN/TR i18n, Filters, Lightbox, Live GitHub Release Sync */
+/* Portfolio interactivity: Theme, EN/TR i18n, Filters, Enhanced Lightbox, Live GitHub Release Sync */
 (function () {
   'use strict';
 
@@ -7,7 +7,7 @@
   const GH_CACHE_PREFIX = 'zafer_gh_rel_';
   const GH_CACHE_TTL_MS = 15 * 60 * 1000;
 
-  // 1. Theme
+  // 1. Theme (Default Dark, respects saved preference or OS)
   function getPreferredTheme() {
     const saved = localStorage.getItem(THEME_KEY);
     if (saved === 'light' || saved === 'dark') return saved;
@@ -42,10 +42,10 @@
     }
   }
 
-  // 3. Category filter (Home page)
+  // 3. Category filter (Home page — filters both featured & compact grids)
   function initFilters() {
     const buttons = document.querySelectorAll('.filter-btn[data-filter]');
-    const cards = document.querySelectorAll('#all-projects-grid .card[data-cat]');
+    const cards = document.querySelectorAll('[data-project-card][data-cat]');
     if (!buttons.length || !cards.length) return;
     buttons.forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -61,32 +61,58 @@
     });
   }
 
-  // 4. Accessible Screenshot Lightbox
+  // 4. Enhanced Lightbox with Next/Prev + Keyboard Navigation
   function initLightbox() {
-    const imgs = document.querySelectorAll('.shot-card img');
+    const imgs = Array.prototype.slice.call(document.querySelectorAll('.shot-card img'));
     if (!imgs.length) return;
+
+    let currentIdx = 0;
     const lb = document.createElement('div');
     lb.className = 'lightbox';
     lb.setAttribute('role', 'dialog');
     lb.setAttribute('aria-modal', 'true');
-    lb.setAttribute('aria-label', 'Image preview');
-    const lbImg = document.createElement('img');
-    lb.appendChild(lbImg);
+    lb.setAttribute('aria-label', 'Screenshot preview');
+    lb.innerHTML =
+      '<div class="lb-bar">' +
+        '<span class="lb-caption"></span>' +
+        '<div class="lb-controls">' +
+          '<button type="button" class="lb-btn lb-prev" aria-label="Previous image">&larr; Prev</button>' +
+          '<button type="button" class="lb-btn lb-next" aria-label="Next image">Next &rarr;</button>' +
+          '<button type="button" class="lb-btn lb-close" aria-label="Close preview">ESC &times;</button>' +
+        '</div>' +
+      '</div>' +
+      '<img src="" alt="">';
     document.body.appendChild(lb);
 
+    const lbImg = lb.querySelector('img');
+    const lbCap = lb.querySelector('.lb-caption');
+
+    function show(idx) {
+      currentIdx = (idx + imgs.length) % imgs.length;
+      const target = imgs[currentIdx];
+      lbImg.src = target.src;
+      lbImg.alt = target.alt;
+      lbCap.textContent = target.alt + ' (' + (currentIdx + 1) + ' / ' + imgs.length + ')';
+      lb.classList.add('open');
+    }
     function close() { lb.classList.remove('open'); }
-    lb.addEventListener('click', close);
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
-    imgs.forEach(function (img) {
-      img.addEventListener('click', function () {
-        lbImg.src = img.src;
-        lbImg.alt = img.alt;
-        lb.classList.add('open');
-      });
+
+    imgs.forEach(function (img, i) {
+      img.addEventListener('click', function () { show(i); });
+    });
+    lb.querySelector('.lb-close').addEventListener('click', close);
+    lb.querySelector('.lb-prev').addEventListener('click', function (e) { e.stopPropagation(); show(currentIdx - 1); });
+    lb.querySelector('.lb-next').addEventListener('click', function (e) { e.stopPropagation(); show(currentIdx + 1); });
+    lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+    document.addEventListener('keydown', function (e) {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') close();
+      if (e.key === 'ArrowLeft') show(currentIdx - 1);
+      if (e.key === 'ArrowRight') show(currentIdx + 1);
     });
   }
 
-  // 5. Progressive GitHub Release API Sync (graceful static fallback on offline / rate limit)
+  // 5. Progressive GitHub Release API Sync (graceful static fallback)
   function syncGitHubReleases() {
     const nodes = document.querySelectorAll('[data-gh-repo]');
     if (!nodes.length || typeof fetch !== 'function') return;
@@ -124,39 +150,30 @@
           } catch (_) {}
           applyReleaseData(repoMap[repo], tag, url);
         })
-        .catch(function () {
-          // Keep verified static fallback silently
-        });
+        .catch(function () {});
     });
   }
 
   function applyReleaseData(elements, tag, url) {
     elements.forEach(function (el) {
-      if (el.hasAttribute('data-gh-version')) {
-        el.textContent = tag;
-      }
-      if (el.hasAttribute('data-gh-release-link') && url) {
-        el.setAttribute('href', url);
-      }
+      if (el.hasAttribute('data-gh-version')) el.textContent = tag;
+      if (el.hasAttribute('data-gh-release-link') && url) el.setAttribute('href', url);
     });
   }
 
-  // Boot
   applyTheme(getPreferredTheme());
   applyLang(getPreferredLang());
 
   const themeBtn = document.getElementById('theme-toggle');
   if (themeBtn) {
     themeBtn.addEventListener('click', function () {
-      const cur = document.documentElement.getAttribute('data-theme');
-      applyTheme(cur === 'dark' ? 'light' : 'dark');
+      applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
     });
   }
   const langBtn = document.getElementById('lang-toggle');
   if (langBtn) {
     langBtn.addEventListener('click', function () {
-      const cur = document.documentElement.lang === 'tr' ? 'tr' : 'en';
-      applyLang(cur === 'tr' ? 'en' : 'tr');
+      applyLang(document.documentElement.lang === 'tr' ? 'en' : 'tr');
     });
   }
 

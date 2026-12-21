@@ -3,14 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Zafer Sezer Altun — IT Support, Systems &amp; .NET Tools Portfolio</title>
-  <meta name="description" content="Open-source Windows utilities, network diagnostics, and self-hosted server tools by Zafer Sezer Altun. IT Support, Network Troubleshooting, System Administration, and C# / .NET development.">
-  <meta property="og:title" content="Zafer Sezer Altun — IT Support, Systems &amp; .NET Tools Portfolio">
+  <title>Zafer Altun — IT Support, Networking &amp; Software Development</title>
+  <meta name="description" content="Zafer Sezer Altun — 10 MIT-licensed open-source Windows, networking, and server tools built in C# / .NET with 224 verified automated tests.">
+  <meta property="og:title" content="Zafer Altun — IT Support, Networking &amp; Software Development">
   <meta property="og:description" content="10 MIT-licensed open-source tools for Windows diagnostics, network troubleshooting, prepress QA, file safety, and self-hosted monitoring.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zaferaltun05.github.io/">
   <meta property="og:image" content="https://zaferaltun05.github.io/assets/screenshots/internet-evidence-dashboard-en-dark.png">
   <link rel="canonical" href="https://zaferaltun05.github.io/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -20,12 +23,13 @@
     <div class="container nav-inner">
       <a class="brand" href="index.html">
         <span class="brand-mark" aria-hidden="true">ZA</span>
-        <span>Zafer Sezer Altun</span>
+        <span>Zafer Altun</span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#featured" data-en="Featured (6)" data-tr="Öne Çıkanlar (6)">Featured (6)</a>
-        <a href="#all-projects" data-en="All Projects (10)" data-tr="Tüm Projeler (10)">All Projects (10)</a>
-        <a href="#about" data-en="About &amp; Approach" data-tr="Hakkımda &amp; Yaklaşım">About &amp; Approach</a>
+        <a href="#featured" data-en="01_FEATURED" data-tr="01_ÖNE_ÇIKANLAR">01_FEATURED</a>
+        <a href="#more-tools" data-en="02_MORE_TOOLS" data-tr="02_DİĞER_ARAÇLAR">02_MORE_TOOLS</a>
+        <a href="#skills" data-en="03_STACK" data-tr="03_YETENEKLER">03_STACK</a>
+        <a href="#contact" data-en="04_CONTACT" data-tr="04_İLETİŞİM">04_CONTACT</a>
       </nav>
       <div class="nav-controls">
         <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language">TR</button>
@@ -35,33 +39,56 @@
   </header>
 
   <main id="main">
-    <section class="hero">
+    <section class="hero-section">
       <div class="container">
-        <div class="hero-kicker" data-en="IT Support · Network Troubleshooting · System Administration · C# / .NET" data-tr="BT Destek · Ağ Sorun Giderme · Sistem Yönetimi · C# / .NET">IT Support · Network Troubleshooting · System Administration · C# / .NET</div>
-        <h1 data-en="Practical open-source tools for Windows troubleshooting, networks, and servers." data-tr="Windows sorun giderme, ağ teşhisi ve sunucu izleme için pratik açık kaynak araçlar.">Practical open-source tools for Windows troubleshooting, networks, and servers.</h1>
-        <p class="hero-lead" data-en="I'm Zafer Sezer Altun, a Computer Engineering graduate based in Istanbul building local-first diagnostic and automation utilities in C# / .NET. Open to IT support and junior systems roles in Istanbul." data-tr="Ben Zafer Sezer Altun. İstanbul'da yaşayan bir Bilgisayar Mühendisliği mezunuyum; C# / .NET ile yerel çalışan teşhis ve otomasyon araçları geliştiriyorum. İstanbul'da BT destek ve junior sistem yönetimi rollerine açığım.">I'm Zafer Sezer Altun, a Computer Engineering graduate based in Istanbul building local-first diagnostic and automation utilities in C# / .NET. Open to IT support and junior systems roles in Istanbul.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#featured" data-en="Explore Featured Projects" data-tr="Öne Çıkan Projeleri İncele">Explore Featured Projects</a>
-          <a class="btn" href="https://github.com/zaferaltun05" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn" href="https://www.linkedin.com/in/zafer-sezer-altun-28934417b/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn" href="mailto:zafer.s.altun@gmail.com" data-en="Email" data-tr="E-posta">Email</a>
-        </div>
-        <div class="facts-bar" aria-label="Verified portfolio metrics">
-          <div class="fact">
-            <span class="fact-val">10</span>
-            <span class="fact-lbl" data-en="Public MIT Repositories" data-tr="Açık Kaynak MIT Reposu">Public MIT Repositories</span>
+        <div class="hero-bento">
+          <div class="bento-tile hero-main">
+            <div>
+              <div class="status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-en="Istanbul, TR · Open to IT Support &amp; Junior Systems Roles" data-tr="İstanbul · BT Destek &amp; Junior Sistem Rollerine Açık">Istanbul, TR · Open to IT Support &amp; Junior Systems Roles</span>
+              </div>
+              <h1 class="hero-name">Zafer Altun</h1>
+              <p class="hero-role" data-en="IT Support · Networking · Software Development" data-tr="BT Destek · Ağ Sistemleri · Yazılım Geliştirme">IT Support · Networking · Software Development</p>
+              <p class="hero-lead" data-en="Computer Engineering graduate building local-first diagnostic, network troubleshooting, and automation utilities in C# / .NET. Every published tool ships with automated tests, CI, SHA-256 verification, and honest documentation." data-tr="C# / .NET ile yerel çalışan teşhis, ağ sorun giderme ve otomasyon araçları geliştiren Bilgisayar Mühendisliği mezunuyum. Yayınlanan her araç otomatik testler, CI, SHA-256 doğrulaması ve şeffaf dokümantasyon içerir.">Computer Engineering graduate building local-first diagnostic, network troubleshooting, and automation utilities in C# / .NET. Every published tool ships with automated tests, CI, SHA-256 verification, and honest documentation.</p>
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#featured" data-en="Explore 10 Projects &rarr;" data-tr="10 Projeyi İncele &rarr;">Explore 10 Projects &rarr;</a>
+              <a class="btn" href="https://github.com/zaferaltun05" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn" href="https://www.linkedin.com/in/zafer-sezer-altun-28934417b/" target="_blank" rel="noopener">LinkedIn</a>
+              <a class="btn" href="mailto:zafer.s.altun@gmail.com" data-en="Contact" data-tr="İletişim">Contact</a>
+            </div>
           </div>
-          <div class="fact">
-            <span class="fact-val">224 / 224</span>
-            <span class="fact-lbl" data-en="Verified Automated Tests" data-tr="Doğrulanmış Otomatik Test">Verified Automated Tests</span>
-          </div>
-          <div class="fact">
-            <span class="fact-val">0</span>
-            <span class="fact-lbl" data-en="Known NuGet Vulnerabilities" data-tr="Bilinen NuGet Güvenlik Açığı">Known NuGet Vulnerabilities</span>
-          </div>
-          <div class="fact">
-            <span class="fact-val">EN + TR</span>
-            <span class="fact-lbl" data-en="Bilingual UI &amp; Docs" data-tr="Çift Dilli Arayüz ve Doküman">Bilingual UI &amp; Docs</span>
+
+          <div class="hero-side">
+            <div class="bento-tile meta-tile">
+              <span class="tile-kicker">// SYSTEM_PROFILE</span>
+              <div class="spec-list">
+                <div class="spec-row"><span class="spec-k">&gt; NAME</span><span class="spec-v">Zafer Sezer Altun</span></div>
+                <div class="spec-row"><span class="spec-k">&gt; FOCUS</span><span class="spec-v">Windows · Linux · .NET</span></div>
+                <div class="spec-row"><span class="spec-k">&gt; EDUCATION</span><span class="spec-v" data-en="Computer Eng. (IBU)" data-tr="Bilgisayar Müh. (IBU)">Computer Eng. (IBU)</span></div>
+                <div class="spec-row"><span class="spec-k">&gt; LICENSE</span><span class="spec-v">MIT Open Source</span></div>
+              </div>
+            </div>
+
+            <div class="kpi-grid" aria-label="Verified repository metrics">
+              <div class="bento-tile kpi-card">
+                <span class="kpi-val accent">10</span>
+                <span class="kpi-lbl" data-en="Open-Source Repos" data-tr="Açık Kaynak Repo">Open-Source Repos</span>
+              </div>
+              <div class="bento-tile kpi-card">
+                <span class="kpi-val">224</span>
+                <span class="kpi-lbl" data-en="Passing Auto Tests" data-tr="Başarılı Otomatik Test">Passing Auto Tests</span>
+              </div>
+              <div class="bento-tile kpi-card">
+                <span class="kpi-val">0</span>
+                <span class="kpi-lbl" data-en="NuGet Vulnerabilities" data-tr="NuGet Güvenlik Açığı">NuGet Vulnerabilities</span>
+              </div>
+              <div class="bento-tile kpi-card">
+                <span class="kpi-val">EN / TR</span>
+                <span class="kpi-lbl" data-en="Bilingual UI &amp; Docs" data-tr="Çift Dilli Arayüz">Bilingual UI &amp; Docs</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -71,331 +98,160 @@
       <div class="container">
         <div class="sec-head">
           <div>
-            <h2 data-en="Featured Projects" data-tr="Öne Çıkan 6 Proje">Featured Projects</h2>
-            <p class="sec-sub" data-en="Six flagship tools selected for technical depth, safety architecture, and real troubleshooting utility." data-tr="Teknik derinlik, güvenlik mimarisi ve gerçek sorun giderme faydası açısından öne çıkan altı araç.">Six flagship tools selected for technical depth, safety architecture, and real troubleshooting utility.</p>
-          </div>
-        </div>
-        <div class="grid">
-        <article class="card" data-cat="networking">
-          <a class="card-thumb" href="projects/internet-evidence.html" aria-label="Internet Evidence details">
-            <img src="assets/screenshots/internet-evidence-dashboard-en-dark.png" alt="Internet Evidence application screenshot" loading="lazy" width="640" height="400">
-          </a>
-          <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/internet-evidence" data-gh-version>v1.0.0</span>
-              <span class="badge badge-ok" data-en="162 / 162 tests" data-tr="162 / 162 test">162 / 162 tests</span>
-            </div>
-            <h3><a href="projects/internet-evidence.html">Internet Evidence</a></h3>
-            <p class="card-desc" data-en="Continuous local internet outage detector and ISP dispute evidence logger with SQLite WAL storage and offline HTML/CSV/JSON reports." data-tr="SQLite WAL depolama ve çevrimdışı HTML/CSV/JSON raporlarla sürekli yerel internet kesintisi izleyici ve ISS itiraz kanıt kayıt aracı.">Continuous local internet outage detector and ISP dispute evidence logger with SQLite WAL storage and offline HTML/CSV/JSON reports.</p>
-            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">SQLite WAL</span><span class="tech-tag">xUnit + Node Test</span></div>
-            <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/internet-evidence.html" data-en="Details" data-tr="Detaylar">Details</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/internet-evidence" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/internet-evidence/releases/download/v1.0.0/InternetEvidence-1.0.0-win-x64.zip" data-gh-repo="zaferaltun05/internet-evidence" data-en="Download" data-tr="İndir">Download</a>
-            </div>
-          </div>
-        </article>
-        <article class="card" data-cat="prepress">
-          <a class="card-thumb" href="projects/print-ready.html" aria-label="PrintReady details">
-            <img src="assets/screenshots/print-ready-app-dark-en.png" alt="PrintReady application screenshot" loading="lazy" width="640" height="400">
-          </a>
-          <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/print-ready" data-gh-version>v1.3.0</span>
-              <span class="badge badge-ok" data-en="8 / 8 tests" data-tr="8 / 8 test">8 / 8 tests</span>
-            </div>
-            <h3><a href="projects/print-ready.html">PrintReady</a></h3>
-            <p class="card-desc" data-en="Print and DTF/sublimation image quality inspector: DPI, transparency, detached pixel islands, semi-transparent halo residue heatmap, and batch check." data-tr="Baskı ve DTF/süblimasyon görseli kalite kontrol aracı: DPI, şeffaflık, kopuk piksel adacıkları, yarı saydam kalıntı ısı haritası ve toplu kontrol.">Print and DTF/sublimation image quality inspector: DPI, transparency, detached pixel islands, semi-transparent halo residue heatmap, and batch check.</p>
-            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">GDI+ Pixel Analysis</span><span class="tech-tag">xUnit</span></div>
-            <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/print-ready.html" data-en="Details" data-tr="Detaylar">Details</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/print-ready" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/print-ready/releases/download/v1.3.0/PrintReady.exe" data-gh-repo="zaferaltun05/print-ready" data-en="Download" data-tr="İndir">Download</a>
-            </div>
-          </div>
-        </article>
-        <article class="card" data-cat="networking">
-          <a class="card-thumb" href="projects/netcheck.html" aria-label="NetCheck details">
-            <img src="assets/screenshots/netcheck-webui-dark-en.png" alt="NetCheck application screenshot" loading="lazy" width="640" height="400">
-          </a>
-          <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/netcheck" data-gh-version>v1.2.0</span>
-              <span class="badge badge-ok" data-en="20 / 20 tests" data-tr="20 / 20 test">20 / 20 tests</span>
-            </div>
-            <h3><a href="projects/netcheck.html">NetCheck</a></h3>
-            <p class="card-desc" data-en="Fast Windows CLI and local web dashboard for multi-target network diagnostics (DNS, ICMP, TCP, HTTP, hop latency) with false-positive outage isolation." data-tr="Çok hedefli DNS, ICMP, TCP, HTTP ve yönlendirici gecikme analizi ile yanlış kesinti teşhisini azaltan hızlı Windows CLI ve yerel web paneli.">Fast Windows CLI and local web dashboard for multi-target network diagnostics (DNS, ICMP, TCP, HTTP, hop latency) with false-positive outage isolation.</p>
-            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">CLI + Local TcpListener</span><span class="tech-tag">Zero Runtime NuGet</span><span class="tech-tag">xUnit</span></div>
-            <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/netcheck.html" data-en="Details" data-tr="Detaylar">Details</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/netcheck" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/netcheck/releases/download/v1.2.0/netcheck.exe" data-gh-repo="zaferaltun05/netcheck" data-en="Download" data-tr="İndir">Download</a>
-            </div>
-          </div>
-        </article>
-        <article class="card" data-cat="windows">
-          <a class="card-thumb" href="projects/file-pilot.html" aria-label="FilePilot details">
-            <img src="assets/screenshots/file-pilot-app-dark-en.png" alt="FilePilot application screenshot" loading="lazy" width="640" height="400">
-          </a>
-          <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/file-pilot" data-gh-version>v1.3.1</span>
-              <span class="badge badge-ok" data-en="7 / 7 tests" data-tr="7 / 7 test">7 / 7 tests</span>
-            </div>
-            <h3><a href="projects/file-pilot.html">FilePilot</a></h3>
-            <p class="card-desc" data-en="Rule-based local file organizer with mandatory preview-before-move, persistent pre-move journal, startup crash recovery, and verified batch undo." data-tr="Taşıma öncesi zorunlu önizleme, kalıcı işlem günlüğü, başlangıç çökme kurtarma ve doğrulanmış toplu geri alma sunan kural tabanlı dosya düzenleyici.">Rule-based local file organizer with mandatory preview-before-move, persistent pre-move journal, startup crash recovery, and verified batch undo.</p>
-            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">Persistent JSON Journal</span><span class="tech-tag">xUnit</span></div>
-            <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/file-pilot.html" data-en="Details" data-tr="Detaylar">Details</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/file-pilot" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/file-pilot/releases/download/v1.3.1/FilePilot.exe" data-gh-repo="zaferaltun05/file-pilot" data-en="Download" data-tr="İndir">Download</a>
-            </div>
-          </div>
-        </article>
-        <article class="card" data-cat="networking">
-          <a class="card-thumb" href="projects/server-deck.html" aria-label="ServerDeck details">
-            <img src="assets/screenshots/server-deck-app-dark-en.png" alt="ServerDeck application screenshot" loading="lazy" width="640" height="400">
-          </a>
-          <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/server-deck" data-gh-version>v1.2.0</span>
-              <span class="badge badge-ok" data-en="5 / 5 tests" data-tr="5 / 5 test">5 / 5 tests</span>
-            </div>
-            <h3><a href="projects/server-deck.html">ServerDeck</a></h3>
-            <p class="card-desc" data-en="Lightweight self-hosted server monitor with secure first-run admin setup, real-time CPU/RAM history charts, Windows and Linux collectors, and Docker/systemd deploy." data-tr="Güvenli ilk kurulum akışı, gerçek zamanlı CPU/RAM geçmiş grafikleri, Windows/Linux toplayıcıları ve Docker/systemd desteği sunan hafif sunucu paneli.">Lightweight self-hosted server monitor with secure first-run admin setup, real-time CPU/RAM history charts, Windows and Linux collectors, and Docker/systemd deploy.</p>
-            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">ASP.NET Core Minimal API</span><span class="tech-tag">Zero Runtime NuGet</span><span class="tech-tag">Docker + systemd</span></div>
-            <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/server-deck.html" data-en="Details" data-tr="Detaylar">Details</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/server-deck" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/server-deck/releases/download/v1.2.0/server-deck.exe" data-gh-repo="zaferaltun05/server-deck" data-en="Download" data-tr="İndir">Download</a>
-            </div>
-          </div>
-        </article>
-        <article class="card" data-cat="networking">
-          <a class="card-thumb" href="projects/helpdesk-kit.html" aria-label="HelpdeskKit details">
-            <img src="assets/screenshots/helpdesk-kit-app-dark-en.png" alt="HelpdeskKit application screenshot" loading="lazy" width="640" height="400">
-          </a>
-          <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/helpdesk-kit" data-gh-version>v1.2.0</span>
-              <span class="badge badge-ok" data-en="5 / 5 tests" data-tr="5 / 5 test">5 / 5 tests</span>
-            </div>
-            <h3><a href="projects/helpdesk-kit.html">HelpdeskKit</a></h3>
-            <p class="card-desc" data-en="All-in-one Windows IT support toolkit with privacy-redacted diagnostic ZIP bundle preview (IPv4/IPv6/secrets) and explicit admin confirmation gates." data-tr="IPv4/IPv6 ve gizli veri maskelemeli destek paketi ZIP önizlemesi ve açık yönetici onay kapıları sunan Windows BT destek araç kutusu.">All-in-one Windows IT support toolkit with privacy-redacted diagnostic ZIP bundle preview (IPv4/IPv6/secrets) and explicit admin confirmation gates.</p>
-            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">Privacy Redaction</span><span class="tech-tag">xUnit</span></div>
-            <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/helpdesk-kit.html" data-en="Details" data-tr="Detaylar">Details</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/helpdesk-kit" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/helpdesk-kit/releases/download/v1.2.0/HelpdeskKit.exe" data-gh-repo="zaferaltun05/helpdesk-kit" data-en="Download" data-tr="İndir">Download</a>
-            </div>
-          </div>
-        </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="all-projects">
-      <div class="container">
-        <div class="sec-head">
-          <div>
-            <h2 data-en="All 10 Open-Source Projects" data-tr="10 Açık Kaynak Projenin Tamamı">All 10 Open-Source Projects</h2>
-            <p class="sec-sub" data-en="Release tags automatically sync from the GitHub API when available, with static fallback." data-tr="Sürüm etiketleri erişilebildiğinde GitHub API üzerinden otomatik güncellenir; çevrimdışıyken statik verilerle sorunsuz çalışır.">Release tags automatically sync from the GitHub API when available, with static fallback.</p>
+            <span class="sec-eyebrow">// 01_FEATURED_WORK</span>
+            <h2 data-en="Featured 6 Projects" data-tr="Öne Çıkan 6 Proje">Featured 6 Projects</h2>
+            <p class="sec-sub" data-en="Flagship desktop, CLI, and self-hosted tools with real screenshots and live GitHub release tags." data-tr="Gerçek uygulama ekran görüntüleri ve canlı GitHub sürüm etiketleriyle öne çıkan altı proje.">Flagship desktop, CLI, and self-hosted tools with real screenshots and live GitHub release tags.</p>
           </div>
           <div class="filter-bar" role="group" aria-label="Filter projects by category">
             <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true" data-en="All (10)" data-tr="Tümü (10)">All (10)</button>
             <button class="filter-btn" type="button" data-filter="networking" aria-pressed="false" data-en="Networking &amp; IT (4)" data-tr="Ağ &amp; BT (4)">Networking &amp; IT (4)</button>
-            <button class="filter-btn" type="button" data-filter="windows" aria-pressed="false" data-en="Windows &amp; Storage (4)" data-tr="Windows &amp; Depolama (4)">Windows &amp; Storage (4)</button>
+            <button class="filter-btn" type="button" data-filter="windows" aria-pressed="false" data-en="Windows &amp; Storage (4)" data-tr="Windows (4)">Windows &amp; Storage (4)</button>
             <button class="filter-btn" type="button" data-filter="prepress" aria-pressed="false" data-en="Prepress &amp; Logs (2)" data-tr="Baskı &amp; Log (2)">Prepress &amp; Logs (2)</button>
           </div>
         </div>
-        <div class="grid" id="all-projects-grid">
-        <article class="card" data-cat="networking">
-          <a class="card-thumb" href="projects/internet-evidence.html" aria-label="Internet Evidence details">
-            <img src="assets/screenshots/internet-evidence-dashboard-en-dark.png" alt="Internet Evidence application screenshot" loading="lazy" width="640" height="400">
+
+        <div class="featured-bento">
+        <article class="bento-tile interactive feat-card" data-project-card data-cat="networking">
+          <a class="shot-stage" href="projects/internet-evidence.html" aria-label="Internet Evidence details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/internet-evidence-dashboard-en-dark.png" alt="Internet Evidence application screenshot" loading="lazy" width="720" height="450">
+            </div>
           </a>
           <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/internet-evidence" data-gh-version>v1.0.0</span>
-              <span class="badge badge-ok" data-en="162 / 162 tests" data-tr="162 / 162 test">162 / 162 tests</span>
+            <div class="card-top">
+              <span class="card-idx">01 // İNTERNET-EVİDENCE</span>
+              <div class="badges">
+                <span class="badge badge-ver" data-gh-repo="zaferaltun05/internet-evidence" data-gh-version>v1.0.0</span>
+                <span class="badge badge-ok" data-en="162 / 162 tests" data-tr="162 / 162 test">162 / 162 tests</span>
+              </div>
             </div>
-            <h3><a href="projects/internet-evidence.html">Internet Evidence</a></h3>
+            <h3 class="card-title"><a href="projects/internet-evidence.html">Internet Evidence</a></h3>
             <p class="card-desc" data-en="Continuous local internet outage detector and ISP dispute evidence logger with SQLite WAL storage and offline HTML/CSV/JSON reports." data-tr="SQLite WAL depolama ve çevrimdışı HTML/CSV/JSON raporlarla sürekli yerel internet kesintisi izleyici ve ISS itiraz kanıt kayıt aracı.">Continuous local internet outage detector and ISP dispute evidence logger with SQLite WAL storage and offline HTML/CSV/JSON reports.</p>
             <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">SQLite WAL</span><span class="tech-tag">xUnit + Node Test</span></div>
             <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/internet-evidence.html" data-en="Details" data-tr="Detaylar">Details</a>
+              <a class="btn btn-sm btn-primary" href="projects/internet-evidence.html" data-en="Case Study &rarr;" data-tr="İncele &rarr;">Case Study &rarr;</a>
               <a class="btn btn-sm" href="https://github.com/zaferaltun05/internet-evidence" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/internet-evidence/releases/download/v1.0.0/InternetEvidence-1.0.0-win-x64.zip" data-gh-repo="zaferaltun05/internet-evidence" data-en="Download" data-tr="İndir">Download</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/internet-evidence/releases/download/v1.0.0/InternetEvidence-1.0.0-win-x64.zip" data-en="Download" data-tr="İndir">Download</a>
             </div>
           </div>
         </article>
-        <article class="card" data-cat="prepress">
-          <a class="card-thumb" href="projects/print-ready.html" aria-label="PrintReady details">
-            <img src="assets/screenshots/print-ready-app-dark-en.png" alt="PrintReady application screenshot" loading="lazy" width="640" height="400">
+        <article class="bento-tile interactive feat-card" data-project-card data-cat="prepress">
+          <a class="shot-stage" href="projects/print-ready.html" aria-label="PrintReady details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/print-ready-app-dark-en.png" alt="PrintReady application screenshot" loading="lazy" width="720" height="450">
+            </div>
           </a>
           <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/print-ready" data-gh-version>v1.3.0</span>
-              <span class="badge badge-ok" data-en="8 / 8 tests" data-tr="8 / 8 test">8 / 8 tests</span>
+            <div class="card-top">
+              <span class="card-idx">02 // PRİNT-READY</span>
+              <div class="badges">
+                <span class="badge badge-ver" data-gh-repo="zaferaltun05/print-ready" data-gh-version>v1.3.0</span>
+                <span class="badge badge-ok" data-en="8 / 8 tests" data-tr="8 / 8 test">8 / 8 tests</span>
+              </div>
             </div>
-            <h3><a href="projects/print-ready.html">PrintReady</a></h3>
+            <h3 class="card-title"><a href="projects/print-ready.html">PrintReady</a></h3>
             <p class="card-desc" data-en="Print and DTF/sublimation image quality inspector: DPI, transparency, detached pixel islands, semi-transparent halo residue heatmap, and batch check." data-tr="Baskı ve DTF/süblimasyon görseli kalite kontrol aracı: DPI, şeffaflık, kopuk piksel adacıkları, yarı saydam kalıntı ısı haritası ve toplu kontrol.">Print and DTF/sublimation image quality inspector: DPI, transparency, detached pixel islands, semi-transparent halo residue heatmap, and batch check.</p>
-            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">GDI+ Pixel Analysis</span><span class="tech-tag">xUnit</span></div>
+            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">Pixel Island Engine</span><span class="tech-tag">xUnit</span></div>
             <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/print-ready.html" data-en="Details" data-tr="Detaylar">Details</a>
+              <a class="btn btn-sm btn-primary" href="projects/print-ready.html" data-en="Case Study &rarr;" data-tr="İncele &rarr;">Case Study &rarr;</a>
               <a class="btn btn-sm" href="https://github.com/zaferaltun05/print-ready" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/print-ready/releases/download/v1.3.0/PrintReady.exe" data-gh-repo="zaferaltun05/print-ready" data-en="Download" data-tr="İndir">Download</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/print-ready/releases/download/v1.3.0/PrintReady.exe" data-en="Download" data-tr="İndir">Download</a>
             </div>
           </div>
         </article>
-        <article class="card" data-cat="networking">
-          <a class="card-thumb" href="projects/netcheck.html" aria-label="NetCheck details">
-            <img src="assets/screenshots/netcheck-webui-dark-en.png" alt="NetCheck application screenshot" loading="lazy" width="640" height="400">
+        <article class="bento-tile interactive feat-card" data-project-card data-cat="networking">
+          <a class="shot-stage" href="projects/netcheck.html" aria-label="NetCheck details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/netcheck-webui-dark-en.png" alt="NetCheck application screenshot" loading="lazy" width="720" height="450">
+            </div>
           </a>
           <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/netcheck" data-gh-version>v1.2.0</span>
-              <span class="badge badge-ok" data-en="20 / 20 tests" data-tr="20 / 20 test">20 / 20 tests</span>
+            <div class="card-top">
+              <span class="card-idx">03 // NETCHECK</span>
+              <div class="badges">
+                <span class="badge badge-ver" data-gh-repo="zaferaltun05/netcheck" data-gh-version>v1.2.0</span>
+                <span class="badge badge-ok" data-en="20 / 20 tests" data-tr="20 / 20 test">20 / 20 tests</span>
+              </div>
             </div>
-            <h3><a href="projects/netcheck.html">NetCheck</a></h3>
+            <h3 class="card-title"><a href="projects/netcheck.html">NetCheck</a></h3>
             <p class="card-desc" data-en="Fast Windows CLI and local web dashboard for multi-target network diagnostics (DNS, ICMP, TCP, HTTP, hop latency) with false-positive outage isolation." data-tr="Çok hedefli DNS, ICMP, TCP, HTTP ve yönlendirici gecikme analizi ile yanlış kesinti teşhisini azaltan hızlı Windows CLI ve yerel web paneli.">Fast Windows CLI and local web dashboard for multi-target network diagnostics (DNS, ICMP, TCP, HTTP, hop latency) with false-positive outage isolation.</p>
             <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">CLI + Local TcpListener</span><span class="tech-tag">Zero Runtime NuGet</span><span class="tech-tag">xUnit</span></div>
             <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/netcheck.html" data-en="Details" data-tr="Detaylar">Details</a>
+              <a class="btn btn-sm btn-primary" href="projects/netcheck.html" data-en="Case Study &rarr;" data-tr="İncele &rarr;">Case Study &rarr;</a>
               <a class="btn btn-sm" href="https://github.com/zaferaltun05/netcheck" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/netcheck/releases/download/v1.2.0/netcheck.exe" data-gh-repo="zaferaltun05/netcheck" data-en="Download" data-tr="İndir">Download</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/netcheck/releases/download/v1.2.0/netcheck.exe" data-en="Download" data-tr="İndir">Download</a>
             </div>
           </div>
         </article>
-        <article class="card" data-cat="windows">
-          <a class="card-thumb" href="projects/file-pilot.html" aria-label="FilePilot details">
-            <img src="assets/screenshots/file-pilot-app-dark-en.png" alt="FilePilot application screenshot" loading="lazy" width="640" height="400">
+        <article class="bento-tile interactive feat-card" data-project-card data-cat="windows">
+          <a class="shot-stage" href="projects/file-pilot.html" aria-label="FilePilot details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/file-pilot-app-dark-en.png" alt="FilePilot application screenshot" loading="lazy" width="720" height="450">
+            </div>
           </a>
           <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/file-pilot" data-gh-version>v1.3.1</span>
-              <span class="badge badge-ok" data-en="7 / 7 tests" data-tr="7 / 7 test">7 / 7 tests</span>
+            <div class="card-top">
+              <span class="card-idx">04 // FİLE-PİLOT</span>
+              <div class="badges">
+                <span class="badge badge-ver" data-gh-repo="zaferaltun05/file-pilot" data-gh-version>v1.3.1</span>
+                <span class="badge badge-ok" data-en="7 / 7 tests" data-tr="7 / 7 test">7 / 7 tests</span>
+              </div>
             </div>
-            <h3><a href="projects/file-pilot.html">FilePilot</a></h3>
+            <h3 class="card-title"><a href="projects/file-pilot.html">FilePilot</a></h3>
             <p class="card-desc" data-en="Rule-based local file organizer with mandatory preview-before-move, persistent pre-move journal, startup crash recovery, and verified batch undo." data-tr="Taşıma öncesi zorunlu önizleme, kalıcı işlem günlüğü, başlangıç çökme kurtarma ve doğrulanmış toplu geri alma sunan kural tabanlı dosya düzenleyici.">Rule-based local file organizer with mandatory preview-before-move, persistent pre-move journal, startup crash recovery, and verified batch undo.</p>
-            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">Persistent JSON Journal</span><span class="tech-tag">xUnit</span></div>
+            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">Crash-Recovery Journal</span><span class="tech-tag">xUnit</span></div>
             <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/file-pilot.html" data-en="Details" data-tr="Detaylar">Details</a>
+              <a class="btn btn-sm btn-primary" href="projects/file-pilot.html" data-en="Case Study &rarr;" data-tr="İncele &rarr;">Case Study &rarr;</a>
               <a class="btn btn-sm" href="https://github.com/zaferaltun05/file-pilot" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/file-pilot/releases/download/v1.3.1/FilePilot.exe" data-gh-repo="zaferaltun05/file-pilot" data-en="Download" data-tr="İndir">Download</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/file-pilot/releases/download/v1.3.1/FilePilot.exe" data-en="Download" data-tr="İndir">Download</a>
             </div>
           </div>
         </article>
-        <article class="card" data-cat="networking">
-          <a class="card-thumb" href="projects/server-deck.html" aria-label="ServerDeck details">
-            <img src="assets/screenshots/server-deck-app-dark-en.png" alt="ServerDeck application screenshot" loading="lazy" width="640" height="400">
+        <article class="bento-tile interactive feat-card" data-project-card data-cat="networking">
+          <a class="shot-stage" href="projects/server-deck.html" aria-label="ServerDeck details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/server-deck-app-dark-en.png" alt="ServerDeck application screenshot" loading="lazy" width="720" height="450">
+            </div>
           </a>
           <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/server-deck" data-gh-version>v1.2.0</span>
-              <span class="badge badge-ok" data-en="5 / 5 tests" data-tr="5 / 5 test">5 / 5 tests</span>
+            <div class="card-top">
+              <span class="card-idx">05 // SERVER-DECK</span>
+              <div class="badges">
+                <span class="badge badge-ver" data-gh-repo="zaferaltun05/server-deck" data-gh-version>v1.2.0</span>
+                <span class="badge badge-ok" data-en="5 / 5 tests" data-tr="5 / 5 test">5 / 5 tests</span>
+              </div>
             </div>
-            <h3><a href="projects/server-deck.html">ServerDeck</a></h3>
+            <h3 class="card-title"><a href="projects/server-deck.html">ServerDeck</a></h3>
             <p class="card-desc" data-en="Lightweight self-hosted server monitor with secure first-run admin setup, real-time CPU/RAM history charts, Windows and Linux collectors, and Docker/systemd deploy." data-tr="Güvenli ilk kurulum akışı, gerçek zamanlı CPU/RAM geçmiş grafikleri, Windows/Linux toplayıcıları ve Docker/systemd desteği sunan hafif sunucu paneli.">Lightweight self-hosted server monitor with secure first-run admin setup, real-time CPU/RAM history charts, Windows and Linux collectors, and Docker/systemd deploy.</p>
-            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">ASP.NET Core Minimal API</span><span class="tech-tag">Zero Runtime NuGet</span><span class="tech-tag">Docker + systemd</span></div>
+            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">ASP.NET Core</span><span class="tech-tag">Zero Runtime NuGet</span><span class="tech-tag">Docker + systemd</span></div>
             <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/server-deck.html" data-en="Details" data-tr="Detaylar">Details</a>
+              <a class="btn btn-sm btn-primary" href="projects/server-deck.html" data-en="Case Study &rarr;" data-tr="İncele &rarr;">Case Study &rarr;</a>
               <a class="btn btn-sm" href="https://github.com/zaferaltun05/server-deck" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/server-deck/releases/download/v1.2.0/server-deck.exe" data-gh-repo="zaferaltun05/server-deck" data-en="Download" data-tr="İndir">Download</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/server-deck/releases/download/v1.2.0/server-deck.exe" data-en="Download" data-tr="İndir">Download</a>
             </div>
           </div>
         </article>
-        <article class="card" data-cat="networking">
-          <a class="card-thumb" href="projects/helpdesk-kit.html" aria-label="HelpdeskKit details">
-            <img src="assets/screenshots/helpdesk-kit-app-dark-en.png" alt="HelpdeskKit application screenshot" loading="lazy" width="640" height="400">
+        <article class="bento-tile interactive feat-card" data-project-card data-cat="networking">
+          <a class="shot-stage" href="projects/helpdesk-kit.html" aria-label="HelpdeskKit details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/helpdesk-kit-app-dark-en.png" alt="HelpdeskKit application screenshot" loading="lazy" width="720" height="450">
+            </div>
           </a>
           <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/helpdesk-kit" data-gh-version>v1.2.0</span>
-              <span class="badge badge-ok" data-en="5 / 5 tests" data-tr="5 / 5 test">5 / 5 tests</span>
+            <div class="card-top">
+              <span class="card-idx">06 // HELPDESK-KİT</span>
+              <div class="badges">
+                <span class="badge badge-ver" data-gh-repo="zaferaltun05/helpdesk-kit" data-gh-version>v1.2.0</span>
+                <span class="badge badge-ok" data-en="5 / 5 tests" data-tr="5 / 5 test">5 / 5 tests</span>
+              </div>
             </div>
-            <h3><a href="projects/helpdesk-kit.html">HelpdeskKit</a></h3>
+            <h3 class="card-title"><a href="projects/helpdesk-kit.html">HelpdeskKit</a></h3>
             <p class="card-desc" data-en="All-in-one Windows IT support toolkit with privacy-redacted diagnostic ZIP bundle preview (IPv4/IPv6/secrets) and explicit admin confirmation gates." data-tr="IPv4/IPv6 ve gizli veri maskelemeli destek paketi ZIP önizlemesi ve açık yönetici onay kapıları sunan Windows BT destek araç kutusu.">All-in-one Windows IT support toolkit with privacy-redacted diagnostic ZIP bundle preview (IPv4/IPv6/secrets) and explicit admin confirmation gates.</p>
             <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">Privacy Redaction</span><span class="tech-tag">xUnit</span></div>
             <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/helpdesk-kit.html" data-en="Details" data-tr="Detaylar">Details</a>
+              <a class="btn btn-sm btn-primary" href="projects/helpdesk-kit.html" data-en="Case Study &rarr;" data-tr="İncele &rarr;">Case Study &rarr;</a>
               <a class="btn btn-sm" href="https://github.com/zaferaltun05/helpdesk-kit" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/helpdesk-kit/releases/download/v1.2.0/HelpdeskKit.exe" data-gh-repo="zaferaltun05/helpdesk-kit" data-en="Download" data-tr="İndir">Download</a>
-            </div>
-          </div>
-        </article>
-        <article class="card" data-cat="windows">
-          <a class="card-thumb" href="projects/win-doctor.html" aria-label="WinDoctor details">
-            <img src="assets/screenshots/win-doctor-app-dark-en.png" alt="WinDoctor application screenshot" loading="lazy" width="640" height="400">
-          </a>
-          <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/win-doctor" data-gh-version>v1.3.0</span>
-              <span class="badge badge-ok" data-en="4 / 4 tests" data-tr="4 / 4 test">4 / 4 tests</span>
-            </div>
-            <h3><a href="projects/win-doctor.html">WinDoctor</a></h3>
-            <p class="card-desc" data-en="Evidence-based Windows 10/11 system health analyzer with explicit Unknown, Unavailable, and Permission Denied states and strictly read-only diagnostics." data-tr="Bilinmeyen, Erişilemeyen ve Yetki Engelli durumları açıkça ayıran, kanıta dayalı ve salt-okunur Windows 10/11 sistem sağlığı analiz aracı.">Evidence-based Windows 10/11 system health analyzer with explicit Unknown, Unavailable, and Permission Denied states and strictly read-only diagnostics.</p>
-            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">System.Management (WMI)</span><span class="tech-tag">xUnit</span></div>
-            <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/win-doctor.html" data-en="Details" data-tr="Detaylar">Details</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/win-doctor" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/win-doctor/releases/download/v1.3.0/WinDoctor.exe" data-gh-repo="zaferaltun05/win-doctor" data-en="Download" data-tr="İndir">Download</a>
-            </div>
-          </div>
-        </article>
-        <article class="card" data-cat="windows">
-          <a class="card-thumb" href="projects/disk-lens.html" aria-label="DiskLens details">
-            <img src="assets/screenshots/disk-lens-app-dark-en.png" alt="DiskLens application screenshot" loading="lazy" width="640" height="400">
-          </a>
-          <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/disk-lens" data-gh-version>v1.3.0</span>
-              <span class="badge badge-ok" data-en="3 / 3 tests" data-tr="3 / 3 test">3 / 3 tests</span>
-            </div>
-            <h3><a href="projects/disk-lens.html">DiskLens</a></h3>
-            <p class="card-desc" data-en="Local disk usage analyzer for Windows with live scanned file count and byte progress, responsive cancellation, access-denied reporting, and Recycle Bin delete." data-tr="Canlı taranan dosya/boyut ilerlemesi, hızlı iptal, erişim engeli raporlama ve güvenli Geri Dönüşüm Kutusu silme özellikli yerel disk analiz aracı.">Local disk usage analyzer for Windows with live scanned file count and byte progress, responsive cancellation, access-denied reporting, and Recycle Bin delete.</p>
-            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">Streaming Tree Scan</span><span class="tech-tag">xUnit</span></div>
-            <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/disk-lens.html" data-en="Details" data-tr="Detaylar">Details</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/disk-lens" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/disk-lens/releases/download/v1.3.0/DiskLens.exe" data-gh-repo="zaferaltun05/disk-lens" data-en="Download" data-tr="İndir">Download</a>
-            </div>
-          </div>
-        </article>
-        <article class="card" data-cat="windows">
-          <a class="card-thumb" href="projects/battery-scope.html" aria-label="BatteryScope details">
-            <img src="assets/screenshots/battery-scope-app-dark-en.png" alt="BatteryScope application screenshot" loading="lazy" width="640" height="400">
-          </a>
-          <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/battery-scope" data-gh-version>v1.2.0</span>
-              <span class="badge badge-ok" data-en="7 / 7 tests" data-tr="7 / 7 test">7 / 7 tests</span>
-            </div>
-            <h3><a href="projects/battery-scope.html">BatteryScope</a></h3>
-            <p class="card-desc" data-en="Laptop battery health, wear level, and capacity history analyzer with desktop/no-battery handling and explicit separation of measured vs. estimated values." data-tr="Bataryasız masaüstü uyumu ve gerçek ölçüm ile tahmini değer ayrımı sunan dizüstü batarya sağlığı, aşınma ve kapasite geçmişi analiz aracı.">Laptop battery health, wear level, and capacity history analyzer with desktop/no-battery handling and explicit separation of measured vs. estimated values.</p>
-            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">System.Management (WMI)</span><span class="tech-tag">xUnit</span></div>
-            <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/battery-scope.html" data-en="Details" data-tr="Detaylar">Details</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/battery-scope" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/battery-scope/releases/download/v1.2.0/BatteryScope.exe" data-gh-repo="zaferaltun05/battery-scope" data-en="Download" data-tr="İndir">Download</a>
-            </div>
-          </div>
-        </article>
-        <article class="card" data-cat="prepress">
-          <a class="card-thumb" href="projects/log-lens.html" aria-label="LogLens details">
-            <img src="assets/screenshots/log-lens-app-dark-en.png" alt="LogLens application screenshot" loading="lazy" width="640" height="400">
-          </a>
-          <div class="card-body">
-            <div class="card-meta">
-              <span class="badge badge-ver" data-gh-repo="zaferaltun05/log-lens" data-gh-version>v1.3.0</span>
-              <span class="badge badge-ok" data-en="3 / 3 tests" data-tr="3 / 3 test">3 / 3 tests</span>
-            </div>
-            <h3><a href="projects/log-lens.html">LogLens</a></h3>
-            <p class="card-desc" data-en="Streaming large-file log viewer for Windows with cursor-based filtered pagination, Live Tail, regex/level filtering, and unlimited streaming export." data-tr="Büyük log dosyalarını belleğe yüklemeden okuyan, imleç tabanlı filtreli sayfalama, canlı takip (Live Tail) ve sınırsız dışa aktarma sunan log görüntüleyici.">Streaming large-file log viewer for Windows with cursor-based filtered pagination, Live Tail, regex/level filtering, and unlimited streaming export.</p>
-            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">Streaming File Reader</span><span class="tech-tag">xUnit</span></div>
-            <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/log-lens.html" data-en="Details" data-tr="Detaylar">Details</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/log-lens" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/log-lens/releases/download/v1.3.0/LogLens.exe" data-gh-repo="zaferaltun05/log-lens" data-en="Download" data-tr="İndir">Download</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/helpdesk-kit/releases/download/v1.2.0/HelpdeskKit.exe" data-en="Download" data-tr="İndir">Download</a>
             </div>
           </div>
         </article>
@@ -403,41 +259,190 @@
       </div>
     </section>
 
-    <section class="section" id="about">
+    <section class="section" id="more-tools">
       <div class="container">
         <div class="sec-head">
           <div>
-            <h2 data-en="About &amp; Engineering Approach" data-tr="Hakkımda ve Geliştirme Yaklaşımı">About &amp; Engineering Approach</h2>
-            <p class="sec-sub" data-en="Background, technical focus, and transparent notes on how these projects were built and verified." data-tr="Eğitim geçmişi, teknik odak alanları ve projelerin nasıl geliştirilip doğrulandığına dair şeffaf notlar.">Background, technical focus, and transparent notes on how these projects were built and verified.</p>
+            <span class="sec-eyebrow">// 02_ADDITIONAL_UTILITIES</span>
+            <h2 data-en="More Open-Source Tools" data-tr="Diğer 4 Açık Kaynak Araç">More Open-Source Tools</h2>
+            <p class="sec-sub" data-en="Focused Windows utilities for system health, storage analysis, battery telemetry, and streaming log inspection." data-tr="Sistem sağlığı, disk analizi, batarya telemetrisi ve akış tabanlı log inceleme araçları.">Focused Windows utilities for system health, storage analysis, battery telemetry, and streaming log inspection.</p>
           </div>
         </div>
-        <div class="two-col">
-          <div class="panel">
-            <h3 data-en="Background &amp; Focus Areas" data-tr="Geçmiş ve Odak Alanları">Background &amp; Focus Areas</h3>
-            <ul>
-              <li data-en="Education: Computer Engineering, International Balkan University (Skopje) — former president of IBU Esports." data-tr="Eğitim: Uluslararası Balkan Üniversitesi (Üsküp) Bilgisayar Mühendisliği — eski IBU Esports kulüp başkanı.">Education: Computer Engineering, International Balkan University (Skopje) — former president of IBU Esports.</li>
-              <li data-en="Coursework: Cisco Networking Academy — Introduction to Cisco Packet Tracer." data-tr="Eğitim İçeriği: Cisco Networking Academy — Introduction to Cisco Packet Tracer.">Coursework: Cisco Networking Academy — Introduction to Cisco Packet Tracer.</li>
-              <li data-en="Focus: IT Support, Network Troubleshooting, Windows &amp; Linux System Administration, Automation, and C# / .NET." data-tr="Odak: BT Destek, Ağ Sorun Giderme, Windows &amp; Linux Sistem Yönetimi, Otomasyon ve C# / .NET.">Focus: IT Support, Network Troubleshooting, Windows &amp; Linux System Administration, Automation, and C# / .NET.</li>
-              <li data-en="Additional Stack: Python, TypeScript, Docker, SQLite, Node.js, React, Next.js, PostgreSQL, Unity, Lua." data-tr="Ek Teknolojiler: Python, TypeScript, Docker, SQLite, Node.js, React, Next.js, PostgreSQL, Unity, Lua.">Additional Stack: Python, TypeScript, Docker, SQLite, Node.js, React, Next.js, PostgreSQL, Unity, Lua.</li>
+
+        <div class="compact-bento">
+        <article class="bento-tile interactive compact-card" data-project-card data-cat="windows">
+          <a class="shot-stage" href="projects/win-doctor.html" aria-label="WinDoctor details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/win-doctor-app-dark-en.png" alt="WinDoctor screenshot" loading="lazy" width="480" height="300">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-idx">07</span>
+              <div class="badges">
+                <span class="badge badge-ver" data-gh-repo="zaferaltun05/win-doctor" data-gh-version>v1.3.0</span>
+                <span class="badge badge-ok">4 / 4</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/win-doctor.html">WinDoctor</a></h3>
+            <p class="card-desc" data-en="Evidence-based Windows 10/11 system health analyzer with explicit Unknown, Unavailable, and Permission Denied states and strictly read-only diagnostics." data-tr="Bilinmeyen, Erişilemeyen ve Yetki Engelli durumları açıkça ayıran, kanıta dayalı ve salt-okunur Windows 10/11 sistem sağlığı analiz aracı.">Evidence-based Windows 10/11 system health analyzer with explicit Unknown, Unavailable, and Permission Denied states and strictly read-only diagnostics.</p>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/win-doctor.html" data-en="Details" data-tr="Detay">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/win-doctor" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/win-doctor/releases/download/v1.3.0/WinDoctor.exe" data-en="Get" data-tr="İndir">Get</a>
+            </div>
+          </div>
+        </article>
+        <article class="bento-tile interactive compact-card" data-project-card data-cat="windows">
+          <a class="shot-stage" href="projects/disk-lens.html" aria-label="DiskLens details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/disk-lens-app-dark-en.png" alt="DiskLens screenshot" loading="lazy" width="480" height="300">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-idx">08</span>
+              <div class="badges">
+                <span class="badge badge-ver" data-gh-repo="zaferaltun05/disk-lens" data-gh-version>v1.3.0</span>
+                <span class="badge badge-ok">3 / 3</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/disk-lens.html">DiskLens</a></h3>
+            <p class="card-desc" data-en="Local disk usage analyzer for Windows with live scanned file count and byte progress, responsive cancellation, access-denied reporting, and Recycle Bin delete." data-tr="Canlı taranan dosya/boyut ilerlemesi, hızlı iptal, erişim engeli raporlama ve güvenli Geri Dönüşüm Kutusu silme özellikli yerel disk analiz aracı.">Local disk usage analyzer for Windows with live scanned file count and byte progress, responsive cancellation, access-denied reporting, and Recycle Bin delete.</p>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/disk-lens.html" data-en="Details" data-tr="Detay">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/disk-lens" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/disk-lens/releases/download/v1.3.0/DiskLens.exe" data-en="Get" data-tr="İndir">Get</a>
+            </div>
+          </div>
+        </article>
+        <article class="bento-tile interactive compact-card" data-project-card data-cat="windows">
+          <a class="shot-stage" href="projects/battery-scope.html" aria-label="BatteryScope details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/battery-scope-app-dark-en.png" alt="BatteryScope screenshot" loading="lazy" width="480" height="300">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-idx">09</span>
+              <div class="badges">
+                <span class="badge badge-ver" data-gh-repo="zaferaltun05/battery-scope" data-gh-version>v1.2.0</span>
+                <span class="badge badge-ok">7 / 7</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/battery-scope.html">BatteryScope</a></h3>
+            <p class="card-desc" data-en="Laptop battery health, wear level, and capacity history analyzer with desktop/no-battery handling and explicit separation of measured vs. estimated values." data-tr="Bataryasız masaüstü uyumu ve gerçek ölçüm ile tahmini değer ayrımı sunan dizüstü batarya sağlığı, aşınma ve kapasite geçmişi analiz aracı.">Laptop battery health, wear level, and capacity history analyzer with desktop/no-battery handling and explicit separation of measured vs. estimated values.</p>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/battery-scope.html" data-en="Details" data-tr="Detay">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/battery-scope" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/battery-scope/releases/download/v1.2.0/BatteryScope.exe" data-en="Get" data-tr="İndir">Get</a>
+            </div>
+          </div>
+        </article>
+        <article class="bento-tile interactive compact-card" data-project-card data-cat="prepress">
+          <a class="shot-stage" href="projects/log-lens.html" aria-label="LogLens details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/log-lens-app-dark-en.png" alt="LogLens screenshot" loading="lazy" width="480" height="300">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-idx">10</span>
+              <div class="badges">
+                <span class="badge badge-ver" data-gh-repo="zaferaltun05/log-lens" data-gh-version>v1.3.0</span>
+                <span class="badge badge-ok">3 / 3</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/log-lens.html">LogLens</a></h3>
+            <p class="card-desc" data-en="Streaming large-file log viewer for Windows with cursor-based filtered pagination, Live Tail, regex/level filtering, and unlimited streaming export." data-tr="Büyük log dosyalarını belleğe yüklemeden okuyan, imleç tabanlı filtreli sayfalama, canlı takip (Live Tail) ve sınırsız dışa aktarma sunan log görüntüleyici.">Streaming large-file log viewer for Windows with cursor-based filtered pagination, Live Tail, regex/level filtering, and unlimited streaming export.</p>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/log-lens.html" data-en="Details" data-tr="Detay">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/log-lens" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/log-lens/releases/download/v1.3.0/LogLens.exe" data-en="Get" data-tr="İndir">Get</a>
+            </div>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="sec-eyebrow">// 03_SKILLS_AND_METHODOLOGY</span>
+            <h2 data-en="Capabilities, Stack &amp; Workflow" data-tr="Yetenekler, Teknoloji Yığını ve Süreç">Capabilities, Stack &amp; Workflow</h2>
+            <p class="sec-sub" data-en="Grounded in real tooling, automated verification, and transparent engineering notes." data-tr="Gerçek araçlar, otomatik doğrulama ve şeffaf mühendislik notlarına dayanır.">Grounded in real tooling, automated verification, and transparent engineering notes.</p>
+          </div>
+        </div>
+
+        <div class="skills-bento">
+          <div class="bento-tile skill-tile">
+            <span class="tile-kicker">// CORE_DOMAINS</span>
+            <h3 data-en="IT &amp; Systems Focus" data-tr="BT ve Sistem Odak Alanları">IT &amp; Systems Focus</h3>
+            <ul class="skill-list">
+              <li data-en="IT Support &amp; Windows 10/11 Troubleshooting" data-tr="BT Destek ve Windows 10/11 Sorun Giderme">IT Support &amp; Windows 10/11 Troubleshooting</li>
+              <li data-en="Network Diagnostics (DNS, ICMP, TCP, HTTP)" data-tr="Ağ Teşhisi (DNS, ICMP, TCP, HTTP)">Network Diagnostics (DNS, ICMP, TCP, HTTP)</li>
+              <li data-en="Windows &amp; Linux System Administration" data-tr="Windows ve Linux Sistem Yönetimi">Windows &amp; Linux System Administration</li>
+              <li data-en="Local-First Desktop &amp; CLI Automation" data-tr="Yerel Masaüstü ve CLI Otomasyonu">Local-First Desktop &amp; CLI Automation</li>
+              <li data-en="Cisco Networking Academy (Packet Tracer)" data-tr="Cisco Networking Academy (Packet Tracer)">Cisco Networking Academy (Packet Tracer)</li>
             </ul>
           </div>
-          <div class="panel">
-            <h3 data-en="AI-Assisted Engineering &amp; Verification" data-tr="Yapay Zekâ Destekli Geliştirme ve Doğrulama">AI-Assisted Engineering &amp; Verification</h3>
-            <p data-en="All 10 repositories were designed, implemented, tested, and audited through an AI-assisted engineering workflow combining human product direction, architecture decisions, and independent review with AI coding assistants." data-tr="10 projenin tamamı; insan ürün yönlendirmesi, mimari kararlar ve bağımsız denetim ile yapay zekâ kodlama asistanlarını birleştiren yapay zekâ destekli bir mühendislik süreciyle geliştirildi ve test edildi.">All 10 repositories were designed, implemented, tested, and audited through an AI-assisted engineering workflow combining human product direction, architecture decisions, and independent review with AI coding assistants.</p>
-            <p data-en="Every repository includes automated unit/regression tests, GitHub Actions CI, Dependabot, SHA-256 release checksums, and explicit documentation of tests that could not be executed in the local build environment (such as 24-hour soak runs, physical multi-OEM laptop batteries, or live Linux hosts)." data-tr="Her repoda otomatik birim/regresyon testleri, GitHub Actions CI, Dependabot, SHA-256 sürüm doğrulaması ve yerel ortamda yapılamayan testlerin (24 saatlik kararlılık, çoklu-OEM fiziksel laptop bataryası veya canlı Linux sunucu gibi) açık dokümantasyonu bulunur.">Every repository includes automated unit/regression tests, GitHub Actions CI, Dependabot, SHA-256 release checksums, and explicit documentation of tests that could not be executed in the local build environment (such as 24-hour soak runs, physical multi-OEM laptop batteries, or live Linux hosts).</p>
+
+          <div class="bento-tile skill-tile">
+            <span class="tile-kicker">// TECH_STACK</span>
+            <h3 data-en="Technologies &amp; Tooling" data-tr="Teknolojiler ve Araçlar">Technologies &amp; Tooling</h3>
+            <div class="stack-pills">
+              <span class="stack-pill">C# / .NET 10</span>
+              <span class="stack-pill">WinForms + WebView2</span>
+              <span class="stack-pill">ASP.NET Core</span>
+              <span class="stack-pill">SQLite WAL</span>
+              <span class="stack-pill">WMI / PowerShell</span>
+              <span class="stack-pill">xUnit</span>
+              <span class="stack-pill">Docker &amp; systemd</span>
+              <span class="stack-pill">GitHub Actions</span>
+              <span class="stack-pill">Python</span>
+              <span class="stack-pill">TypeScript</span>
+              <span class="stack-pill">Node.js</span>
+              <span class="stack-pill">PostgreSQL</span>
+              <span class="stack-pill">React / Next.js</span>
+              <span class="stack-pill">Unity / Lua</span>
+            </div>
+          </div>
+
+          <div class="bento-tile skill-tile">
+            <span class="tile-kicker">// TRANSPARENCY</span>
+            <h3 data-en="AI-Assisted Development" data-tr="Yapay Zekâ Destekli Geliştirme">AI-Assisted Development</h3>
+            <p data-en="These 10 repositories were built through an AI-assisted engineering workflow combining human product direction, architecture decisions, and independent audit with AI coding assistants." data-tr="Bu 10 proje; insan ürün yönlendirmesi, mimari kararlar ve bağımsız denetim ile yapay zekâ kodlama asistanlarını birleştiren bir mühendislik süreciyle geliştirildi.">These 10 repositories were built through an AI-assisted engineering workflow combining human product direction, architecture decisions, and independent audit with AI coding assistants.</p>
+            <p data-en="Every repo includes automated tests, CI workflows, Dependabot, SHA-256 release verification, and explicit notes on environment-specific tests that were not run (such as 24-hour soak runs or physical multi-OEM laptop hardware)." data-tr="Her repoda otomatik testler, CI iş akışları, Dependabot, SHA-256 sürüm doğrulaması ve yerel ortamda çalıştırılamayan testlerin (24 saatlik kararlılık veya çoklu-OEM fiziksel laptop donanımı gibi) açık notları yer alır.">Every repo includes automated tests, CI workflows, Dependabot, SHA-256 release verification, and explicit notes on environment-specific tests that were not run (such as 24-hour soak runs or physical multi-OEM laptop hardware).</p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span data-en="© 2026 Zafer Sezer Altun · MIT Licensed Open-Source Portfolio" data-tr="© 2026 Zafer Sezer Altun · MIT Lisanslı Açık Kaynak Portföyü">© 2026 Zafer Sezer Altun · MIT Licensed Open-Source Portfolio</span>
-      <div class="footer-links">
-        <a href="https://github.com/zaferaltun05" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/zafer-sezer-altun-28934417b/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:zafer.s.altun@gmail.com">Email</a>
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="bento-tile footer-cta">
+        <div>
+          <span class="tile-kicker" style="margin-bottom:6px">// 04_GET_IN_TOUCH</span>
+          <h3 data-en="Open to IT Support &amp; Junior Systems Opportunities" data-tr="BT Destek ve Junior Sistem Yönetimi Fırsatlarına Açık">Open to IT Support &amp; Junior Systems Opportunities</h3>
+          <p data-en="Based in Istanbul · Computer Engineering graduate (International Balkan University, former president of IBU Esports)." data-tr="İstanbul · Bilgisayar Mühendisliği mezunu (Uluslararası Balkan Üniversitesi, eski IBU Esports başkanı).">Based in Istanbul · Computer Engineering graduate (International Balkan University, former president of IBU Esports).</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:zafer.s.altun@gmail.com" data-en="Email Zafer" data-tr="E-posta Gönder">Email Zafer</a>
+          <a class="btn" href="https://www.linkedin.com/in/zafer-sezer-altun-28934417b/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/zaferaltun05" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-en="&copy; 2026 Zafer Sezer Altun &middot; MIT Licensed Open-Source Portfolio" data-tr="&copy; 2026 Zafer Sezer Altun &middot; MIT Lisanslı Açık Kaynak Portföyü">&copy; 2026 Zafer Sezer Altun &middot; MIT Licensed Open-Source Portfolio</span>
+        <div class="footer-links">
+          <a href="https://github.com/zaferaltun05" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/zafer-sezer-altun-28934417b/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:zafer.s.altun@gmail.com">zafer.s.altun@gmail.com</a>
+        </div>
       </div>
     </div>
   </footer>

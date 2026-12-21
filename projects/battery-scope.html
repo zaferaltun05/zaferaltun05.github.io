@@ -3,15 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BatteryScope — Zafer Sezer Altun</title>
+  <title>BatteryScope (v1.2.0) — Zafer Altun</title>
   <meta name="description" content="Laptop battery health, wear level, and capacity history analyzer with desktop/no-battery handling and explicit separation of measured vs. estimated values.">
-  <meta property="og:title" content="BatteryScope (v1.2.0) — Open-Source Tool by Zafer Sezer Altun">
+  <meta property="og:title" content="BatteryScope (v1.2.0) — Open-Source Tool by Zafer Altun">
   <meta property="og:description" content="Laptop battery health, wear level, and capacity history analyzer with desktop/no-battery handling and explicit separation of measured vs. estimated values.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://zaferaltun05.github.io/projects/battery-scope.html">
   <meta property="og:image" content="https://zaferaltun05.github.io/assets/screenshots/battery-scope-app-dark-en.png">
   <link rel="canonical" href="https://zaferaltun05.github.io/projects/battery-scope.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
+  <style>:root, [data-theme="dark"] { --proj-accent: #22c55e; --proj-soft: rgba(34,197,94,0.18); }</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -20,12 +24,12 @@
     <div class="container nav-inner">
       <a class="brand" href="../index.html">
         <span class="brand-mark" aria-hidden="true">ZA</span>
-        <span>Zafer Sezer Altun</span>
+        <span>Zafer Altun</span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="../index.html#featured" data-en="Featured (6)" data-tr="Öne Çıkanlar (6)">Featured (6)</a>
-        <a href="../index.html#all-projects" data-en="All Projects (10)" data-tr="Tüm Projeler (10)">All Projects (10)</a>
-        <a href="../index.html#about" data-en="About" data-tr="Hakkımda">About</a>
+        <a href="../index.html#featured" data-en="01_FEATURED" data-tr="01_ÖNE_ÇIKANLAR">01_FEATURED</a>
+        <a href="../index.html#more-tools" data-en="02_MORE_TOOLS" data-tr="02_DİĞER_ARAÇLAR">02_MORE_TOOLS</a>
+        <a href="../index.html#skills" data-en="03_STACK" data-tr="03_YETENEKLER">03_STACK</a>
       </nav>
       <div class="nav-controls">
         <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language">TR</button>
@@ -38,81 +42,97 @@
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
       <span aria-hidden="true">/</span>
-      <span>battery-scope</span>
+      <span>09 // battery-scope</span>
     </nav>
 
-    <section class="detail-hero">
-      <h1>BatteryScope</h1>
-      <div class="detail-badges">
-        <span class="badge badge-ver" data-gh-repo="zaferaltun05/battery-scope" data-gh-version>v1.2.0</span>
-        <span class="badge badge-ok" data-en="7 / 7 automated tests passing" data-tr="7 / 7 otomatik test başarılı">7 / 7 automated tests passing</span>
-        <span class="badge">MIT License</span>
-        <span class="badge">164 KB (Portable EXE)</span>
-      </div>
-      <p class="hero-lead" data-en="Laptop battery health, wear level, and capacity history analyzer with desktop/no-battery handling and explicit separation of measured vs. estimated values." data-tr="Bataryasız masaüstü uyumu ve gerçek ölçüm ile tahmini değer ayrımı sunan dizüstü batarya sağlığı, aşınma ve kapasite geçmişi analiz aracı.">Laptop battery health, wear level, and capacity history analyzer with desktop/no-battery handling and explicit separation of measured vs. estimated values.</p>
+    <section class="bento-tile detail-aura">
+      <span class="sec-eyebrow" style="color:var(--proj-accent)">// PROJECT_09 &middot; WİNDOWS</span>
+      <h1 class="detail-title">BatteryScope</h1>
+      <p class="detail-lead" data-en="Laptop battery health, wear level, and capacity history analyzer with desktop/no-battery handling and explicit separation of measured vs. estimated values." data-tr="Bataryasız masaüstü uyumu ve gerçek ölçüm ile tahmini değer ayrımı sunan dizüstü batarya sağlığı, aşınma ve kapasite geçmişi analiz aracı.">Laptop battery health, wear level, and capacity history analyzer with desktop/no-battery handling and explicit separation of measured vs. estimated values.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="https://github.com/zaferaltun05/battery-scope/releases/download/v1.2.0/BatteryScope.exe" data-en="Download BatteryScope.exe" data-tr="İndir: BatteryScope.exe">Download BatteryScope.exe</a>
-        <a class="btn" href="https://github.com/zaferaltun05/battery-scope/releases/tag/v1.2.0" data-gh-repo="zaferaltun05/battery-scope" data-gh-release-link target="_blank" rel="noopener" data-en="GitHub Release" data-tr="GitHub Sürümü">GitHub Release</a>
-        <a class="btn" href="https://github.com/zaferaltun05/battery-scope" target="_blank" rel="noopener" data-en="Source Code" data-tr="Kaynak Kod">Source Code</a>
+        <a class="btn btn-proj" href="https://github.com/zaferaltun05/battery-scope/releases/download/v1.2.0/BatteryScope.exe" data-en="Download BatteryScope.exe" data-tr="İndir: BatteryScope.exe">Download BatteryScope.exe</a>
+        <a class="btn" href="https://github.com/zaferaltun05/battery-scope" target="_blank" rel="noopener" data-en="GitHub Source" data-tr="GitHub Kaynak">GitHub Source</a>
+        <a class="btn" href="https://github.com/zaferaltun05/battery-scope/releases/tag/v1.2.0" data-gh-repo="zaferaltun05/battery-scope" data-gh-release-link target="_blank" rel="noopener" data-en="Release Notes" data-tr="Sürüm Notları">Release Notes</a>
         <a class="btn" href="https://github.com/zaferaltun05/battery-scope/releases/download/v1.2.0/SHA256SUMS.txt">SHA256SUMS.txt</a>
       </div>
+
+      <div class="detail-specs">
+        <div class="dspec"><span class="dspec-k" data-en="Version" data-tr="Sürüm">Version</span><span class="dspec-v" data-gh-repo="zaferaltun05/battery-scope" data-gh-version>v1.2.0</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Platform" data-tr="Platform">Platform</span><span class="dspec-v">Windows 10/11 x64</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Automated Tests" data-tr="Otomatik Test">Automated Tests</span><span class="dspec-v" style="color:var(--ok)">7 / 7 Pass</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="License" data-tr="Lisans">License</span><span class="dspec-v">MIT</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Package" data-tr="Paket">Package</span><span class="dspec-v">164 KB EXE</span></div>
+      </div>
     </section>
 
-    <section class="section">
+    <section class="section" style="padding-top:16px">
       <div class="sec-head">
         <div>
-          <h2 data-en="Real Application Screenshots" data-tr="Gerçek Uygulama Ekran Görüntüleri">Real Application Screenshots</h2>
-          <p class="sec-sub" data-en="Captured directly from the compiled Windows application (click any image to zoom)." data-tr="Derlenmiş Windows uygulamasından doğrudan yakalanmıştır (büyütmek için görsele tıklayın).">Captured directly from the compiled Windows application (click any image to zoom).</p>
+          <span class="sec-eyebrow" style="color:var(--proj-accent)">// REAL_SCREENSHOTS</span>
+          <h2 data-en="Application Preview" data-tr="Uygulama Ekran Görüntüleri">Application Preview</h2>
+          <p class="sec-sub" data-en="Captured from the compiled Windows build. Click any image for full-screen lightbox (arrow keys supported)." data-tr="Derlenmiş Windows uygulamasından yakalanmıştır. Tam ekran lightbox için görsele tıklayın (ok tuşları desteklenir).">Captured from the compiled Windows build. Click any image for full-screen lightbox (arrow keys supported).</p>
         </div>
       </div>
-      <div class="shot-grid">
-        <figure class="shot-card">
-          <img src="../assets/screenshots/battery-scope-app-dark-en.png" alt="BatteryScope Dark Theme English UI" width="800" height="500">
-          <figcaption><span data-en="Dark Theme (EN)" data-tr="Koyu Tema (EN)">Dark Theme (EN)</span><span>v1.2.0</span></figcaption>
+      <div class="detail-shots">
+        <figure class="bento-tile interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/battery-scope-app-dark-en.png" alt="BatteryScope — Dark Theme (EN)" width="960" height="600"></div></div>
+          <figcaption><span data-en="Dark Theme (EN)" data-tr="Koyu Tema (EN)">Dark Theme (EN)</span><span>v1.2.0 &middot; Click to zoom</span></figcaption>
         </figure>
-        <figure class="shot-card">
-          <img src="../assets/screenshots/battery-scope-app-light-tr.png" alt="BatteryScope Light Theme Turkish UI" width="800" height="500">
-          <figcaption><span data-en="Light Theme (TR)" data-tr="Açık Tema (TR)">Light Theme (TR)</span><span>v1.2.0</span></figcaption>
+        <figure class="bento-tile interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/battery-scope-app-light-tr.png" alt="BatteryScope — Light Theme (TR)" width="960" height="600"></div></div>
+          <figcaption><span data-en="Light Theme (TR)" data-tr="Açık Tema (TR)">Light Theme (TR)</span><span>v1.2.0 &middot; Click to zoom</span></figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="section">
-      <div class="two-col">
-        <div class="panel">
+    <section class="section" style="padding-top:12px">
+      <div class="detail-bento">
+        <div class="bento-tile panel-a">
+          <span class="tile-kicker">// PROBLEM_AND_ARCHITECTURE</span>
           <h3 data-en="Problem Solved" data-tr="Çözdüğü Sorun">Problem Solved</h3>
           <p data-en="Laptop battery utilities frequently crash on desktops without batteries or present rough runtime estimates as exact hardware sensor values." data-tr="Batarya araçları bataryasız masaüstü sistemlerde sıklıkla hata verir veya tahmini süreleri gerçek sensör ölçümü gibi sunar.">Laptop battery utilities frequently crash on desktops without batteries or present rough runtime estimates as exact hardware sensor values.</p>
-          <h3 style="margin-top:18px" data-en="Technology Stack" data-tr="Kullanılan Teknolojiler">Technology Stack</h3>
-          <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">System.Management (WMI)</span><span class="tech-tag">xUnit</span></div>
-          <h3 style="margin-top:18px" data-en="Runtime Requirements" data-tr="Çalışma Zamanı Gereksinimleri">Runtime Requirements</h3>
+          <h3 data-en="Technical Architecture" data-tr="Teknik Mimari">Technical Architecture</h3>
+          <p data-en="WMI battery telemetry reader with explicit null/absent-battery states, persistent local capacity snapshots, and clear measured-vs-estimated data flags." data-tr="Açık batarya-yok durumları, yerel kapasite geçmişi kayıtları ve gerçek ölçüm / tahmini değer ayrımı sunan WMI batarya telemetri okuyucusu.">WMI battery telemetry reader with explicit null/absent-battery states, persistent local capacity snapshots, and clear measured-vs-estimated data flags.</p>
+          <h3 data-en="Runtime Requirements" data-tr="Çalışma Zamanı">Runtime Requirements</h3>
           <p data-en="Portable Windows x64 EXE. Requires .NET 10 Desktop Runtime and Microsoft Edge WebView2 Runtime." data-tr="Taşınabilir Windows x64 EXE. .NET 10 Desktop Runtime ve Microsoft Edge WebView2 Runtime gerektirir.">Portable Windows x64 EXE. Requires .NET 10 Desktop Runtime and Microsoft Edge WebView2 Runtime.</p>
         </div>
-        <div class="panel">
-          <h3 data-en="Key Technical Capabilities" data-tr="Temel Teknik Özellikler">Key Technical Capabilities</h3>
+        <div class="bento-tile panel-b">
+          <span class="tile-kicker">// CAPABILITIES_AND_STACK</span>
+          <h3 data-en="Key Features" data-tr="Temel Özellikler">Key Features</h3>
           <ul>
               <li data-en="Graceful desktop/no-battery detection without errors or fake numbers" data-tr="Bataryasız masaüstü sistemlerde hatasız ve sahte verisiz çalışma">Graceful desktop/no-battery detection without errors or fake numbers</li>
               <li data-en="Explicit labeling separating measured WMI values from estimated metrics" data-tr="Gerçek WMI sensör ölçümlerini tahmini değerlerden açıkça ayıran etiketleme">Explicit labeling separating measured WMI values from estimated metrics</li>
               <li data-en="Historical health and full-charge capacity degradation tracking" data-tr="Geçmiş batarya sağlığı ve tam şarj kapasitesi değişim takibi">Historical health and full-charge capacity degradation tracking</li>
               <li data-en="Design capacity vs. full-charge wear calculation" data-tr="Tasarım kapasitesi ile güncel tam şarj aşınma hesaplaması">Design capacity vs. full-charge wear calculation</li>
           </ul>
+          <h3 style="margin-top:22px" data-en="Technologies Used" data-tr="Kullanılan Teknolojiler">Technologies Used</h3>
+          <div class="stack-pills"><span class="stack-pill">C# / .NET 10</span><span class="stack-pill">WinForms + WebView2</span><span class="stack-pill">WMI Telemetry</span><span class="stack-pill">xUnit</span></div>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" style="padding-top:8px">
       <div class="notice-box">
-        <strong data-en="Known Limitations &amp; Verification Scope: " data-tr="Bilinen Sınırlamalar ve Doğrulama Kapsamı: ">Known Limitations &amp; Verification Scope: </strong>
-        <span data-en="Live physical multi-OEM laptop WMI battery hardware testing was not performed on this desktop host; telemetry paths were verified via unit tests and desktop/no-battery execution. Release binaries are not Authenticode code-signed; verify downloads with SHA256SUMS.txt." data-tr="Çoklu-OEM fiziksel dizüstü batarya donanımı bu masaüstü bilgisayarda test edilmemiştir; telemetri yolları birim testleri ve bataryasız sistemde doğrulanmıştır. Sürüm dosyaları dijital olarak imzalanmamıştır; indirmeleri SHA256SUMS.txt ile doğrulayın.">Live physical multi-OEM laptop WMI battery hardware testing was not performed on this desktop host; telemetry paths were verified via unit tests and desktop/no-battery execution. Release binaries are not Authenticode code-signed; verify downloads with SHA256SUMS.txt.</span>
+        <strong data-en="Known Limitations &amp; Integrity: " data-tr="Bilinen Sınırlamalar ve Bütünlük: ">Known Limitations &amp; Integrity: </strong>
+        <span data-en="Live physical multi-OEM laptop WMI battery hardware testing was not performed on this desktop host; telemetry paths were verified via unit tests and desktop/no-battery execution. Release binaries are not Authenticode code-signed; verify downloads against SHA256SUMS.txt." data-tr="Çoklu-OEM fiziksel dizüstü batarya donanımı bu masaüstü bilgisayarda test edilmemiştir; telemetri yolları birim testleri ve bataryasız sistemde doğrulanmıştır. Sürüm dosyaları dijital olarak imzalanmamıştır; indirmeleri SHA256SUMS.txt ile doğrulayın.">Live physical multi-OEM laptop WMI battery hardware testing was not performed on this desktop host; telemetry paths were verified via unit tests and desktop/no-battery execution. Release binaries are not Authenticode code-signed; verify downloads against SHA256SUMS.txt.</span>
       </div>
+
+      <nav class="pager-nav" aria-label="Project navigation">
+        <a class="btn" href="disk-lens.html">&larr; DiskLens</a>
+        <a class="btn" href="../index.html" data-en="All 10 Projects" data-tr="Tüm 10 Proje">All 10 Projects</a>
+        <a class="btn" href="log-lens.html">LogLens &rarr;</a>
+      </nav>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <a href="../index.html" data-en="← Back to all 10 projects" data-tr="← Tüm 10 projeye dön">← Back to all 10 projects</a>
-      <div class="footer-links">
-        <a href="https://github.com/zaferaltun05/battery-scope" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/zafer-sezer-altun-28934417b/" target="_blank" rel="noopener">LinkedIn</a>
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Zafer Sezer Altun &middot; MIT License</span>
+        <div class="footer-links">
+          <a href="https://github.com/zaferaltun05/battery-scope" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/zafer-sezer-altun-28934417b/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
       </div>
     </div>
   </footer>
