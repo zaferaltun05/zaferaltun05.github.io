@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NetCheck — Zafer Sezer Altun</title>
+  <meta name="description" content="Fast Windows CLI and local web dashboard for multi-target network diagnostics (DNS, ICMP, TCP, HTTP, hop latency) with false-positive outage isolation.">
+  <meta property="og:title" content="NetCheck (v1.2.0) — Open-Source Tool by Zafer Sezer Altun">
+  <meta property="og:description" content="Fast Windows CLI and local web dashboard for multi-target network diagnostics (DNS, ICMP, TCP, HTTP, hop latency) with false-positive outage isolation.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://zaferaltun05.github.io/projects/netcheck.html">
+  <meta property="og:image" content="https://zaferaltun05.github.io/assets/screenshots/netcheck-webui-dark-en.png">
+  <link rel="canonical" href="https://zaferaltun05.github.io/projects/netcheck.html">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">ZA</span>
+        <span>Zafer Sezer Altun</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html#featured" data-en="Featured (6)" data-tr="Öne Çıkanlar (6)">Featured (6)</a>
+        <a href="../index.html#all-projects" data-en="All Projects (10)" data-tr="Tüm Projeler (10)">All Projects (10)</a>
+        <a href="../index.html#about" data-en="About" data-tr="Hakkımda">About</a>
+      </nav>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language">TR</button>
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-pressed="true" aria-label="Toggle color theme">LIGHT</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
+      <span aria-hidden="true">/</span>
+      <span>netcheck</span>
+    </nav>
+
+    <section class="detail-hero">
+      <h1>NetCheck</h1>
+      <div class="detail-badges">
+        <span class="badge badge-ver" data-gh-repo="zaferaltun05/netcheck" data-gh-version>v1.2.0</span>
+        <span class="badge badge-ok" data-en="20 / 20 automated tests passing" data-tr="20 / 20 otomatik test başarılı">20 / 20 automated tests passing</span>
+        <span class="badge">MIT License</span>
+        <span class="badge">169.5 KB (Portable CLI + Web UI)</span>
+      </div>
+      <p class="hero-lead" data-en="Fast Windows CLI and local web dashboard for multi-target network diagnostics (DNS, ICMP, TCP, HTTP, hop latency) with false-positive outage isolation." data-tr="Çok hedefli DNS, ICMP, TCP, HTTP ve yönlendirici gecikme analizi ile yanlış kesinti teşhisini azaltan hızlı Windows CLI ve yerel web paneli.">Fast Windows CLI and local web dashboard for multi-target network diagnostics (DNS, ICMP, TCP, HTTP, hop latency) with false-positive outage isolation.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/zaferaltun05/netcheck/releases/download/v1.2.0/netcheck.exe" data-en="Download netcheck.exe" data-tr="İndir: netcheck.exe">Download netcheck.exe</a>
+        <a class="btn" href="https://github.com/zaferaltun05/netcheck/releases/tag/v1.2.0" data-gh-repo="zaferaltun05/netcheck" data-gh-release-link target="_blank" rel="noopener" data-en="GitHub Release" data-tr="GitHub Sürümü">GitHub Release</a>
+        <a class="btn" href="https://github.com/zaferaltun05/netcheck" target="_blank" rel="noopener" data-en="Source Code" data-tr="Kaynak Kod">Source Code</a>
+        <a class="btn" href="https://github.com/zaferaltun05/netcheck/releases/download/v1.2.0/SHA256SUMS.txt">SHA256SUMS.txt</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head">
+        <div>
+          <h2 data-en="Real Application Screenshots" data-tr="Gerçek Uygulama Ekran Görüntüleri">Real Application Screenshots</h2>
+          <p class="sec-sub" data-en="Captured directly from the compiled Windows application (click any image to zoom)." data-tr="Derlenmiş Windows uygulamasından doğrudan yakalanmıştır (büyütmek için görsele tıklayın).">Captured directly from the compiled Windows application (click any image to zoom).</p>
+        </div>
+      </div>
+      <div class="shot-grid">
+        <figure class="shot-card">
+          <img src="../assets/screenshots/netcheck-webui-dark-en.png" alt="NetCheck Dark Theme English UI" width="800" height="500">
+          <figcaption><span data-en="Dark Theme (EN)" data-tr="Koyu Tema (EN)">Dark Theme (EN)</span><span>v1.2.0</span></figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="../assets/screenshots/netcheck-webui-light-tr.png" alt="NetCheck Light Theme Turkish UI" width="800" height="500">
+          <figcaption><span data-en="Light Theme (TR)" data-tr="Açık Tema (TR)">Light Theme (TR)</span><span>v1.2.0</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="two-col">
+        <div class="panel">
+          <h3 data-en="Problem Solved" data-tr="Çözdüğü Sorun">Problem Solved</h3>
+          <p data-en="Basic ping tools cannot distinguish a single unreachable website from a DNS failure or full local internet outage." data-tr="Temel ping araçları tek bir erişilemeyen site ile DNS arızasını veya genel internet kesintisini birbirinden ayıramaz.">Basic ping tools cannot distinguish a single unreachable website from a DNS failure or full local internet outage.</p>
+          <h3 style="margin-top:18px" data-en="Technology Stack" data-tr="Kullanılan Teknolojiler">Technology Stack</h3>
+          <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">CLI + Local TcpListener</span><span class="tech-tag">Zero Runtime NuGet</span><span class="tech-tag">xUnit</span></div>
+          <h3 style="margin-top:18px" data-en="Runtime Requirements" data-tr="Çalışma Zamanı Gereksinimleri">Runtime Requirements</h3>
+          <p data-en="Portable Windows x64 executable. Requires .NET 10 Runtime." data-tr="Taşınabilir Windows x64 çalıştırılabilir dosya. .NET 10 Runtime gerektirir.">Portable Windows x64 executable. Requires .NET 10 Runtime.</p>
+        </div>
+        <div class="panel">
+          <h3 data-en="Key Technical Capabilities" data-tr="Temel Teknik Özellikler">Key Technical Capabilities</h3>
+          <ul>
+              <li data-en="Independent DNS, ICMP, TCP, and HTTP probe evaluation across multiple targets" data-tr="Çoklu hedeflerde bağımsız DNS, ICMP, TCP ve HTTP ölçüm değerlendirmesi">Independent DNS, ICMP, TCP, and HTTP probe evaluation across multiple targets</li>
+              <li data-en="Isolates single-target failures from general connectivity outages" data-tr="Tek hedef erişilemezliğini genel bağlantı kesintisinden ayırır">Isolates single-target failures from general connectivity outages</li>
+              <li data-en="Zero third-party runtime NuGet packages; ~86 ms cold CLI startup" data-tr="Sıfır üçüncü taraf runtime NuGet bağımlılığı; ~86 ms CLI açılışı">Zero third-party runtime NuGet packages; ~86 ms cold CLI startup</li>
+              <li data-en="Both CLI output and embedded local web dashboard with HTML report export" data-tr="Hem CLI çıktısı hem gömülü yerel web arayüzü ve HTML rapor dışa aktarma">Both CLI output and embedded local web dashboard with HTML report export</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="notice-box">
+        <strong data-en="Known Limitations &amp; Verification Scope: " data-tr="Bilinen Sınırlamalar ve Doğrulama Kapsamı: ">Known Limitations &amp; Verification Scope: </strong>
+        <span data-en="Unrestricted external internet traceroute and Path MTU probes were not executed in the offline audit sandbox. Release binaries are not Authenticode code-signed; verify downloads with SHA256SUMS.txt." data-tr="Kısıtsız dış internet traceroute ve Path MTU testleri çevrimdışı denetim ortamında çalıştırılmamıştır. Sürüm dosyaları dijital olarak imzalanmamıştır; indirmeleri SHA256SUMS.txt ile doğrulayın.">Unrestricted external internet traceroute and Path MTU probes were not executed in the offline audit sandbox. Release binaries are not Authenticode code-signed; verify downloads with SHA256SUMS.txt.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="../index.html" data-en="← Back to all 10 projects" data-tr="← Tüm 10 projeye dön">← Back to all 10 projects</a>
+      <div class="footer-links">
+        <a href="https://github.com/zaferaltun05/netcheck" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/zafer-sezer-altun-28934417b/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

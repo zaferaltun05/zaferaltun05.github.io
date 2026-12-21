@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LogLens — Zafer Sezer Altun</title>
+  <meta name="description" content="Streaming large-file log viewer for Windows with cursor-based filtered pagination, Live Tail, regex/level filtering, and unlimited streaming export.">
+  <meta property="og:title" content="LogLens (v1.3.0) — Open-Source Tool by Zafer Sezer Altun">
+  <meta property="og:description" content="Streaming large-file log viewer for Windows with cursor-based filtered pagination, Live Tail, regex/level filtering, and unlimited streaming export.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://zaferaltun05.github.io/projects/log-lens.html">
+  <meta property="og:image" content="https://zaferaltun05.github.io/assets/screenshots/log-lens-app-dark-en.png">
+  <link rel="canonical" href="https://zaferaltun05.github.io/projects/log-lens.html">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">ZA</span>
+        <span>Zafer Sezer Altun</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html#featured" data-en="Featured (6)" data-tr="Öne Çıkanlar (6)">Featured (6)</a>
+        <a href="../index.html#all-projects" data-en="All Projects (10)" data-tr="Tüm Projeler (10)">All Projects (10)</a>
+        <a href="../index.html#about" data-en="About" data-tr="Hakkımda">About</a>
+      </nav>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language">TR</button>
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-pressed="true" aria-label="Toggle color theme">LIGHT</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
+      <span aria-hidden="true">/</span>
+      <span>log-lens</span>
+    </nav>
+
+    <section class="detail-hero">
+      <h1>LogLens</h1>
+      <div class="detail-badges">
+        <span class="badge badge-ver" data-gh-repo="zaferaltun05/log-lens" data-gh-version>v1.3.0</span>
+        <span class="badge badge-ok" data-en="3 / 3 automated tests passing" data-tr="3 / 3 otomatik test başarılı">3 / 3 automated tests passing</span>
+        <span class="badge">MIT License</span>
+        <span class="badge">166 KB (Portable EXE)</span>
+      </div>
+      <p class="hero-lead" data-en="Streaming large-file log viewer for Windows with cursor-based filtered pagination, Live Tail, regex/level filtering, and unlimited streaming export." data-tr="Büyük log dosyalarını belleğe yüklemeden okuyan, imleç tabanlı filtreli sayfalama, canlı takip (Live Tail) ve sınırsız dışa aktarma sunan log görüntüleyici.">Streaming large-file log viewer for Windows with cursor-based filtered pagination, Live Tail, regex/level filtering, and unlimited streaming export.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/zaferaltun05/log-lens/releases/download/v1.3.0/LogLens.exe" data-en="Download LogLens.exe" data-tr="İndir: LogLens.exe">Download LogLens.exe</a>
+        <a class="btn" href="https://github.com/zaferaltun05/log-lens/releases/tag/v1.3.0" data-gh-repo="zaferaltun05/log-lens" data-gh-release-link target="_blank" rel="noopener" data-en="GitHub Release" data-tr="GitHub Sürümü">GitHub Release</a>
+        <a class="btn" href="https://github.com/zaferaltun05/log-lens" target="_blank" rel="noopener" data-en="Source Code" data-tr="Kaynak Kod">Source Code</a>
+        <a class="btn" href="https://github.com/zaferaltun05/log-lens/releases/download/v1.3.0/SHA256SUMS.txt">SHA256SUMS.txt</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head">
+        <div>
+          <h2 data-en="Real Application Screenshots" data-tr="Gerçek Uygulama Ekran Görüntüleri">Real Application Screenshots</h2>
+          <p class="sec-sub" data-en="Captured directly from the compiled Windows application (click any image to zoom)." data-tr="Derlenmiş Windows uygulamasından doğrudan yakalanmıştır (büyütmek için görsele tıklayın).">Captured directly from the compiled Windows application (click any image to zoom).</p>
+        </div>
+      </div>
+      <div class="shot-grid">
+        <figure class="shot-card">
+          <img src="../assets/screenshots/log-lens-app-dark-en.png" alt="LogLens Dark Theme English UI" width="800" height="500">
+          <figcaption><span data-en="Dark Theme (EN)" data-tr="Koyu Tema (EN)">Dark Theme (EN)</span><span>v1.3.0</span></figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="../assets/screenshots/log-lens-app-light-tr.png" alt="LogLens Light Theme Turkish UI" width="800" height="500">
+          <figcaption><span data-en="Light Theme (TR)" data-tr="Açık Tema (TR)">Light Theme (TR)</span><span>v1.3.0</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="two-col">
+        <div class="panel">
+          <h3 data-en="Problem Solved" data-tr="Çözdüğü Sorun">Problem Solved</h3>
+          <p data-en="Opening multi-hundred-megabyte server or application logs in standard text editors freezes memory and breaks filtered pagination." data-tr="Yüzlerce megabaytlık sunucu veya uygulama loglarını standart metin düzenleyicilerde açmak belleği doldurur ve filtreli sayfalamayı bozar.">Opening multi-hundred-megabyte server or application logs in standard text editors freezes memory and breaks filtered pagination.</p>
+          <h3 style="margin-top:18px" data-en="Technology Stack" data-tr="Kullanılan Teknolojiler">Technology Stack</h3>
+          <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">Streaming File Reader</span><span class="tech-tag">xUnit</span></div>
+          <h3 style="margin-top:18px" data-en="Runtime Requirements" data-tr="Çalışma Zamanı Gereksinimleri">Runtime Requirements</h3>
+          <p data-en="Portable Windows x64 EXE. Requires .NET 10 Desktop Runtime and Microsoft Edge WebView2 Runtime." data-tr="Taşınabilir Windows x64 EXE. .NET 10 Desktop Runtime ve Microsoft Edge WebView2 Runtime gerektirir.">Portable Windows x64 EXE. Requires .NET 10 Desktop Runtime and Microsoft Edge WebView2 Runtime.</p>
+        </div>
+        <div class="panel">
+          <h3 data-en="Key Technical Capabilities" data-tr="Temel Teknik Özellikler">Key Technical Capabilities</h3>
+          <ul>
+              <li data-en="Streaming reader processes large log files without loading them fully into RAM" data-tr="Büyük log dosyalarını tamamen RAM'e almadan işleyen akış tabanlı okuyucu">Streaming reader processes large log files without loading them fully into RAM</li>
+              <li data-en="Cursor-based filtered pagination with accurate previous-page history and file-switch reset" data-tr="Doğru önceki sayfa geçmişi ve dosya değişiminde sıfırlanan imleç tabanlı filtreli sayfalama">Cursor-based filtered pagination with accurate previous-page history and file-switch reset</li>
+              <li data-en="Live Tail starting cleanly from the current end-of-file line" data-tr="Güncel dosya sonundan doğru satır numarasıyla başlayan Live Tail">Live Tail starting cleanly from the current end-of-file line</li>
+              <li data-en="Unlimited streaming export for filtered matches (no 5,000-line cap)" data-tr="Filtrelenmiş eşleşmeler için sınırsız akış dışa aktarma (5000 satır sınırı yok)">Unlimited streaming export for filtered matches (no 5,000-line cap)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="notice-box">
+        <strong data-en="Known Limitations &amp; Verification Scope: " data-tr="Bilinen Sınırlamalar ve Doğrulama Kapsamı: ">Known Limitations &amp; Verification Scope: </strong>
+        <span data-en="Read-only log viewer; externally rotated/replaced log files require reopening. Release binaries are not Authenticode code-signed; verify downloads with SHA256SUMS.txt." data-tr="Salt-okunur log görüntüleyicidir; dışarıdan döndürülüp değiştirilen dosyalar yeniden açılmalıdır. Sürüm dosyaları dijital olarak imzalanmamıştır; indirmeleri SHA256SUMS.txt ile doğrulayın.">Read-only log viewer; externally rotated/replaced log files require reopening. Release binaries are not Authenticode code-signed; verify downloads with SHA256SUMS.txt.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="../index.html" data-en="← Back to all 10 projects" data-tr="← Tüm 10 projeye dön">← Back to all 10 projects</a>
+      <div class="footer-links">
+        <a href="https://github.com/zaferaltun05/log-lens" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/zafer-sezer-altun-28934417b/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>
