@@ -259,8 +259,17 @@ a:focus-visible, button:focus-visible {
 .footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
 
 @media (max-width: 640px) {
-  .hero { padding: 34px 0 26px; }
-  .section { padding: 34px 0; }
+  html, body { overflow-x: clip; max-width: 100%; }
+  .container { padding: 0 16px; }
+  .nav-inner { gap: 8px; flex-wrap: nowrap; }
+  .brand { font-size: 14.5px; min-width: 0; }
+  .hero { padding: 28px 0 24px; }
+  .hero-kicker { display: block; white-space: normal; font-size: 11.5px; line-height: 1.45; }
+  .facts-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .fact { padding: 10px 12px; min-width: 0; }
+  .fact-val { font-size: 16px; }
+  .section { padding: 32px 0; }
   .nav-links { display: none; }
   .grid { grid-template-columns: 1fr; }
+  .shot-grid { grid-template-columns: 1fr; }
 }
