@@ -564,3 +564,11 @@ a:focus-visible, button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+
+/* Lead project: picture beside the text, full width */
+.feat-card.lead { grid-column: 1 / -1; }
+.compact-bento.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (min-width: 901px) {
+  .feat-card.lead { display: grid; grid-template-columns: 1.5fr 1fr; align-items: center; }
+}
+@media (max-width: 900px) { .compact-bento.three { grid-template-columns: 1fr; } }
