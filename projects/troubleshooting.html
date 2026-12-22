@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Troubleshooting notes — Zafer Altun</title>
+  <meta name="description" content="Three real problems found and solved on a Windows PC: an unreliable connection, a firewall rule without effect and an unreadable error.">
+  <meta property="og:title" content="Troubleshooting notes — Zafer Altun">
+  <meta property="og:description" content="Three real problems found and solved on a Windows PC: an unreliable connection, a firewall rule without effect and an unreadable error.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://zaferaltun05.github.io/projects/troubleshooting.html">
+  <meta property="og:image" content="https://zaferaltun05.github.io/assets/screenshots/mihenk-checks-dark-en.png">
+  <link rel="canonical" href="https://zaferaltun05.github.io/projects/troubleshooting.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .case { padding: 28px 30px; margin-top: 16px; scroll-margin-top: 96px; }
+    .case h2 { margin: 0 0 18px; font-size: 24px; line-height: 1.25; letter-spacing: -.01em; }
+    .case h3 { margin: 18px 0 6px; font-size: 15px; }
+    .case p, .case li { max-width: 72ch; color: var(--ink-secondary); font-size: 15px; line-height: 1.65; }
+    .case p { margin: 0; }
+    .case ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+    @media (max-width: 560px) { .case { padding: 22px 18px; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">ZA</span>
+        <span>Zafer Altun</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html#featured" data-en="01_FEATURED" data-tr="01_ÖNE_ÇIKANLAR">01_FEATURED</a>
+        <a href="../index.html#more-tools" data-en="02_INSIDE_MIHENK" data-tr="02_MİHENK">02_INSIDE_MIHENK</a>
+        <a href="../index.html#skills" data-en="03_STACK" data-tr="03_YETENEKLER">03_STACK</a>
+      </nav>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language">TR</button>
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-pressed="true" aria-label="Toggle color theme">LIGHT</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
+      <span aria-hidden="true">/</span>
+      <span data-en="Troubleshooting notes" data-tr="Sorun çözme notları">Troubleshooting notes</span>
+    </nav>
+
+    <section class="bento-tile detail-aura">
+      <h1 class="detail-title" data-en="Troubleshooting notes" data-tr="Sorun çözme notları">Troubleshooting notes</h1>
+      <p class="detail-lead" data-en="Three real problems from my own Windows PC, found while building Mihenk: what I saw, what I checked and what it turned out to be. I worked through them with an AI assistant." data-tr="Mihenk’i geliştirirken kendi Windows bilgisayarımda karşıma çıkan üç gerçek sorun: ne gördüm, neye baktım, ne çıktı. Bunları bir yapay zekâ asistanıyla birlikte çözdüm.">Three real problems from my own Windows PC, found while building Mihenk: what I saw, what I checked and what it turned out to be. I worked through them with an AI assistant.</p>
+    </section>
+
+    <article class="bento-tile case" id="unreliable-connection">
+      <h2 data-en="A site that is reachable and unreachable at the same time" data-tr="Hem açılan hem açılmayan site">A site that is reachable and unreachable at the same time</h2>
+      <h3 data-en="What I saw" data-tr="Ne gördüm">What I saw</h3>
+      <p data-en="The network test said google.com could not be reached, but the internet was working." data-tr="Ağ testi google.com için erişilemiyor diyordu, ama internet çalışıyordu.">The network test said google.com could not be reached, but the internet was working.</p>
+      <h3 data-en="What I checked" data-tr="Neye baktım">What I checked</h3>
+      <ol>
+        <li data-en="Repeated the same connection instead of trusting one attempt." data-tr="Tek denemeye güvenmek yerine aynı bağlantıyı tekrarladım.">Repeated the same connection instead of trusting one attempt.</li>
+        <li data-en="Tested IPv4 and IPv6 separately, 20 connections each, for google.com and four other addresses." data-tr="google.com ve dört başka adres için IPv4 ve IPv6 bağlantılarını ayrı ayrı, 20’şer kez denedim.">Tested IPv4 and IPv6 separately, 20 connections each, for google.com and four other addresses.</li>
+        <li data-en="google.com over IPv6: 16 of 20 worked. Over IPv4: 20 of 20. The other four worked every time." data-tr="google.com IPv6 üzerinden 20 denemenin 16’sında, IPv4 üzerinden 20’sinde de açıldı. Diğer dört adres her seferinde açıldı.">google.com over IPv6: 16 of 20 worked. Over IPv4: 20 of 20. The other four worked every time.</li>
+      </ol>
+      <h3 data-en="Result" data-tr="Sonuç">Result</h3>
+      <p data-en="Only one path to one site dropped connections. The test in Mihenk now tries again over IPv4 and shows a warning instead of an outage. I have not proven what drops them on that path." data-tr="Yalnızca bir sitenin tek bir yolu bağlantı düşürüyordu. Mihenk’teki test artık IPv4 üzerinden bir kez daha deniyor ve kesinti yerine uyarı gösteriyor. O yolda bağlantıyı neyin düşürdüğünü kanıtlamış değilim.">Only one path to one site dropped connections. The test in Mihenk now tries again over IPv4 and shows a warning instead of an outage. I have not proven what drops them on that path.</p>
+      <h3 data-en="What I take from it" data-tr="Ne öğrendim">What I take from it</h3>
+      <p data-en="One failed attempt is not an outage. Repeat it, then change one thing at a time." data-tr="Tek başarısız deneme kesinti demek değildir. Önce tekrarla, sonra her seferinde tek şeyi değiştir.">One failed attempt is not an outage. Repeat it, then change one thing at a time.</p>
+    </article>
+
+    <article class="bento-tile case" id="firewall-rule">
+      <h2 data-en="A firewall rule that blocked nothing" data-tr="Hiçbir şeyi engellemeyen güvenlik duvarı kuralı">A firewall rule that blocked nothing</h2>
+      <h3 data-en="What I saw" data-tr="Ne gördüm">What I saw</h3>
+      <p data-en="A rule to block a test program was added without an error, yet the program still went online." data-tr="Bir deneme programını engelleyen kural hatasız eklendi, ama program yine de internete çıkıyordu.">A rule to block a test program was added without an error, yet the program still went online.</p>
+      <h3 data-en="What I checked" data-tr="Neye baktım">What I checked</h3>
+      <ol>
+        <li data-en="Confirmed that the rule existed and was on." data-tr="Kuralın var ve açık olduğunu doğruladım.">Confirmed that the rule existed and was on.</li>
+        <li data-en="Looked at the firewall itself: it was off for private and public networks, so no rule had any effect." data-tr="Güvenlik duvarının kendisine baktım: özel ve ortak ağlarda kapalıydı, yani hiçbir kural işlemiyordu.">Looked at the firewall itself: it was off for private and public networks, so no rule had any effect.</li>
+        <li data-en="Turned it on and repeated the test with the rule on, off, on again and removed." data-tr="Duvarı açtım; testi kural açıkken, kapalıyken, yeniden açıkken ve silinmişken tekrarladım.">Turned it on and repeated the test with the rule on, off, on again and removed.</li>
+      </ol>
+      <h3 data-en="Result" data-tr="Sonuç">Result</h3>
+      <p data-en="The program was blocked exactly when the rule was on. All other rules were the same before and after. Mihenk now warns when the firewall is off." data-tr="Program tam olarak kural açıkken engellendi. Diğer bütün kurallar öncesinde ve sonrasında aynıydı. Mihenk artık güvenlik duvarı kapalıysa uyarıyor.">The program was blocked exactly when the rule was on. All other rules were the same before and after. Mihenk now warns when the firewall is off.</p>
+      <h3 data-en="What I take from it" data-tr="Ne öğrendim">What I take from it</h3>
+      <p data-en="A setting that was saved is not yet a setting that works. Test the effect." data-tr="Kaydedilen ayar, çalışan ayar demek değildir. Etkisini dene.">A setting that was saved is not yet a setting that works. Test the effect.</p>
+    </article>
+
+    <article class="bento-tile case" id="dns-cache">
+      <h2 data-en="An error message nobody could read" data-tr="Okunamayan hata mesajı">An error message nobody could read</h2>
+      <h3 data-en="What I saw" data-tr="Ne gördüm">What I saw</h3>
+      <p data-en="Clearing the DNS cache failed on Windows 11, and the Turkish error text came out garbled." data-tr="Windows 11’de DNS önbelleğini temizlemek başarısız oldu, Türkçe hata metni de bozuk çıktı.">Clearing the DNS cache failed on Windows 11, and the Turkish error text came out garbled.</p>
+      <h3 data-en="What I checked" data-tr="Neye baktım">What I checked</h3>
+      <ol>
+        <li data-en="Made the message readable: console tools write in an older character set than the rest of Windows." data-tr="Mesajı okunur hâle getirdim: komut satırı araçları, Windows’un geri kalanından daha eski bir karakter kümesiyle yazıyor.">Made the message readable: console tools write in an older character set than the rest of Windows.</li>
+        <li data-en="The readable text said that the action needs administrator rights." data-tr="Okunan metin, işlemin yönetici yetkisi istediğini söylüyordu.">The readable text said that the action needs administrator rights.</li>
+      </ol>
+      <h3 data-en="Result" data-tr="Sonuç">Result</h3>
+      <p data-en="Mihenk now asks for administrator rights for this one action only, and shows messages from Windows correctly." data-tr="Mihenk artık yalnızca bu işlem için yönetici yetkisi istiyor ve Windows’un mesajlarını doğru gösteriyor.">Mihenk now asks for administrator rights for this one action only, and shows messages from Windows correctly.</p>
+      <h3 data-en="What I take from it" data-tr="Ne öğrendim">What I take from it</h3>
+      <p data-en="Read the exact error before trying fixes. Here it already held the answer." data-tr="Çözüm denemeden önce hatayı tam olarak oku. Burada cevap zaten içindeydi.">Read the exact error before trying fixes. Here it already held the answer.</p>
+    </article>
+
+    <nav class="pager-nav" aria-label="Project navigation">
+      <a class="btn" href="mihenk.html">&larr; Mihenk</a>
+      <a class="btn" href="../index.html" data-en="All projects" data-tr="Tüm projeler">All projects</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Zafer Sezer Altun &middot; MIT License</span>
+        <div class="footer-links">
+          <a href="https://github.com/zaferaltun05/mihenk" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/zafer-sezer-altun-28934417b/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>
