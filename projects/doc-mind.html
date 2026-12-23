@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DocMind (v1.1.0) — Zafer Altun</title>
+  <meta name="description" content="Local research &amp; document search studio: incremental folder sync, Turkish-aware Boolean FTS5, exact page/section citations (p.N/§N) and Markdown digests.">
+  <meta property="og:title" content="DocMind (v1.1.0) — Open-Source Project by Zafer Altun">
+  <meta property="og:description" content="Local research &amp; document search studio: incremental folder sync, Turkish-aware Boolean FTS5, exact page/section citations (p.N/§N) and Markdown digests.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://zaferaltun05.github.io/projects/doc-mind.html">
+  <meta property="og:image" content="https://zaferaltun05.github.io/assets/screenshots/doc-mind/docmind-dark-en.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://zaferaltun05.github.io/projects/doc-mind.html">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    :root { --proj-accent: hsl(240, 62%, 34%); --proj-soft: hsla(240, 62%, 34%, 0.12); }
+    [data-theme="dark"] { --proj-accent: hsl(240, 74%, 64%); --proj-soft: hsla(240, 74%, 64%, 0.16); }
+    [data-theme="dark"] .btn-proj { color: #0a100d; font-weight: 700; }
+    [data-theme="dark"] .btn-proj:hover { color: #0a100d; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content" data-tr="İçeriğe geç">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">ZA</span>
+        <span>Zafer Altun</span>
+      </a>
+      <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html#featured" data-en="Featured" data-tr="Öne Çıkanlar">Featured</a>
+        <a href="../index.html#catalog" data-en="All Projects (21)" data-tr="Tüm Projeler (21)">All Projects (21)</a>
+        <a href="../index.html#inside-mihenk" data-en="Inside Mihenk" data-tr="Mihenk">Inside Mihenk</a>
+        <a href="../index.html#skills" data-en="Stack" data-tr="Yetenekler">Stack</a>
+        <a href="../index.html#contact" data-en="Contact" data-tr="İletişim">Contact</a>
+      </nav>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language">TR</button>
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-pressed="true" aria-label="Toggle color theme">Light</button>
+        <button id="menu-toggle" class="ctrl-btn menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu" data-en="Menu" data-tr="Menü">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
+      <span aria-hidden="true">/</span>
+      <a href="../index.html#catalog" data-en="Projects" data-tr="Projeler">Projects</a>
+      <span aria-hidden="true">/</span>
+      <span>doc-mind</span>
+    </nav>
+
+    <section class="surface detail-aura">
+      <span class="sec-eyebrow" style="color:var(--proj-accent)" data-en="AI &amp; Docs" data-tr="Yapay Zekâ ve Belgeler">AI &amp; Docs</span>
+      <h1 class="detail-title">DocMind</h1>
+      <p class="detail-lead" data-en="Local research &amp; document search studio: incremental folder sync, Turkish-aware Boolean FTS5, exact page/section citations (p.N/§N) and Markdown digests." data-tr="Yerel araştırma ve belge arama stüdyosu: artımlı klasör senkronu, Türkçe Boolean FTS5, sayfa/bölüm atıfları (p.N/§N) ve Markdown araştırma özeti.">Local research &amp; document search studio: incremental folder sync, Turkish-aware Boolean FTS5, exact page/section citations (p.N/§N) and Markdown digests.</p>
+      <div class="hero-actions">
+        <a class="btn btn-proj" href="https://github.com/zaferaltun05/doc-mind/releases/latest" target="_blank" rel="noopener" data-en="Download Latest Release" data-tr="Son Sürümü İndir">Download Latest Release</a>
+        <a class="btn" href="https://github.com/zaferaltun05/doc-mind" target="_blank" rel="noopener" data-en="GitHub Source" data-tr="GitHub Kaynak Kodu">GitHub Source</a>
+        <a class="btn" href="https://github.com/zaferaltun05/doc-mind/issues" target="_blank" rel="noopener" data-en="Report an Issue" data-tr="Sorun Bildir">Report an Issue</a>
+      </div>
+
+      <div class="detail-specs">
+        <div class="dspec"><span class="dspec-k" data-en="Version" data-tr="Sürüm">Version</span><span class="dspec-v">v1.1.0</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Platform" data-tr="Platform">Platform</span><span class="dspec-v">Python 3.11+ / Browser</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Verified Tests" data-tr="Doğrulanmış Test">Verified Tests</span><span class="dspec-v" style="color:var(--ok)" data-en="91 unit + 22 UI pass" data-tr="91 birim + 22 arayüz geçti">91 unit + 22 UI pass</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Repository" data-tr="Depo">Repository</span><span class="dspec-v">doc-mind</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="License" data-tr="Lisans">License</span><span class="dspec-v">MIT</span></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:16px">
+      <div class="sec-head">
+        <div>
+          <h2 data-en="Application Screenshots" data-tr="Uygulama Ekran Görüntüleri">Application Screenshots</h2>
+          <p class="sec-sub" data-en="Captured directly from the local build. Click any image for full-screen Lightbox preview (arrow keys and Esc supported)." data-tr="Doğrudan yerel derlemeden yakalanmıştır. Tam ekran Lightbox görünümü için görsele tıklayın (ok tuşları ve Esc desteklenir).">Captured directly from the local build. Click any image for full-screen Lightbox preview (arrow keys and Esc supported).</p>
+        </div>
+      </div>
+      <div class="detail-shots">
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/doc-mind/docmind-dark-en.png" alt="DocMind — Search with exact page citations" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Search with exact page citations" data-tr="Sayfa numaralı belge arama">Search with exact page citations</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/doc-mind/docmind-digest-en.png" alt="DocMind — Markdown research digest" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Markdown research digest" data-tr="Kaynaklı araştırma özeti">Markdown research digest</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/doc-mind/docmind-light-tr.png" alt="DocMind — Light theme (TR)" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Light theme (TR)" data-tr="Açık tema, Türkçe">Light theme (TR)</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:10px">
+      <div class="detail-bento">
+        <div class="surface panel-a">
+          <h3 data-en="Problem Solved" data-tr="Çözdüğü Sorun">Problem Solved</h3>
+          <p data-en="An answer without a verifiable page number forces you to search the original document all over again." data-tr="Doğrulanabilir sayfa numarası olmayan bir yanıt, özgün belgeyi baştan aramanızı gerektirir.">An answer without a verifiable page number forces you to search the original document all over again.</p>
+          <h3 data-en="Technical Architecture" data-tr="Teknik Mimari">Technical Architecture</h3>
+          <p data-en="A custom PDF reader decodes character maps and follows the real page tree so page 3 is genuinely page 3. SQLite FTS5 powers Turkish-folded Boolean search with optional citation-checked local Ollama answers." data-tr="Özel PDF okuyucu karakter haritalarını çözer ve gerçek sayfa ağacını izler. Türkçe duyarlı SQLite FTS5 Boolean arama yapar; isteğe bağlı yerel Ollama yanıtları atıf denetiminden geçer.">A custom PDF reader decodes character maps and follows the real page tree so page 3 is genuinely page 3. SQLite FTS5 powers Turkish-folded Boolean search with optional citation-checked local Ollama answers.</p>
+          <h3 data-en="Runtime Requirements" data-tr="Çalışma Zamanı Gereksinimleri">Runtime Requirements</h3>
+          <p data-en="Python 3.11 or newer and a current browser. Runs locally without cloud services." data-tr="Python 3.11 veya üstü ve güncel bir tarayıcı. Bulut servisi olmadan yerel çalışır.">Python 3.11 or newer and a current browser. Runs locally without cloud services.</p>
+        </div>
+        <div class="surface panel-b">
+          <h3 data-en="Key Features" data-tr="Temel Özellikler">Key Features</h3>
+          <ul>
+              <li data-en="Incremental folder sync; highlights and notes survive document edits and renames" data-tr="Artımlı klasör senkronu; alıntı ve notlar belge düzenleme/yeniden adlandırmada korunur">Incremental folder sync; highlights and notes survive document edits and renames</li>
+              <li data-en="Turkish-aware Boolean FTS5 search, Smart Collections and document diff" data-tr="Türkçe duyarlı Boolean FTS5 arama, Akıllı Koleksiyonlar ve belge diff">Turkish-aware Boolean FTS5 search, Smart Collections and document diff</li>
+              <li data-en="Exact page/section citations (p.N / §N) and numbered Markdown Research Digests" data-tr="Kesin sayfa/bölüm atıfları (p.N / §N) ve numaralı Markdown Araştırma Özeti">Exact page/section citations (p.N / §N) and numbered Markdown Research Digests</li>
+              <li data-en="Optional local Ollama Q&amp;A that refuses unsupported claims" data-tr="Parçalarla desteklenmeyen iddiaları işaretleyen isteğe bağlı yerel Ollama soru-cevap">Optional local Ollama Q&amp;A that refuses unsupported claims</li>
+          </ul>
+          <h3 style="margin-top:22px" data-en="Technologies Used" data-tr="Kullanılan Teknolojiler">Technologies Used</h3>
+          <div class="stack-pills"><span class="stack-pill">Python</span><span class="stack-pill">SQLite FTS5</span><span class="stack-pill">PDF Parser</span><span class="stack-pill">Optional Ollama</span></div>
+          <div class="test-cmd-box">
+            <strong data-en="Verified test runs: " data-tr="Doğrulanmış test çalıştırmaları: ">Verified test runs: </strong>python -m pytest (91/91), ui-check.mjs (22/22 Edge &amp; Chrome), smoke PASS
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:6px">
+      <div class="notice-box">
+        <strong data-en="Known Limitations &amp; Integrity: " data-tr="Bilinen Sınırlamalar ve Bütünlük: ">Known Limitations &amp; Integrity: </strong>
+        <span data-en="No OCR for scanned image PDFs, no background file watcher and no vector embeddings. Word/HTML files cite by section (§N) because they lack fixed pages." data-tr="Taranmış PDF&#x27;ler için OCR, arka plan izleme ve vektör araması yoktur. Word/HTML dosyaları sabit sayfa taşımadığı için bölüm (§N) ile atıflanır.">No OCR for scanned image PDFs, no background file watcher and no vector embeddings. Word/HTML files cite by section (§N) because they lack fixed pages.</span>
+        <span data-en=" Verify release downloads against SHA256SUMS.txt." data-tr=" Sürüm indirmelerini SHA256SUMS.txt ile doğrulayın."> Verify release downloads against SHA256SUMS.txt.</span>
+      </div>
+
+      <nav class="pager-nav" aria-label="Project navigation">
+        <a class="btn" href="creator-desk.html">&larr; CreatorDesk</a>
+        <a class="btn" href="../index.html#catalog" data-en="All projects" data-tr="Tüm projeler">All projects</a>
+        <a class="btn" href="model-bench.html">ModelBench &rarr;</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Zafer Sezer Altun &middot; MIT License</span>
+        <div class="footer-links">
+          <a href="https://github.com/zaferaltun05/doc-mind" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/zaferaltun05/doc-mind/releases/latest" target="_blank" rel="noopener" data-en="Releases" data-tr="Sürümler">Releases</a>
+          <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

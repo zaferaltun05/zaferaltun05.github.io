@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BackupGuard (v1.1.0) — Zafer Altun</title>
+  <meta name="description" content="Encrypted local backup vault (Argon2id + XChaCha20-Poly1305) that test-restores every version, detects bit rot and includes a standalone CLI restorer.">
+  <meta property="og:title" content="BackupGuard (v1.1.0) — Open-Source Project by Zafer Altun">
+  <meta property="og:description" content="Encrypted local backup vault (Argon2id + XChaCha20-Poly1305) that test-restores every version, detects bit rot and includes a standalone CLI restorer.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://zaferaltun05.github.io/projects/backup-guard.html">
+  <meta property="og:image" content="https://zaferaltun05.github.io/assets/screenshots/backup-guard/plans-dark-en.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://zaferaltun05.github.io/projects/backup-guard.html">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    :root { --proj-accent: hsl(42, 62%, 34%); --proj-soft: hsla(42, 62%, 34%, 0.12); }
+    [data-theme="dark"] { --proj-accent: hsl(42, 74%, 64%); --proj-soft: hsla(42, 74%, 64%, 0.16); }
+    [data-theme="dark"] .btn-proj { color: #0a100d; font-weight: 700; }
+    [data-theme="dark"] .btn-proj:hover { color: #0a100d; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content" data-tr="İçeriğe geç">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">ZA</span>
+        <span>Zafer Altun</span>
+      </a>
+      <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html#featured" data-en="Featured" data-tr="Öne Çıkanlar">Featured</a>
+        <a href="../index.html#catalog" data-en="All Projects (21)" data-tr="Tüm Projeler (21)">All Projects (21)</a>
+        <a href="../index.html#inside-mihenk" data-en="Inside Mihenk" data-tr="Mihenk">Inside Mihenk</a>
+        <a href="../index.html#skills" data-en="Stack" data-tr="Yetenekler">Stack</a>
+        <a href="../index.html#contact" data-en="Contact" data-tr="İletişim">Contact</a>
+      </nav>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language">TR</button>
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-pressed="true" aria-label="Toggle color theme">Light</button>
+        <button id="menu-toggle" class="ctrl-btn menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu" data-en="Menu" data-tr="Menü">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
+      <span aria-hidden="true">/</span>
+      <a href="../index.html#catalog" data-en="Projects" data-tr="Projeler">Projects</a>
+      <span aria-hidden="true">/</span>
+      <span>backup-guard</span>
+    </nav>
+
+    <section class="surface detail-aura">
+      <span class="sec-eyebrow" style="color:var(--proj-accent)" data-en="Files, Games &amp; Vaults" data-tr="Dosya, Oyun ve Kasa">Files, Games &amp; Vaults</span>
+      <h1 class="detail-title">BackupGuard</h1>
+      <p class="detail-lead" data-en="Encrypted local backup vault (Argon2id + XChaCha20-Poly1305) that test-restores every version, detects bit rot and includes a standalone CLI restorer." data-tr="Her sürümü test geri yüklemeden geçiren, bit-rot tespit edip onaran Argon2id + XChaCha20-Poly1305 şifreli yerel yedekleme kasası.">Encrypted local backup vault (Argon2id + XChaCha20-Poly1305) that test-restores every version, detects bit rot and includes a standalone CLI restorer.</p>
+      <div class="hero-actions">
+        <a class="btn btn-proj" href="https://github.com/zaferaltun05/backup-guard/releases/latest" target="_blank" rel="noopener" data-en="Download Latest Release" data-tr="Son Sürümü İndir">Download Latest Release</a>
+        <a class="btn" href="https://github.com/zaferaltun05/backup-guard" target="_blank" rel="noopener" data-en="GitHub Source" data-tr="GitHub Kaynak Kodu">GitHub Source</a>
+        <a class="btn" href="https://github.com/zaferaltun05/backup-guard/issues" target="_blank" rel="noopener" data-en="Report an Issue" data-tr="Sorun Bildir">Report an Issue</a>
+      </div>
+
+      <div class="detail-specs">
+        <div class="dspec"><span class="dspec-k" data-en="Version" data-tr="Sürüm">Version</span><span class="dspec-v">v1.1.0</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Platform" data-tr="Platform">Platform</span><span class="dspec-v">Windows 10/11 x64</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Verified Tests" data-tr="Doğrulanmış Test">Verified Tests</span><span class="dspec-v" style="color:var(--ok)" data-en="86 Rust + 15 UI steps" data-tr="86 Rust + 15 arayüz adımı">86 Rust + 15 UI steps</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Repository" data-tr="Depo">Repository</span><span class="dspec-v">backup-guard</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="License" data-tr="Lisans">License</span><span class="dspec-v">MIT</span></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:16px">
+      <div class="sec-head">
+        <div>
+          <h2 data-en="Application Screenshots" data-tr="Uygulama Ekran Görüntüleri">Application Screenshots</h2>
+          <p class="sec-sub" data-en="Captured directly from the local build. Click any image for full-screen Lightbox preview (arrow keys and Esc supported)." data-tr="Doğrudan yerel derlemeden yakalanmıştır. Tam ekran Lightbox görünümü için görsele tıklayın (ok tuşları ve Esc desteklenir).">Captured directly from the local build. Click any image for full-screen Lightbox preview (arrow keys and Esc supported).</p>
+        </div>
+      </div>
+      <div class="detail-shots">
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/backup-guard/plans-dark-en.png" alt="BackupGuard — Verified backup plans" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Verified backup plans" data-tr="Doğrulanmış yedekleme planları">Verified backup plans</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/backup-guard/restore-light-tr.png" alt="BackupGuard — Restore preview (TR)" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Restore preview (TR)" data-tr="Geri yükleme önizlemesi">Restore preview (TR)</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/backup-guard/health-light-tr.png" alt="BackupGuard — Bit-rot damage detected (TR)" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Bit-rot damage detected (TR)" data-tr="Bozuk blok tespiti">Bit-rot damage detected (TR)</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/backup-guard/compare-dark-en.png" alt="BackupGuard — Two versions compared" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Two versions compared" data-tr="İki sürüm karşılaştırması">Two versions compared</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:10px">
+      <div class="detail-bento">
+        <div class="surface panel-a">
+          <h3 data-en="Problem Solved" data-tr="Çözdüğü Sorun">Problem Solved</h3>
+          <p data-en="Most people only discover their backup is unreadable on the day they desperately need to restore it." data-tr="Çoğu kişi yedeğinin bozuk olduğunu ancak geri yüklemeye mecbur kaldığı gün fark eder.">Most people only discover their backup is unreadable on the day they desperately need to restore it.</p>
+          <h3 data-en="Technical Architecture" data-tr="Teknik Mimari">Technical Architecture</h3>
+          <p data-en="Files are chunked into deduplicated 1 MiB blocks; names, paths and contents are sealed with XChaCha20-Poly1305. Every run immediately verifies the snapshot through the restore path." data-tr="Dosyalar tekilleştirilmiş 1 MiB bloklara bölünür; adlar, yollar ve içerik XChaCha20-Poly1305 ile mühürlenir. Her çalışma yeni sürümü anında geri yükleme kodundan geçirerek doğrular.">Files are chunked into deduplicated 1 MiB blocks; names, paths and contents are sealed with XChaCha20-Poly1305. Every run immediately verifies the snapshot through the restore path.</p>
+          <h3 data-en="Runtime Requirements" data-tr="Çalışma Zamanı Gereksinimleri">Runtime Requirements</h3>
+          <p data-en="Windows 10 or 11, 64-bit. Unpack the ZIP and start the program; nothing has to be installed." data-tr="Windows 10 veya 11, 64 bit. ZIP&#x27;i açıp programı başlatın; kurulum gerekmez.">Windows 10 or 11, 64-bit. Unpack the ZIP and start the program; nothing has to be installed.</p>
+        </div>
+        <div class="surface panel-b">
+          <h3 data-en="Key Features" data-tr="Temel Özellikler">Key Features</h3>
+          <ul>
+              <li data-en="Argon2id key derivation + XChaCha20-Poly1305 encrypted filenames and data" data-tr="Argon2id anahtar türetme + XChaCha20-Poly1305 şifreli adlar ve veriler">Argon2id key derivation + XChaCha20-Poly1305 encrypted filenames and data</li>
+              <li data-en="Bit-rot integrity scan and automatic block repair from intact originals" data-tr="Bit-rot bütünlük taraması ve sağlam kaynaktan otomatik blok onarımı">Bit-rot integrity scan and automatic block repair from intact originals</li>
+              <li data-en="Retention rules (keep-last, daily, weekly) with safe preview pruning" data-tr="Önizlemeli güvenli budama (son N, günlük, haftalık saklama kuralları)">Retention rules (keep-last, daily, weekly) with safe preview pruning</li>
+              <li data-en="Standalone restore binary works even without the web interface" data-tr="Web arayüzü olmadan da çalışan bağımsız geri yükleme aracı">Standalone restore binary works even without the web interface</li>
+          </ul>
+          <h3 style="margin-top:22px" data-en="Technologies Used" data-tr="Kullanılan Teknolojiler">Technologies Used</h3>
+          <div class="stack-pills"><span class="stack-pill">Rust</span><span class="stack-pill">Argon2id</span><span class="stack-pill">XChaCha20-Poly1305</span><span class="stack-pill">RustCrypto</span></div>
+          <div class="test-cmd-box">
+            <strong data-en="Verified test runs: " data-tr="Doğrulanmış test çalıştırmaları: ">Verified test runs: </strong>cargo test (86/86), browser suite (15/15 steps, 192 views), clippy &amp; fmt clean
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:6px">
+      <div class="notice-box">
+        <strong data-en="Known Limitations &amp; Integrity: " data-tr="Bilinen Sınırlamalar ve Bütünlük: ">Known Limitations &amp; Integrity: </strong>
+        <span data-en="Files locked exclusively by other apps are skipped and listed. Schedules run while BackupGuard is open and unlocked. Forgotten passwords cannot be recovered." data-tr="Başka programın kilitlediği dosyalar atlanıp listelenir. Zamanlama program açık ve kasa kilitsizken çalışır. Unutulan parola kurtarılamaz.">Files locked exclusively by other apps are skipped and listed. Schedules run while BackupGuard is open and unlocked. Forgotten passwords cannot be recovered.</span>
+        <span data-en=" Verify release downloads against SHA256SUMS.txt." data-tr=" Sürüm indirmelerini SHA256SUMS.txt ile doğrulayın."> Verify release downloads against SHA256SUMS.txt.</span>
+      </div>
+
+      <nav class="pager-nav" aria-label="Project navigation">
+        <a class="btn" href="deploy-pilot.html">&larr; DeployPilot</a>
+        <a class="btn" href="../index.html#catalog" data-en="All projects" data-tr="Tüm projeler">All projects</a>
+        <a class="btn" href="game-save.html">GameSave &rarr;</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Zafer Sezer Altun &middot; MIT License</span>
+        <div class="footer-links">
+          <a href="https://github.com/zaferaltun05/backup-guard" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/zaferaltun05/backup-guard/releases/latest" target="_blank" rel="noopener" data-en="Releases" data-tr="Sürümler">Releases</a>
+          <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

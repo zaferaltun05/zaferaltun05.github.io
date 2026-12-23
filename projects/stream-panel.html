@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StreamPanel (v1.0.0) — Zafer Altun</title>
+  <meta name="description" content="Local stream deck for OBS WebSocket v5 scenes, macros, live CPU/RAM/GPU meters and QR+PIN paired phone control.">
+  <meta property="og:title" content="StreamPanel (v1.0.0) — Open-Source Project by Zafer Altun">
+  <meta property="og:description" content="Local stream deck for OBS WebSocket v5 scenes, macros, live CPU/RAM/GPU meters and QR+PIN paired phone control.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://zaferaltun05.github.io/projects/stream-panel.html">
+  <meta property="og:image" content="https://zaferaltun05.github.io/assets/screenshots/stream-panel/studio-dark-en.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://zaferaltun05.github.io/projects/stream-panel.html">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    :root { --proj-accent: hsl(334, 62%, 34%); --proj-soft: hsla(334, 62%, 34%, 0.12); }
+    [data-theme="dark"] { --proj-accent: hsl(334, 74%, 64%); --proj-soft: hsla(334, 74%, 64%, 0.16); }
+    [data-theme="dark"] .btn-proj { color: #0a100d; font-weight: 700; }
+    [data-theme="dark"] .btn-proj:hover { color: #0a100d; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content" data-tr="İçeriğe geç">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">ZA</span>
+        <span>Zafer Altun</span>
+      </a>
+      <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html#featured" data-en="Featured" data-tr="Öne Çıkanlar">Featured</a>
+        <a href="../index.html#catalog" data-en="All Projects (21)" data-tr="Tüm Projeler (21)">All Projects (21)</a>
+        <a href="../index.html#inside-mihenk" data-en="Inside Mihenk" data-tr="Mihenk">Inside Mihenk</a>
+        <a href="../index.html#skills" data-en="Stack" data-tr="Yetenekler">Stack</a>
+        <a href="../index.html#contact" data-en="Contact" data-tr="İletişim">Contact</a>
+      </nav>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language">TR</button>
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-pressed="true" aria-label="Toggle color theme">Light</button>
+        <button id="menu-toggle" class="ctrl-btn menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu" data-en="Menu" data-tr="Menü">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
+      <span aria-hidden="true">/</span>
+      <a href="../index.html#catalog" data-en="Projects" data-tr="Projeler">Projects</a>
+      <span aria-hidden="true">/</span>
+      <span>stream-panel</span>
+    </nav>
+
+    <section class="surface detail-aura">
+      <span class="sec-eyebrow" style="color:var(--proj-accent)" data-en="Media &amp; Commerce" data-tr="Medya ve E-Ticaret">Media &amp; Commerce</span>
+      <h1 class="detail-title">StreamPanel</h1>
+      <p class="detail-lead" data-en="Local stream deck for OBS WebSocket v5 scenes, macros, live CPU/RAM/GPU meters and QR+PIN paired phone control." data-tr="OBS WebSocket v5 sahneleri, makrolar, canlı CPU/RAM/GPU göstergeleri ve QR+PIN ile telefon kontrolü sunan yerel yayıncı paneli.">Local stream deck for OBS WebSocket v5 scenes, macros, live CPU/RAM/GPU meters and QR+PIN paired phone control.</p>
+      <div class="hero-actions">
+        <a class="btn btn-proj" href="https://github.com/zaferaltun05/stream-panel/releases/latest" target="_blank" rel="noopener" data-en="Download Latest Release" data-tr="Son Sürümü İndir">Download Latest Release</a>
+        <a class="btn" href="https://github.com/zaferaltun05/stream-panel" target="_blank" rel="noopener" data-en="GitHub Source" data-tr="GitHub Kaynak Kodu">GitHub Source</a>
+        <a class="btn" href="https://github.com/zaferaltun05/stream-panel/issues" target="_blank" rel="noopener" data-en="Report an Issue" data-tr="Sorun Bildir">Report an Issue</a>
+      </div>
+
+      <div class="detail-specs">
+        <div class="dspec"><span class="dspec-k" data-en="Version" data-tr="Sürüm">Version</span><span class="dspec-v">v1.0.0</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Platform" data-tr="Platform">Platform</span><span class="dspec-v">Windows + LAN Phone</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Verified Tests" data-tr="Doğrulanmış Test">Verified Tests</span><span class="dspec-v" style="color:var(--ok)" data-en="39 unit + 9 UI + 6 smoke" data-tr="39 birim + 9 arayüz + 6 smoke">39 unit + 9 UI + 6 smoke</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Repository" data-tr="Depo">Repository</span><span class="dspec-v">stream-panel</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="License" data-tr="Lisans">License</span><span class="dspec-v">MIT</span></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:16px">
+      <div class="sec-head">
+        <div>
+          <h2 data-en="Application Screenshots" data-tr="Uygulama Ekran Görüntüleri">Application Screenshots</h2>
+          <p class="sec-sub" data-en="Captured directly from the local build. Click any image for full-screen Lightbox preview (arrow keys and Esc supported)." data-tr="Doğrudan yerel derlemeden yakalanmıştır. Tam ekran Lightbox görünümü için görsele tıklayın (ok tuşları ve Esc desteklenir).">Captured directly from the local build. Click any image for full-screen Lightbox preview (arrow keys and Esc supported).</p>
+        </div>
+      </div>
+      <div class="detail-shots">
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/stream-panel/studio-dark-en.png" alt="StreamPanel — Deck studio (dark)" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Deck studio (dark)" data-tr="Panel stüdyosu (koyu)">Deck studio (dark)</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/stream-panel/studio-light-tr.png" alt="StreamPanel — Deck studio, light theme (TR)" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Deck studio, light theme (TR)" data-tr="Panel stüdyosu, açık tema">Deck studio, light theme (TR)</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/stream-panel/mobile-deck-dark.png" alt="StreamPanel — Touch deck at phone viewport" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Touch deck at phone viewport" data-tr="Telefon boyutunda dokunmatik panel">Touch deck at phone viewport</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:10px">
+      <div class="detail-bento">
+        <div class="surface panel-a">
+          <h3 data-en="Problem Solved" data-tr="Çözdüğü Sorun">Problem Solved</h3>
+          <p data-en="Hardware stream decks are expensive, and many software alternatives require a cloud account." data-tr="Donanım yayıncı panelleri pahalıdır; birçok yazılım alternatifi ise bulut hesabı ister.">Hardware stream decks are expensive, and many software alternatives require a cloud account.</p>
+          <h3 data-en="Technical Architecture" data-tr="Teknik Mimari">Technical Architecture</h3>
+          <p data-en="A custom WebSocket client speaks OBS v5 with SHA-256 authentication. The server listens only on 127.0.0.1 until phone access is explicitly enabled for one private LAN address." data-tr="Özel WebSocket istemcisi SHA-256 kimlik doğrulamasıyla OBS v5 protokolünü konuşur. Telefon erişimi tek bir yerel ağ adresi için açılana kadar yalnızca 127.0.0.1 dinlenir.">A custom WebSocket client speaks OBS v5 with SHA-256 authentication. The server listens only on 127.0.0.1 until phone access is explicitly enabled for one private LAN address.</p>
+          <h3 data-en="Runtime Requirements" data-tr="Çalışma Zamanı Gereksinimleri">Runtime Requirements</h3>
+          <p data-en="Node.js 20.11 or newer. Windows for global shortcuts, microphone and volume. OBS Studio 28+ is optional." data-tr="Node.js 20.11 veya üstü. Kısayol, mikrofon ve ses için Windows. OBS Studio 28+ isteğe bağlıdır.">Node.js 20.11 or newer. Windows for global shortcuts, microphone and volume. OBS Studio 28+ is optional.</p>
+        </div>
+        <div class="surface panel-b">
+          <h3 data-en="Key Features" data-tr="Temel Özellikler">Key Features</h3>
+          <ul>
+              <li data-en="Customisable button grids (2×3 to 4×6) with pages, folders and profiles" data-tr="Sayfa, klasör ve profillerle özelleştirilebilir düğme ızgaraları (2×3 – 4×6)">Customisable button grids (2×3 to 4×6) with pages, folders and profiles</li>
+              <li data-en="Macros with delays, step limits and an instant panic stop" data-tr="Beklemeli makrolar, adım sınırı ve anında acil durdurma">Macros with delays, step limits and an instant panic stop</li>
+              <li data-en="Live CPU/RAM/GPU telemetry and real OS audio/mute state reflection" data-tr="Canlı CPU/RAM/GPU ölçümü ve gerçek Windows ses/susturma durumu">Live CPU/RAM/GPU telemetry and real OS audio/mute state reflection</li>
+              <li data-en="Phone pairing requires QR code, PIN and explicit desktop approval" data-tr="Telefon eşleştirme için QR kod, PIN ve masaüstü onayı gerekir">Phone pairing requires QR code, PIN and explicit desktop approval</li>
+          </ul>
+          <h3 style="margin-top:22px" data-en="Technologies Used" data-tr="Kullanılan Teknolojiler">Technologies Used</h3>
+          <div class="stack-pills"><span class="stack-pill">TypeScript</span><span class="stack-pill">React</span><span class="stack-pill">Node.js</span><span class="stack-pill">OBS WebSocket v5</span></div>
+          <div class="test-cmd-box">
+            <strong data-en="Verified test runs: " data-tr="Doğrulanmış test çalıştırmaları: ">Verified test runs: </strong>npm run typecheck, npm test (39/39), npm run test:ui (9/9), npm run smoke (6/6), npm audit (0)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:6px">
+      <div class="notice-box">
+        <strong data-en="Known Limitations &amp; Integrity: " data-tr="Bilinen Sınırlamalar ve Bütünlük: ">Known Limitations &amp; Integrity: </strong>
+        <span data-en="Verified against a simulated OBS WebSocket v5 server and mobile-sized browser viewport, not a real OBS instance or physical phone. LAN phone traffic uses plain HTTP — keep on trusted private Wi-Fi." data-tr="Benzetim OBS sunucusu ve telefon boyutlu tarayıcıda sınandı; gerçek OBS, gerçek telefon ve gerçek mikrofon susturma ile denenmedi. Yerel ağ telefon bağlantısı düz HTTP&#x27;dir; yalnızca kendi ağınızda kullanın.">Verified against a simulated OBS WebSocket v5 server and mobile-sized browser viewport, not a real OBS instance or physical phone. LAN phone traffic uses plain HTTP — keep on trusted private Wi-Fi.</span>
+        <span data-en=" Verify release downloads against SHA256SUMS.txt." data-tr=" Sürüm indirmelerini SHA256SUMS.txt ile doğrulayın."> Verify release downloads against SHA256SUMS.txt.</span>
+      </div>
+
+      <nav class="pager-nav" aria-label="Project navigation">
+        <a class="btn" href="drop-link.html">&larr; DropLink</a>
+        <a class="btn" href="../index.html#catalog" data-en="All projects" data-tr="Tüm projeler">All projects</a>
+        <a class="btn" href="lab-forge.html">LabForge &rarr;</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Zafer Sezer Altun &middot; MIT License</span>
+        <div class="footer-links">
+          <a href="https://github.com/zaferaltun05/stream-panel" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/zaferaltun05/stream-panel/releases/latest" target="_blank" rel="noopener" data-en="Releases" data-tr="Sürümler">Releases</a>
+          <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

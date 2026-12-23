@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeployPilot (v1.0.0) — Zafer Altun</title>
+  <meta name="description" content="Zero-dependency SSH Docker Compose deployment panel with pre-flight checks, host-key approval, health checks and automatic rollback.">
+  <meta property="og:title" content="DeployPilot (v1.0.0) — Open-Source Project by Zafer Altun">
+  <meta property="og:description" content="Zero-dependency SSH Docker Compose deployment panel with pre-flight checks, host-key approval, health checks and automatic rollback.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://zaferaltun05.github.io/projects/deploy-pilot.html">
+  <meta property="og:image" content="https://zaferaltun05.github.io/assets/screenshots/deploy-pilot/release-dark-en.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://zaferaltun05.github.io/projects/deploy-pilot.html">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    :root { --proj-accent: hsl(224, 62%, 34%); --proj-soft: hsla(224, 62%, 34%, 0.12); }
+    [data-theme="dark"] { --proj-accent: hsl(224, 74%, 64%); --proj-soft: hsla(224, 74%, 64%, 0.16); }
+    [data-theme="dark"] .btn-proj { color: #0a100d; font-weight: 700; }
+    [data-theme="dark"] .btn-proj:hover { color: #0a100d; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content" data-tr="İçeriğe geç">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">ZA</span>
+        <span>Zafer Altun</span>
+      </a>
+      <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html#featured" data-en="Featured" data-tr="Öne Çıkanlar">Featured</a>
+        <a href="../index.html#catalog" data-en="All Projects (21)" data-tr="Tüm Projeler (21)">All Projects (21)</a>
+        <a href="../index.html#inside-mihenk" data-en="Inside Mihenk" data-tr="Mihenk">Inside Mihenk</a>
+        <a href="../index.html#skills" data-en="Stack" data-tr="Yetenekler">Stack</a>
+        <a href="../index.html#contact" data-en="Contact" data-tr="İletişim">Contact</a>
+      </nav>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language">TR</button>
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-pressed="true" aria-label="Toggle color theme">Light</button>
+        <button id="menu-toggle" class="ctrl-btn menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu" data-en="Menu" data-tr="Menü">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
+      <span aria-hidden="true">/</span>
+      <a href="../index.html#catalog" data-en="Projects" data-tr="Projeler">Projects</a>
+      <span aria-hidden="true">/</span>
+      <span>deploy-pilot</span>
+    </nav>
+
+    <section class="surface detail-aura">
+      <span class="sec-eyebrow" style="color:var(--proj-accent)" data-en="Systems &amp; IT" data-tr="Sistem ve BT">Systems &amp; IT</span>
+      <h1 class="detail-title">DeployPilot</h1>
+      <p class="detail-lead" data-en="Zero-dependency SSH Docker Compose deployment panel with pre-flight checks, host-key approval, health checks and automatic rollback." data-tr="Bağımlılıksız SSH Docker Compose yayın paneli: sunucu kontrol listesi, anahtar onayı, sağlık denetimi ve otomatik geri alma.">Zero-dependency SSH Docker Compose deployment panel with pre-flight checks, host-key approval, health checks and automatic rollback.</p>
+      <div class="hero-actions">
+        <a class="btn btn-proj" href="https://github.com/zaferaltun05/deploy-pilot/releases/latest" target="_blank" rel="noopener" data-en="Download Latest Release" data-tr="Son Sürümü İndir">Download Latest Release</a>
+        <a class="btn" href="https://github.com/zaferaltun05/deploy-pilot" target="_blank" rel="noopener" data-en="GitHub Source" data-tr="GitHub Kaynak Kodu">GitHub Source</a>
+        <a class="btn" href="https://github.com/zaferaltun05/deploy-pilot/issues" target="_blank" rel="noopener" data-en="Report an Issue" data-tr="Sorun Bildir">Report an Issue</a>
+      </div>
+
+      <div class="detail-specs">
+        <div class="dspec"><span class="dspec-k" data-en="Version" data-tr="Sürüm">Version</span><span class="dspec-v">v1.0.0</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Platform" data-tr="Platform">Platform</span><span class="dspec-v">Node.js 22.18+ / SSH</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Verified Tests" data-tr="Doğrulanmış Test">Verified Tests</span><span class="dspec-v" style="color:var(--ok)" data-en="15 core (29 w/ SSH) + smoke" data-tr="15 çekirdek (29 SSH&#x27;li) + smoke">15 core (29 w/ SSH) + smoke</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Repository" data-tr="Depo">Repository</span><span class="dspec-v">deploy-pilot</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="License" data-tr="Lisans">License</span><span class="dspec-v">MIT</span></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:16px">
+      <div class="sec-head">
+        <div>
+          <h2 data-en="Application Screenshots" data-tr="Uygulama Ekran Görüntüleri">Application Screenshots</h2>
+          <p class="sec-sub" data-en="Captured directly from the local build. Click any image for full-screen Lightbox preview (arrow keys and Esc supported)." data-tr="Doğrudan yerel derlemeden yakalanmıştır. Tam ekran Lightbox görünümü için görsele tıklayın (ok tuşları ve Esc desteklenir).">Captured directly from the local build. Click any image for full-screen Lightbox preview (arrow keys and Esc supported).</p>
+        </div>
+      </div>
+      <div class="detail-shots">
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/deploy-pilot/release-dark-en.png" alt="DeployPilot — Completed release view" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Completed release view" data-tr="Tamamlanan yayın görünümü">Completed release view</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/deploy-pilot/rollback-light-tr.png" alt="DeployPilot — Automatic rollback (TR)" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Automatic rollback (TR)" data-tr="Otomatik geri alma (TR)">Automatic rollback (TR)</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/deploy-pilot/services-light-en.png" alt="DeployPilot — Services and live logs" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Services and live logs" data-tr="Servisler ve canlı günlükler">Services and live logs</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:10px">
+      <div class="detail-bento">
+        <div class="surface panel-a">
+          <h3 data-en="Problem Solved" data-tr="Çözdüğü Sorun">Problem Solved</h3>
+          <p data-en="A single VPS does not need Kubernetes, but it does need a reliable rollback when a release fails health checks." data-tr="Tek bir VPS için Kubernetes gerekmez; ama sağlık denetiminden kalan bir sürümden güvenilir geri dönüş yolu gerekir.">A single VPS does not need Kubernetes, but it does need a reliable rollback when a release fails health checks.</p>
+          <h3 data-en="Technical Architecture" data-tr="Teknik Mimari">Technical Architecture</h3>
+          <p data-en="Uses your system&#x27;s ssh binary with explicit host-key approval and server-side locking. Reads a checklist from the target before touching any container." data-tr="Sisteminizdeki ssh istemcisini açık sunucu anahtarı onayı ve sunucu kilidiyle kullanır. Hiçbir kapsayıcıya dokunmadan önce sunucudan kontrol listesi okur.">Uses your system&#x27;s ssh binary with explicit host-key approval and server-side locking. Reads a checklist from the target before touching any container.</p>
+          <h3 data-en="Runtime Requirements" data-tr="Çalışma Zamanı Gereksinimleri">Runtime Requirements</h3>
+          <p data-en="Node.js 22.18 or newer and a current browser. Unpack the ZIP and open the start file; no extra packages to install." data-tr="Node.js 22.18 veya üstü ve güncel bir tarayıcı. ZIP&#x27;i açıp başlatma dosyasını çalıştırın; ek paket kurulumu gerekmez.">Node.js 22.18 or newer and a current browser. Unpack the ZIP and open the start file; no extra packages to install.</p>
+        </div>
+        <div class="surface panel-b">
+          <h3 data-en="Key Features" data-tr="Temel Özellikler">Key Features</h3>
+          <ul>
+              <li data-en="Automatic and one-click manual rollback to the previous release" data-tr="Önceki sürüme otomatik ve tek tıkla elle geri alma">Automatic and one-click manual rollback to the previous release</li>
+              <li data-en="Health checks by HTTP URL, TCP port and container status" data-tr="HTTP adresi, port ve kapsayıcı durumuyla sağlık denetimi">Health checks by HTTP URL, TCP port and container status</li>
+              <li data-en="Live container logs and service start/stop/restart controls" data-tr="Canlı günlük akışı ve servis başlatma/durdurma/yeniden başlatma">Live container logs and service start/stop/restart controls</li>
+              <li data-en="Compose viewer/generator, server profiles and exportable history" data-tr="Compose görüntüleyici/oluşturucu, sunucu profilleri ve geçmiş">Compose viewer/generator, server profiles and exportable history</li>
+          </ul>
+          <h3 style="margin-top:22px" data-en="Technologies Used" data-tr="Kullanılan Teknolojiler">Technologies Used</h3>
+          <div class="stack-pills"><span class="stack-pill">TypeScript</span><span class="stack-pill">Node.js</span><span class="stack-pill">SQLite</span><span class="stack-pill">SSH</span><span class="stack-pill">Docker Compose</span></div>
+          <div class="test-cmd-box">
+            <strong data-en="Verified test runs: " data-tr="Doğrulanmış test çalıştırmaları: ">Verified test runs: </strong>npm test (15/15 non-SSH; 29/29 with asyncssh), npm run smoke (PASS)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:6px">
+      <div class="notice-box">
+        <strong data-en="Known Limitations &amp; Integrity: " data-tr="Bilinen Sınırlamalar ve Bütünlük: ">Known Limitations &amp; Integrity: </strong>
+        <span data-en="Tested against a real local SSH server and a mock Docker script, not a production Docker daemon or remote VPS. Always verify on staging first." data-tr="Yerel gerçek SSH sunucusu ve Docker yerine geçen betikle sınandı; gerçek Docker motoru veya uzak sunucuda denenmedi. Önce test sunucusunda deneyin.">Tested against a real local SSH server and a mock Docker script, not a production Docker daemon or remote VPS. Always verify on staging first.</span>
+        <span data-en=" Verify release downloads against SHA256SUMS.txt." data-tr=" Sürüm indirmelerini SHA256SUMS.txt ile doğrulayın."> Verify release downloads against SHA256SUMS.txt.</span>
+      </div>
+
+      <nav class="pager-nav" aria-label="Project navigation">
+        <a class="btn" href="desk-ops.html">&larr; DeskOps</a>
+        <a class="btn" href="../index.html#catalog" data-en="All projects" data-tr="Tüm projeler">All projects</a>
+        <a class="btn" href="backup-guard.html">BackupGuard &rarr;</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Zafer Sezer Altun &middot; MIT License</span>
+        <div class="footer-links">
+          <a href="https://github.com/zaferaltun05/deploy-pilot" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/zaferaltun05/deploy-pilot/releases/latest" target="_blank" rel="noopener" data-en="Releases" data-tr="Sürümler">Releases</a>
+          <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

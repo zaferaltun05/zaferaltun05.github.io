@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgentDeck (v0.1.1) — Zafer Altun</title>
+  <meta name="description" content="A local control tower for command-line AI agents: live terminals, a task queue, file ownership and mutual review.">
+  <meta property="og:title" content="AgentDeck (v0.1.1) — Open-Source Project by Zafer Altun">
+  <meta property="og:description" content="A local control tower for command-line AI agents: live terminals, a task queue, file ownership and mutual review.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://zaferaltun05.github.io/projects/agent-deck.html">
+  <meta property="og:image" content="https://zaferaltun05.github.io/assets/screenshots/agent-deck/tower-dark-en.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://zaferaltun05.github.io/projects/agent-deck.html">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    :root { --proj-accent: hsl(258, 62%, 34%); --proj-soft: hsla(258, 62%, 34%, 0.12); }
+    [data-theme="dark"] { --proj-accent: hsl(258, 74%, 64%); --proj-soft: hsla(258, 74%, 64%, 0.16); }
+    [data-theme="dark"] .btn-proj { color: #0a100d; font-weight: 700; }
+    [data-theme="dark"] .btn-proj:hover { color: #0a100d; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content" data-tr="İçeriğe geç">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">ZA</span>
+        <span>Zafer Altun</span>
+      </a>
+      <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html#featured" data-en="Featured" data-tr="Öne Çıkanlar">Featured</a>
+        <a href="../index.html#catalog" data-en="All Projects (21)" data-tr="Tüm Projeler (21)">All Projects (21)</a>
+        <a href="../index.html#inside-mihenk" data-en="Inside Mihenk" data-tr="Mihenk">Inside Mihenk</a>
+        <a href="../index.html#skills" data-en="Stack" data-tr="Yetenekler">Stack</a>
+        <a href="../index.html#contact" data-en="Contact" data-tr="İletişim">Contact</a>
+      </nav>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language">TR</button>
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-pressed="true" aria-label="Toggle color theme">Light</button>
+        <button id="menu-toggle" class="ctrl-btn menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu" data-en="Menu" data-tr="Menü">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
+      <span aria-hidden="true">/</span>
+      <a href="../index.html#catalog" data-en="Projects" data-tr="Projeler">Projects</a>
+      <span aria-hidden="true">/</span>
+      <span>agent-deck</span>
+    </nav>
+
+    <section class="surface detail-aura">
+      <span class="sec-eyebrow" style="color:var(--proj-accent)" data-en="AI &amp; Docs" data-tr="Yapay Zekâ ve Belgeler">AI &amp; Docs</span>
+      <h1 class="detail-title">AgentDeck</h1>
+      <p class="detail-lead" data-en="A local control tower for command-line AI agents: live terminals, a task queue, file ownership and mutual review." data-tr="Komut satırı yapay zekâ ajanları için yerel kontrol kulesi: canlı terminaller, görev kuyruğu, dosya sahipliği ve karşılıklı inceleme.">A local control tower for command-line AI agents: live terminals, a task queue, file ownership and mutual review.</p>
+      <div class="hero-actions">
+        <a class="btn btn-proj" href="https://github.com/zaferaltun05/agent-deck/releases/latest" target="_blank" rel="noopener" data-en="Download Latest Release" data-tr="Son Sürümü İndir">Download Latest Release</a>
+        <a class="btn" href="https://github.com/zaferaltun05/agent-deck" target="_blank" rel="noopener" data-en="GitHub Source" data-tr="GitHub Kaynak Kodu">GitHub Source</a>
+        <a class="btn" href="https://github.com/zaferaltun05/agent-deck/issues" target="_blank" rel="noopener" data-en="Report an Issue" data-tr="Sorun Bildir">Report an Issue</a>
+      </div>
+
+      <div class="detail-specs">
+        <div class="dspec"><span class="dspec-k" data-en="Version" data-tr="Sürüm">Version</span><span class="dspec-v">v0.1.1</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Platform" data-tr="Platform">Platform</span><span class="dspec-v">Windows 10/11 x64</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Verified Tests" data-tr="Doğrulanmış Test">Verified Tests</span><span class="dspec-v" style="color:var(--ok)" data-en="57 unit + 11 E2E pass" data-tr="57 birim + 11 E2E geçti">57 unit + 11 E2E pass</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Repository" data-tr="Depo">Repository</span><span class="dspec-v">agent-deck</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="License" data-tr="Lisans">License</span><span class="dspec-v">MIT</span></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:16px">
+      <div class="sec-head">
+        <div>
+          <h2 data-en="Application Screenshots" data-tr="Uygulama Ekran Görüntüleri">Application Screenshots</h2>
+          <p class="sec-sub" data-en="Captured directly from the local build. Click any image for full-screen Lightbox preview (arrow keys and Esc supported)." data-tr="Doğrudan yerel derlemeden yakalanmıştır. Tam ekran Lightbox görünümü için görsele tıklayın (ok tuşları ve Esc desteklenir).">Captured directly from the local build. Click any image for full-screen Lightbox preview (arrow keys and Esc supported).</p>
+        </div>
+      </div>
+      <div class="detail-shots">
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/agent-deck/tower-dark-en.png" alt="AgentDeck — Tower with three sessions" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Tower with three sessions" data-tr="Üç oturumlu kule">Tower with three sessions</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/agent-deck/approval-dark-en.png" alt="AgentDeck — Approving a command" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Approving a command" data-tr="Komut onayı">Approving a command</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/agent-deck/tasks-light-tr.png" alt="AgentDeck — Tasks, light theme (TR)" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Tasks, light theme (TR)" data-tr="Görevler, açık tema">Tasks, light theme (TR)</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/agent-deck/changes-light-tr.png" alt="AgentDeck — Git changes, light theme (TR)" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Git changes, light theme (TR)" data-tr="Git değişiklikleri, açık tema">Git changes, light theme (TR)</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:10px">
+      <div class="detail-bento">
+        <div class="surface panel-a">
+          <h3 data-en="Problem Solved" data-tr="Çözdüğü Sorun">Problem Solved</h3>
+          <p data-en="Several AI agents in one folder overwrite each other&#x27;s work, and nobody checks the result." data-tr="Aynı klasörde çalışan birkaç yapay zekâ ajanı birbirinin işini bozar ve sonucu kimse denetlemez.">Several AI agents in one folder overwrite each other&#x27;s work, and nobody checks the result.</p>
+          <h3 data-en="Technical Architecture" data-tr="Teknik Mimari">Technical Architecture</h3>
+          <p data-en="A local Node.js server runs each tool in a real Windows terminal (ConPTY). Tasks own paths, overlapping tasks wait, and Git shows afterwards whether other files changed." data-tr="Yerel bir Node.js sunucusu her aracı gerçek bir Windows terminalinde (ConPTY) çalıştırır. Görevler yolların sahibidir, çakışanlar bekler; başka dosya değiştiyse Git sonradan gösterir.">A local Node.js server runs each tool in a real Windows terminal (ConPTY). Tasks own paths, overlapping tasks wait, and Git shows afterwards whether other files changed.</p>
+          <h3 data-en="Runtime Requirements" data-tr="Çalışma Zamanı Gereksinimleri">Runtime Requirements</h3>
+          <p data-en="Windows 10 (1809) or 11, 64-bit, and a current browser. The AI tools are installed and paid for separately." data-tr="Windows 10 (1809) veya 11, 64 bit ve güncel bir tarayıcı. Yapay zekâ araçlarını kendiniz kurarsınız; ücret ve koşulları onlara aittir.">Windows 10 (1809) or 11, 64-bit, and a current browser. The AI tools are installed and paid for separately.</p>
+        </div>
+        <div class="surface panel-b">
+          <h3 data-en="Key Features" data-tr="Temel Özellikler">Key Features</h3>
+          <ul>
+              <li data-en="One, two or four real terminals at a time, with search" data-tr="Aynı anda bir, iki veya dört gerçek terminal, aramayla">One, two or four real terminals at a time, with search</li>
+              <li data-en="Tasks with dependencies, run limits and controlled retries" data-tr="Bağımlılıklı görevler, çalışma sınırı ve denetimli yeniden deneme">Tasks with dependencies, run limits and controlled retries</li>
+              <li data-en="An agent cannot review its own task; team messaging and hand-over built in" data-tr="Bir ajan kendi görevini inceleyemez; ekip mesajlaşması ve devir dahili">An agent cannot review its own task; team messaging and hand-over built in</li>
+              <li data-en="Every exact command is approved once per folder; bound to 127.0.0.1" data-tr="Her komut klasör başına bir kez tam hâliyle onaylanır; yalnızca 127.0.0.1">Every exact command is approved once per folder; bound to 127.0.0.1</li>
+          </ul>
+          <h3 style="margin-top:22px" data-en="Technologies Used" data-tr="Kullanılan Teknolojiler">Technologies Used</h3>
+          <div class="stack-pills"><span class="stack-pill">TypeScript</span><span class="stack-pill">Node.js</span><span class="stack-pill">React</span><span class="stack-pill">SQLite</span><span class="stack-pill">ConPTY</span></div>
+          <div class="test-cmd-box">
+            <strong data-en="Verified test runs: " data-tr="Doğrulanmış test çalıştırmaları: ">Verified test runs: </strong>npm test (57/57), npm run test:e2e (11/11 Edge), npm run typecheck &amp; build
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:6px">
+      <div class="notice-box">
+        <strong data-en="Known Limitations &amp; Integrity: " data-tr="Bilinen Sınırlamalar ve Bütünlük: ">Known Limitations &amp; Integrity: </strong>
+        <span data-en="AgentDeck is not a sandbox: it reports files changed outside the owned paths but cannot prevent the change. Screenshots show small test scripts, not real AI output." data-tr="AgentDeck bir korumalı alan değildir: sahip olunmayan yollardaki değişikliği bildirir, engelleyemez. Ekran görüntüleri gerçek yapay zekâ çıktısı değil, test betiklerini gösterir.">AgentDeck is not a sandbox: it reports files changed outside the owned paths but cannot prevent the change. Screenshots show small test scripts, not real AI output.</span>
+        <span data-en=" Verify release downloads against SHA256SUMS.txt." data-tr=" Sürüm indirmelerini SHA256SUMS.txt ile doğrulayın."> Verify release downloads against SHA256SUMS.txt.</span>
+      </div>
+
+      <nav class="pager-nav" aria-label="Project navigation">
+        <a class="btn" href="model-bench.html">&larr; ModelBench</a>
+        <a class="btn" href="../index.html#catalog" data-en="All projects" data-tr="Tüm projeler">All projects</a>
+        <a class="btn" href="flow-desk.html">FlowDesk &rarr;</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Zafer Sezer Altun &middot; MIT License</span>
+        <div class="footer-links">
+          <a href="https://github.com/zaferaltun05/agent-deck" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/zaferaltun05/agent-deck/releases/latest" target="_blank" rel="noopener" data-en="Releases" data-tr="Sürümler">Releases</a>
+          <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

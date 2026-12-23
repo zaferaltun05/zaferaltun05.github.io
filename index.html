@@ -3,21 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Zafer Altun — IT Support, Networking &amp; Software Development</title>
-  <meta name="description" content="Zafer Sezer Altun — Mihenk and other MIT-licensed open-source Windows, print and server tools built in C# / .NET with 263 automated tests.">
-  <meta property="og:title" content="Zafer Altun — IT Support, Networking &amp; Software Development">
-  <meta property="og:description" content="Mihenk, one Windows program for PC health, network and disk checks, plus print preflight and server monitoring tools.">
+  <title>Zafer Altun — Open-Source Systems, AI &amp; Desktop Engineering Portfolio</title>
+  <meta name="description" content="Zafer Sezer Altun — 21 MIT-licensed local-first open-source tools across C#/.NET, TypeScript, Python and Rust with 1,508+ verified automated tests.">
+  <meta property="og:title" content="Zafer Altun — Open-Source Engineering Portfolio (21 Projects)">
+  <meta property="og:description" content="Local-first desktop, IT, AI, network and media tools built in C#/.NET 10, TypeScript, Python and Rust. Real screenshots, verified tests and SHA-256 releases.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zaferaltun05.github.io/">
-  <meta property="og:image" content="https://zaferaltun05.github.io/assets/screenshots/mihenk-checks-dark-en.png">
+  <meta property="og:image" content="https://zaferaltun05.github.io/assets/screenshots/agent-deck/tower-dark-en.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://zaferaltun05.github.io/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main" data-en="Skip to content" data-tr="İçeriğe geç">Skip to content</a>
 
   <header class="site-header">
     <div class="container nav-inner">
@@ -25,15 +23,17 @@
         <span class="brand-mark" aria-hidden="true">ZA</span>
         <span>Zafer Altun</span>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#featured" data-en="01_FEATURED" data-tr="01_ÖNE_ÇIKANLAR">01_FEATURED</a>
-        <a href="#more-tools" data-en="02_INSIDE_MIHENK" data-tr="02_MİHENK">02_INSIDE_MIHENK</a>
-        <a href="#skills" data-en="03_STACK" data-tr="03_YETENEKLER">03_STACK</a>
-        <a href="#contact" data-en="04_CONTACT" data-tr="04_İLETİŞİM">04_CONTACT</a>
+      <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
+        <a href="index.html#featured" data-en="Featured" data-tr="Öne Çıkanlar">Featured</a>
+        <a href="index.html#catalog" data-en="All Projects (21)" data-tr="Tüm Projeler (21)">All Projects (21)</a>
+        <a href="index.html#inside-mihenk" data-en="Inside Mihenk" data-tr="Mihenk">Inside Mihenk</a>
+        <a href="index.html#skills" data-en="Stack" data-tr="Yetenekler">Stack</a>
+        <a href="index.html#contact" data-en="Contact" data-tr="İletişim">Contact</a>
       </nav>
       <div class="nav-controls">
         <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language">TR</button>
-        <button id="theme-toggle" class="ctrl-btn" type="button" aria-pressed="true" aria-label="Toggle color theme">LIGHT</button>
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-pressed="true" aria-label="Toggle color theme">Light</button>
+        <button id="menu-toggle" class="ctrl-btn menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu" data-en="Menu" data-tr="Menü">Menu</button>
       </div>
     </div>
   </header>
@@ -41,53 +41,43 @@
   <main id="main">
     <section class="hero-section">
       <div class="container">
-        <div class="hero-bento">
-          <div class="bento-tile hero-main">
-            <div>
-              <div class="status-pill">
-                <span class="status-dot" aria-hidden="true"></span>
-                <span data-en="Istanbul, TR · Open to IT Support &amp; Junior Systems Roles" data-tr="İstanbul · BT Destek &amp; Junior Sistem Rollerine Açık">Istanbul, TR · Open to IT Support &amp; Junior Systems Roles</span>
-              </div>
-              <h1 class="hero-name">Zafer Altun</h1>
-              <p class="hero-role" data-en="IT Support · Networking · Software Development" data-tr="BT Destek · Ağ Sistemleri · Yazılım Geliştirme">IT Support · Networking · Software Development</p>
-              <p class="hero-lead" data-en="I build local-first diagnostic, network troubleshooting, and automation utilities in C# / .NET. Every published tool ships with automated tests, CI, SHA-256 verification, and honest documentation." data-tr="C# / .NET ile yerel çalışan teşhis, ağ sorun giderme ve otomasyon araçları geliştiriyorum. Yayınlanan her araç otomatik testler, CI, SHA-256 doğrulaması ve şeffaf dokümantasyon içerir.">I build local-first diagnostic, network troubleshooting, and automation utilities in C# / .NET. Every published tool ships with automated tests, CI, SHA-256 verification, and honest documentation.</p>
+        <div class="hero-grid">
+          <div>
+            <div class="hero-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-en="Istanbul, TR · Open to IT Support, Systems &amp; Software Roles" data-tr="İstanbul · BT Destek, Sistem ve Yazılım Rollerine Açık">Istanbul, TR · Open to IT Support, Systems &amp; Software Roles</span>
             </div>
+            <h1 class="hero-name">Zafer Altun</h1>
+            <p class="hero-role" data-en="Local-first desktop utilities, network labs, AI workbenches and creator tools" data-tr="Yerel çalışan masaüstü araçları, ağ laboratuvarları, yapay zekâ ve üretim uygulamaları">Local-first desktop utilities, network labs, AI workbenches and creator tools</p>
+            <p class="hero-lead" data-en="I build MIT-licensed, offline-capable software in C# / .NET 10, TypeScript, Python and Rust. Every published project ships with automated unit and UI tests, SHA-256 checksums, bilingual EN/TR interfaces and explicit notes on what was and was not tested." data-tr="C# / .NET 10, TypeScript, Python ve Rust ile MIT lisanslı, çevrimdışı çalışabilen yazılımlar geliştiriyorum. Yayınlanan her proje otomatik birim ve arayüz testleri, SHA-256 doğrulaması, EN/TR arayüz ve nelerin denenip nelerin denenmediğine dair açık notlar içerir.">I build MIT-licensed, offline-capable software in C# / .NET 10, TypeScript, Python and Rust. Every published project ships with automated unit and UI tests, SHA-256 checksums, bilingual EN/TR interfaces and explicit notes on what was and was not tested.</p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#featured" data-en="See the projects &rarr;" data-tr="Projeleri incele &rarr;">See the projects &rarr;</a>
+              <a class="btn btn-primary" href="#featured" data-en="Explore featured projects" data-tr="Öne çıkan projeleri incele">Explore featured projects</a>
+              <a class="btn" href="#catalog" data-en="Browse all 21 projects" data-tr="Tüm 21 projeye göz at">Browse all 21 projects</a>
               <a class="btn" href="https://github.com/zaferaltun05" target="_blank" rel="noopener">GitHub</a>
               <a class="btn" href="https://www.linkedin.com/in/zafer-sezer-altun-28934417b/" target="_blank" rel="noopener">LinkedIn</a>
-              <a class="btn" href="mailto:zafer.s.altun@gmail.com" data-en="Contact" data-tr="İletişim">Contact</a>
             </div>
           </div>
 
-          <div class="hero-side">
-            <div class="bento-tile meta-tile">
-              <span class="tile-kicker">// SYSTEM_PROFILE</span>
-              <div class="spec-list">
-                <div class="spec-row"><span class="spec-k">&gt; NAME</span><span class="spec-v">Zafer Sezer Altun</span></div>
-                <div class="spec-row"><span class="spec-k">&gt; FOCUS</span><span class="spec-v">Windows · Linux · .NET</span></div>
-                <div class="spec-row"><span class="spec-k">&gt; EDUCATION</span><span class="spec-v" data-en="Computer Eng. (IBU), on hold" data-tr="Bilgisayar Müh. (IBU), donduruldu">Computer Eng. (IBU), on hold</span></div>
-                <div class="spec-row"><span class="spec-k">&gt; LICENSE</span><span class="spec-v">MIT Open Source</span></div>
-              </div>
+          <div class="hero-metrics" aria-label="Verified portfolio metrics">
+            <div class="metric-box">
+              <span class="metric-val accent">21</span>
+              <span class="metric-lbl" data-en="MIT Open-Source Projects" data-tr="MIT Açık Kaynak Proje">MIT Open-Source Projects</span>
             </div>
-
-            <div class="kpi-grid" aria-label="Verified repository metrics">
-              <div class="bento-tile kpi-card">
-                <span class="kpi-val accent">9</span>
-                <span class="kpi-lbl" data-en="Tools in One Program" data-tr="Tek Programda Araç">Tools in One Program</span>
-              </div>
-              <div class="bento-tile kpi-card">
-                <span class="kpi-val">263</span>
-                <span class="kpi-lbl" data-en="Passing Auto Tests" data-tr="Başarılı Otomatik Test">Passing Auto Tests</span>
-              </div>
-              <div class="bento-tile kpi-card">
-                <span class="kpi-val">0</span>
-                <span class="kpi-lbl" data-en="NuGet Vulnerabilities" data-tr="NuGet Güvenlik Açığı">NuGet Vulnerabilities</span>
-              </div>
-              <div class="bento-tile kpi-card">
-                <span class="kpi-val">EN / TR</span>
-                <span class="kpi-lbl" data-en="Bilingual UI &amp; Docs" data-tr="Çift Dilli Arayüz">Bilingual UI &amp; Docs</span>
-              </div>
+            <div class="metric-box">
+              <span class="metric-val">1,508+</span>
+              <span class="metric-lbl" data-en="Verified Core &amp; UI Tests" data-tr="Doğrulanmış Otomatik Test">Verified Core &amp; UI Tests</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-val">4</span>
+              <span class="metric-lbl" data-en="Stacks: .NET, TS, Python, Rust" data-tr="Yığın: .NET, TS, Python, Rust">Stacks: .NET, TS, Python, Rust</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-val">EN / TR</span>
+              <span class="metric-lbl" data-en="Bilingual, Local, Zero Telemetry" data-tr="Çift Dilli, Yerel, Telemetrisiz">Bilingual, Local, Zero Telemetry</span>
+            </div>
+            <div class="profile-note">
+              <strong data-en="Zafer Sezer Altun · Istanbul" data-tr="Zafer Sezer Altun · İstanbul">Zafer Sezer Altun · Istanbul</strong>
+              <span data-en="Computer Engineering (International Balkan University, studies on hold) · Former President, IBU Esports · Windows, Linux, Networking &amp; Software." data-tr="Bilgisayar Mühendisliği (Uluslararası Balkan Üniversitesi, kaydı dondurulmuş) · Eski IBU Esports Başkanı · Windows, Linux, Ağ ve Yazılım.">Computer Engineering (International Balkan University, studies on hold) · Former President, IBU Esports · Windows, Linux, Networking &amp; Software.</span>
             </div>
           </div>
         </div>
@@ -98,156 +88,791 @@
       <div class="container">
         <div class="sec-head">
           <div>
-            <span class="sec-eyebrow">// 01_FEATURED_WORK</span>
-            <h2 data-en="Projects" data-tr="Projeler">Projects</h2>
-            <p class="sec-sub" data-en="One main program and two focused tools, with real screenshots and live release tags." data-tr="Bir ana program ve iki ayrı araç; gerçek ekran görüntüleri ve güncel sürümleriyle.">One main program and two focused tools, with real screenshots and live release tags.</p>
+            <h2 data-en="Featured 6 Projects" data-tr="Öne Çıkan 6 Proje">Featured 6 Projects</h2>
+            <p class="sec-sub" data-en="Flagship open-source releases spanning AI agent orchestration, visual Windows automation, encrypted LAN transfer, stream control, network troubleshooting and e-commerce accounting." data-tr="Yapay zekâ ajan yönetimi, görsel Windows otomasyonu, şifreli yerel ağ aktarımı, yayıncı paneli, ağ arıza laboratuvarı ve e-ticaret kâr defterini kapsayan 6 ana proje.">Flagship open-source releases spanning AI agent orchestration, visual Windows automation, encrypted LAN transfer, stream control, network troubleshooting and e-commerce accounting.</p>
           </div>
         </div>
 
-        <div class="featured-bento">
-        <article class="bento-tile interactive feat-card lead" data-project-card>
-          <a class="shot-stage" href="projects/mihenk.html" aria-label="Mihenk details">
+        <div class="featured-grid">
+        <article class="surface interactive feat-card">
+          <a class="shot-stage" href="projects/agent-deck.html" aria-label="AgentDeck details">
             <div class="shot-frame">
-              <img src="assets/screenshots/mihenk-checks-dark-en.png" alt="Mihenk application screenshot" width="1383" height="890">
+              <img src="assets/screenshots/agent-deck/tower-dark-en.png" alt="AgentDeck — Tower with three sessions" loading="lazy" decoding="async">
             </div>
           </a>
           <div class="card-body">
-            <div class="card-top">
-              <span class="card-idx">01 // MIHENK</span>
+            <div class="card-meta">
+              <span class="cat-label" data-en="AI &amp; Docs" data-tr="Yapay Zekâ ve Belgeler">AI &amp; Docs</span>
               <div class="badges">
-                <span class="badge badge-ver" data-gh-repo="zaferaltun05/mihenk" data-gh-version>v0.4.1</span>
+                <span class="badge badge-ver">v0.1.1</span>
+                <span class="badge badge-ok" data-en="57 unit + 11 E2E pass" data-tr="57 birim + 11 E2E geçti">57 unit + 11 E2E pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/agent-deck.html">AgentDeck</a></h3>
+            <p class="card-desc" data-en="A local control tower for command-line AI agents: live terminals, a task queue, file ownership and mutual review." data-tr="Komut satırı yapay zekâ ajanları için yerel kontrol kulesi: canlı terminaller, görev kuyruğu, dosya sahipliği ve karşılıklı inceleme.">A local control tower for command-line AI agents: live terminals, a task queue, file ownership and mutual review.</p>
+            <div class="tech-list"><span class="tech-tag">TypeScript</span><span class="tech-tag">Node.js</span><span class="tech-tag">React</span><span class="tech-tag">SQLite</span><span class="tech-tag">ConPTY</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/agent-deck.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/agent-deck" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/agent-deck/releases/latest" target="_blank" rel="noopener" data-en="Latest Release" data-tr="Son Sürüm">Latest Release</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive feat-card">
+          <a class="shot-stage" href="projects/flow-desk.html" aria-label="FlowDesk details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/flow-desk/editor-dark-en.png" alt="FlowDesk — Editor with a dry run" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Systems &amp; IT" data-tr="Sistem ve BT">Systems &amp; IT</span>
+              <div class="badges">
+                <span class="badge badge-ver">v1.0.0</span>
+                <span class="badge badge-ok" data-en="82 unit + 10 UI pass" data-tr="82 birim + 10 arayüz geçti">82 unit + 10 UI pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/flow-desk.html">FlowDesk</a></h3>
+            <p class="card-desc" data-en="A visual automation studio for Windows with 31 step types, dry-run preview, hash-bound approval and live debugging." data-tr="31 adım türü, deneme çalıştırması, SHA-256 tabanlı onay ve canlı hata ayıklama sunan Windows görsel otomasyon stüdyosu.">A visual automation studio for Windows with 31 step types, dry-run preview, hash-bound approval and live debugging.</p>
+            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WebView2</span><span class="tech-tag">SQLite</span><span class="tech-tag">xUnit</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/flow-desk.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/flow-desk" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/flow-desk/releases/latest" target="_blank" rel="noopener" data-en="Latest Release" data-tr="Son Sürüm">Latest Release</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive feat-card">
+          <a class="shot-stage" href="projects/drop-link.html" aria-label="DropLink details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/drop-link/main-dark-en.png" alt="DropLink — Main transfer window" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Files, Games &amp; Vaults" data-tr="Dosya, Oyun ve Kasa">Files, Games &amp; Vaults</span>
+              <div class="badges">
+                <span class="badge badge-ver">v1.0.0</span>
+                <span class="badge badge-ok" data-en="32 Rust + 8 JS pass" data-tr="32 Rust + 8 JS geçti">32 Rust + 8 JS pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/drop-link.html">DropLink</a></h3>
+            <p class="card-desc" data-en="Encrypted LAN file transfer between phones and Windows PCs. Resumes, verifies SHA-256 and needs no phone app or cloud." data-tr="Kendi ağınızda telefon ve Windows bilgisayar arasında şifreli dosya aktarımı. Kaldığı yerden sürer, SHA-256 doğrular; uygulama veya bulut gerektirmez.">Encrypted LAN file transfer between phones and Windows PCs. Resumes, verifies SHA-256 and needs no phone app or cloud.</p>
+            <div class="tech-list"><span class="tech-tag">Rust</span><span class="tech-tag">rustls</span><span class="tech-tag">Tauri 2</span><span class="tech-tag">TypeScript</span><span class="tech-tag">React</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/drop-link.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/drop-link" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/drop-link/releases/latest" target="_blank" rel="noopener" data-en="Latest Release" data-tr="Son Sürüm">Latest Release</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive feat-card">
+          <a class="shot-stage" href="projects/stream-panel.html" aria-label="StreamPanel details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/stream-panel/studio-dark-en.png" alt="StreamPanel — Deck studio (dark)" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Media &amp; Commerce" data-tr="Medya ve E-Ticaret">Media &amp; Commerce</span>
+              <div class="badges">
+                <span class="badge badge-ver">v1.0.0</span>
+                <span class="badge badge-ok" data-en="39 unit + 9 UI + 6 smoke" data-tr="39 birim + 9 arayüz + 6 smoke">39 unit + 9 UI + 6 smoke</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/stream-panel.html">StreamPanel</a></h3>
+            <p class="card-desc" data-en="Local stream deck for OBS WebSocket v5 scenes, macros, live CPU/RAM/GPU meters and QR+PIN paired phone control." data-tr="OBS WebSocket v5 sahneleri, makrolar, canlı CPU/RAM/GPU göstergeleri ve QR+PIN ile telefon kontrolü sunan yerel yayıncı paneli.">Local stream deck for OBS WebSocket v5 scenes, macros, live CPU/RAM/GPU meters and QR+PIN paired phone control.</p>
+            <div class="tech-list"><span class="tech-tag">TypeScript</span><span class="tech-tag">React</span><span class="tech-tag">Node.js</span><span class="tech-tag">OBS WebSocket v5</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/stream-panel.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/stream-panel" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/stream-panel/releases/latest" target="_blank" rel="noopener" data-en="Latest Release" data-tr="Son Sürüm">Latest Release</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive feat-card">
+          <a class="shot-stage" href="projects/lab-forge.html" aria-label="LabForge details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/lab-forge/tasks-dark-en.png" alt="LabForge — 28 troubleshooting tasks" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Systems &amp; IT" data-tr="Sistem ve BT">Systems &amp; IT</span>
+              <div class="badges">
+                <span class="badge badge-ver">v1.1.1</span>
+                <span class="badge badge-ok" data-en="87 unit + 156 UI views" data-tr="87 birim + 156 arayüz görünümü">87 unit + 156 UI views</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/lab-forge.html">LabForge</a></h3>
+            <p class="card-desc" data-en="Offline IT &amp; networking fault-finding lab: 28 hands-on incidents, step-by-step packet tracer (DNS/ACL/NAT/VLAN) and subnetting drills." data-tr="Çevrimdışı BT ve ağ arıza laboratuvarı: 28 gerçekçi arıza görevi, adım adım paket izleyici (DNS/ACL/NAT/VLAN) ve alt ağ alıştırmaları.">Offline IT &amp; networking fault-finding lab: 28 hands-on incidents, step-by-step packet tracer (DNS/ACL/NAT/VLAN) and subnetting drills.</p>
+            <div class="tech-list"><span class="tech-tag">TypeScript</span><span class="tech-tag">Node.js</span><span class="tech-tag">SQLite</span><span class="tech-tag">SVG Packet Tracer</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/lab-forge.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/lab-forge" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/lab-forge/releases/latest" target="_blank" rel="noopener" data-en="Latest Release" data-tr="Son Sürüm">Latest Release</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive feat-card">
+          <a class="shot-stage" href="projects/seller-pilot.html" aria-label="SellerPilot details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/seller-pilot/overview-light-en.png" alt="SellerPilot — Profit overview (sample data)" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Media &amp; Commerce" data-tr="Medya ve E-Ticaret">Media &amp; Commerce</span>
+              <div class="badges">
+                <span class="badge badge-ver">v1.0.0</span>
+                <span class="badge badge-ok" data-en="87 unit + 12 UI pass" data-tr="87 birim + 12 arayüz geçti">87 unit + 12 UI pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/seller-pilot.html">SellerPilot</a></h3>
+            <p class="card-desc" data-en="Exact-decimal profit ledger for small online shops: import Etsy/Shopify CSV or Excel, track fees, tax, FX and true per-order margin." data-tr="Küçük çevrimiçi mağazalar için tam ondalıklı kâr defteri: Etsy/Shopify CSV/Excel içe aktarma, komisyon, vergi, kur ve gerçek sipariş marjı.">Exact-decimal profit ledger for small online shops: import Etsy/Shopify CSV or Excel, track fees, tax, FX and true per-order margin.</p>
+            <div class="tech-list"><span class="tech-tag">Python</span><span class="tech-tag">SQLite</span><span class="tech-tag">Decimal</span><span class="tech-tag">CSV / Excel / PDF</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/seller-pilot.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/seller-pilot" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/seller-pilot/releases/latest" target="_blank" rel="noopener" data-en="Latest Release" data-tr="Son Sürüm">Latest Release</a>
+            </div>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="catalog">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 data-en="Complete Project Catalog (21 Tools)" data-tr="Tüm Proje Kataloğu (21 Araç)">Complete Project Catalog (21 Tools)</h2>
+            <p class="sec-sub" data-en="All 18 new open-source projects plus the 3 classic releases (Mihenk, PrintReady, ServerDeck). Filter live by name, category or primary language." data-tr="18 yeni açık kaynak proje ile 3 klasik sürüm (Mihenk, PrintReady, ServerDeck). Ad, kategori veya teknolojiye göre anında filtreleyin.">All 18 new open-source projects plus the 3 classic releases (Mihenk, PrintReady, ServerDeck). Filter live by name, category or primary language.</p>
+          </div>
+        </div>
+
+        <div class="catalog-controls" role="region" aria-label="Project search and filters">
+          <div class="search-row">
+            <div class="search-wrap">
+              <input id="project-search" class="search-input" type="search" placeholder="Search projects, technologies, features..." data-placeholder-en="Search projects, technologies, features..." data-placeholder-tr="Proje, teknoloji veya özellik ara..." aria-label="Search projects">
+            </div>
+            <span id="catalog-count" class="result-count">21 of 21 projects</span>
+          </div>
+          <div class="filter-groups">
+            <div class="filter-group" role="group" aria-label="Filter by category">
+              <span class="filter-label" data-en="Category:" data-tr="Kategori:">Category:</span>
+              <button class="filter-btn active" type="button" data-cat-filter="all" aria-pressed="true" data-en="All" data-tr="Tümü">All</button><button class="filter-btn" type="button" data-cat-filter="it" aria-pressed="false" data-en="Systems &amp; IT" data-tr="Sistem ve BT">Systems &amp; IT</button><button class="filter-btn" type="button" data-cat-filter="ai" aria-pressed="false" data-en="AI &amp; Docs" data-tr="Yapay Zekâ ve Belgeler">AI &amp; Docs</button><button class="filter-btn" type="button" data-cat-filter="create" aria-pressed="false" data-en="Media &amp; Commerce" data-tr="Medya ve E-Ticaret">Media &amp; Commerce</button><button class="filter-btn" type="button" data-cat-filter="files" aria-pressed="false" data-en="Files, Games &amp; Vaults" data-tr="Dosya, Oyun ve Kasa">Files, Games &amp; Vaults</button>
+            </div>
+            <div class="filter-group" role="group" aria-label="Filter by technology">
+              <span class="filter-label" data-en="Stack:" data-tr="Teknoloji:">Stack:</span>
+              <button class="filter-btn active" type="button" data-tech-filter="all" aria-pressed="true" data-en="All" data-tr="Tümü">All</button><button class="filter-btn" type="button" data-tech-filter="csharp" aria-pressed="false">C# / .NET</button><button class="filter-btn" type="button" data-tech-filter="typescript" aria-pressed="false">TypeScript</button><button class="filter-btn" type="button" data-tech-filter="python" aria-pressed="false">Python</button><button class="filter-btn" type="button" data-tech-filter="rust" aria-pressed="false">Rust</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-grid">
+        <article class="surface interactive catalog-card" data-cat="ai" data-tech="typescript" data-search="AgentDeck agent-deck AI &amp; Docs Yapay Zekâ ve Belgeler A local control tower for command-line AI agents: live terminals, a task queue, file ownership and mutual review. Komut satırı yapay zekâ ajanları için yerel kontrol kulesi: canlı terminaller, görev kuyruğu, dosya sahipliği ve karşılıklı inceleme. TypeScript Node.js React SQLite ConPTY">
+          <a class="shot-stage" href="projects/agent-deck.html" aria-label="AgentDeck details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/agent-deck/tower-dark-en.png" alt="AgentDeck — Tower with three sessions" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="AI &amp; Docs" data-tr="Yapay Zekâ ve Belgeler">AI &amp; Docs</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v0.1.1</span>
+                <span class="badge badge-ok" data-en="57 unit + 11 E2E pass" data-tr="57 birim + 11 E2E geçti">57 unit + 11 E2E pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/agent-deck.html">AgentDeck</a></h3>
+            <p class="card-desc" data-en="A local control tower for command-line AI agents: live terminals, a task queue, file ownership and mutual review." data-tr="Komut satırı yapay zekâ ajanları için yerel kontrol kulesi: canlı terminaller, görev kuyruğu, dosya sahipliği ve karşılıklı inceleme.">A local control tower for command-line AI agents: live terminals, a task queue, file ownership and mutual review.</p>
+            <div class="tech-list"><span class="tech-tag">TypeScript</span><span class="tech-tag">Node.js</span><span class="tech-tag">React</span><span class="tech-tag">SQLite</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/agent-deck.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/agent-deck" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/agent-deck/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="it" data-tech="csharp" data-search="FlowDesk flow-desk Systems &amp; IT Sistem ve BT A visual automation studio for Windows with 31 step types, dry-run preview, hash-bound approval and live debugging. 31 adım türü, deneme çalıştırması, SHA-256 tabanlı onay ve canlı hata ayıklama sunan Windows görsel otomasyon stüdyosu. C# / .NET 10 WebView2 SQLite xUnit">
+          <a class="shot-stage" href="projects/flow-desk.html" aria-label="FlowDesk details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/flow-desk/editor-dark-en.png" alt="FlowDesk — Editor with a dry run" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Systems &amp; IT" data-tr="Sistem ve BT">Systems &amp; IT</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.0.0</span>
+                <span class="badge badge-ok" data-en="82 unit + 10 UI pass" data-tr="82 birim + 10 arayüz geçti">82 unit + 10 UI pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/flow-desk.html">FlowDesk</a></h3>
+            <p class="card-desc" data-en="A visual automation studio for Windows with 31 step types, dry-run preview, hash-bound approval and live debugging." data-tr="31 adım türü, deneme çalıştırması, SHA-256 tabanlı onay ve canlı hata ayıklama sunan Windows görsel otomasyon stüdyosu.">A visual automation studio for Windows with 31 step types, dry-run preview, hash-bound approval and live debugging.</p>
+            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WebView2</span><span class="tech-tag">SQLite</span><span class="tech-tag">xUnit</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/flow-desk.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/flow-desk" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/flow-desk/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="files" data-tech="rust" data-search="DropLink drop-link Files, Games &amp; Vaults Dosya, Oyun ve Kasa Encrypted LAN file transfer between phones and Windows PCs. Resumes, verifies SHA-256 and needs no phone app or cloud. Kendi ağınızda telefon ve Windows bilgisayar arasında şifreli dosya aktarımı. Kaldığı yerden sürer, SHA-256 doğrular; uygulama veya bulut gerektirmez. Rust rustls Tauri 2 TypeScript React">
+          <a class="shot-stage" href="projects/drop-link.html" aria-label="DropLink details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/drop-link/main-dark-en.png" alt="DropLink — Main transfer window" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Files, Games &amp; Vaults" data-tr="Dosya, Oyun ve Kasa">Files, Games &amp; Vaults</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.0.0</span>
+                <span class="badge badge-ok" data-en="32 Rust + 8 JS pass" data-tr="32 Rust + 8 JS geçti">32 Rust + 8 JS pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/drop-link.html">DropLink</a></h3>
+            <p class="card-desc" data-en="Encrypted LAN file transfer between phones and Windows PCs. Resumes, verifies SHA-256 and needs no phone app or cloud." data-tr="Kendi ağınızda telefon ve Windows bilgisayar arasında şifreli dosya aktarımı. Kaldığı yerden sürer, SHA-256 doğrular; uygulama veya bulut gerektirmez.">Encrypted LAN file transfer between phones and Windows PCs. Resumes, verifies SHA-256 and needs no phone app or cloud.</p>
+            <div class="tech-list"><span class="tech-tag">Rust</span><span class="tech-tag">rustls</span><span class="tech-tag">Tauri 2</span><span class="tech-tag">TypeScript</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/drop-link.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/drop-link" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/drop-link/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="create" data-tech="typescript" data-search="StreamPanel stream-panel Media &amp; Commerce Medya ve E-Ticaret Local stream deck for OBS WebSocket v5 scenes, macros, live CPU/RAM/GPU meters and QR+PIN paired phone control. OBS WebSocket v5 sahneleri, makrolar, canlı CPU/RAM/GPU göstergeleri ve QR+PIN ile telefon kontrolü sunan yerel yayıncı paneli. TypeScript React Node.js OBS WebSocket v5">
+          <a class="shot-stage" href="projects/stream-panel.html" aria-label="StreamPanel details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/stream-panel/studio-dark-en.png" alt="StreamPanel — Deck studio (dark)" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Media &amp; Commerce" data-tr="Medya ve E-Ticaret">Media &amp; Commerce</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.0.0</span>
+                <span class="badge badge-ok" data-en="39 unit + 9 UI + 6 smoke" data-tr="39 birim + 9 arayüz + 6 smoke">39 unit + 9 UI + 6 smoke</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/stream-panel.html">StreamPanel</a></h3>
+            <p class="card-desc" data-en="Local stream deck for OBS WebSocket v5 scenes, macros, live CPU/RAM/GPU meters and QR+PIN paired phone control." data-tr="OBS WebSocket v5 sahneleri, makrolar, canlı CPU/RAM/GPU göstergeleri ve QR+PIN ile telefon kontrolü sunan yerel yayıncı paneli.">Local stream deck for OBS WebSocket v5 scenes, macros, live CPU/RAM/GPU meters and QR+PIN paired phone control.</p>
+            <div class="tech-list"><span class="tech-tag">TypeScript</span><span class="tech-tag">React</span><span class="tech-tag">Node.js</span><span class="tech-tag">OBS WebSocket v5</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/stream-panel.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/stream-panel" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/stream-panel/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="it" data-tech="typescript" data-search="LabForge lab-forge Systems &amp; IT Sistem ve BT Offline IT &amp; networking fault-finding lab: 28 hands-on incidents, step-by-step packet tracer (DNS/ACL/NAT/VLAN) and subnetting drills. Çevrimdışı BT ve ağ arıza laboratuvarı: 28 gerçekçi arıza görevi, adım adım paket izleyici (DNS/ACL/NAT/VLAN) ve alt ağ alıştırmaları. TypeScript Node.js SQLite SVG Packet Tracer">
+          <a class="shot-stage" href="projects/lab-forge.html" aria-label="LabForge details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/lab-forge/tasks-dark-en.png" alt="LabForge — 28 troubleshooting tasks" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Systems &amp; IT" data-tr="Sistem ve BT">Systems &amp; IT</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.1.1</span>
+                <span class="badge badge-ok" data-en="87 unit + 156 UI views" data-tr="87 birim + 156 arayüz görünümü">87 unit + 156 UI views</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/lab-forge.html">LabForge</a></h3>
+            <p class="card-desc" data-en="Offline IT &amp; networking fault-finding lab: 28 hands-on incidents, step-by-step packet tracer (DNS/ACL/NAT/VLAN) and subnetting drills." data-tr="Çevrimdışı BT ve ağ arıza laboratuvarı: 28 gerçekçi arıza görevi, adım adım paket izleyici (DNS/ACL/NAT/VLAN) ve alt ağ alıştırmaları.">Offline IT &amp; networking fault-finding lab: 28 hands-on incidents, step-by-step packet tracer (DNS/ACL/NAT/VLAN) and subnetting drills.</p>
+            <div class="tech-list"><span class="tech-tag">TypeScript</span><span class="tech-tag">Node.js</span><span class="tech-tag">SQLite</span><span class="tech-tag">SVG Packet Tracer</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/lab-forge.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/lab-forge" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/lab-forge/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="create" data-tech="python" data-search="SellerPilot seller-pilot Media &amp; Commerce Medya ve E-Ticaret Exact-decimal profit ledger for small online shops: import Etsy/Shopify CSV or Excel, track fees, tax, FX and true per-order margin. Küçük çevrimiçi mağazalar için tam ondalıklı kâr defteri: Etsy/Shopify CSV/Excel içe aktarma, komisyon, vergi, kur ve gerçek sipariş marjı. Python SQLite Decimal CSV / Excel / PDF">
+          <a class="shot-stage" href="projects/seller-pilot.html" aria-label="SellerPilot details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/seller-pilot/overview-light-en.png" alt="SellerPilot — Profit overview (sample data)" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Media &amp; Commerce" data-tr="Medya ve E-Ticaret">Media &amp; Commerce</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.0.0</span>
+                <span class="badge badge-ok" data-en="87 unit + 12 UI pass" data-tr="87 birim + 12 arayüz geçti">87 unit + 12 UI pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/seller-pilot.html">SellerPilot</a></h3>
+            <p class="card-desc" data-en="Exact-decimal profit ledger for small online shops: import Etsy/Shopify CSV or Excel, track fees, tax, FX and true per-order margin." data-tr="Küçük çevrimiçi mağazalar için tam ondalıklı kâr defteri: Etsy/Shopify CSV/Excel içe aktarma, komisyon, vergi, kur ve gerçek sipariş marjı.">Exact-decimal profit ledger for small online shops: import Etsy/Shopify CSV or Excel, track fees, tax, FX and true per-order margin.</p>
+            <div class="tech-list"><span class="tech-tag">Python</span><span class="tech-tag">SQLite</span><span class="tech-tag">Decimal</span><span class="tech-tag">CSV / Excel / PDF</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/seller-pilot.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/seller-pilot" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/seller-pilot/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="it" data-tech="csharp" data-search="DeskOps desk-ops Systems &amp; IT Sistem ve BT Windows workspace profiles, global shortcuts with AltGr clash warnings, undoable file rules, schedules and proportional window layouts. Windows başlatma profilleri, AltGr çakışma uyarılı kısayollar, geri alınabilir dosya kuralları, zamanlamalar ve pencere düzenleri. C# / .NET 10 Win32 API WebView2 SQLite">
+          <a class="shot-stage" href="projects/desk-ops.html" aria-label="DeskOps details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/desk-ops/desk-dark-en.png" alt="DeskOps — DeskOps main workspace" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Systems &amp; IT" data-tr="Sistem ve BT">Systems &amp; IT</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.0.0</span>
+                <span class="badge badge-ok" data-en="111 unit pass" data-tr="111 birim geçti">111 unit pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/desk-ops.html">DeskOps</a></h3>
+            <p class="card-desc" data-en="Windows workspace profiles, global shortcuts with AltGr clash warnings, undoable file rules, schedules and proportional window layouts." data-tr="Windows başlatma profilleri, AltGr çakışma uyarılı kısayollar, geri alınabilir dosya kuralları, zamanlamalar ve pencere düzenleri.">Windows workspace profiles, global shortcuts with AltGr clash warnings, undoable file rules, schedules and proportional window layouts.</p>
+            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">Win32 API</span><span class="tech-tag">WebView2</span><span class="tech-tag">SQLite</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/desk-ops.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/desk-ops" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/desk-ops/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="it" data-tech="typescript" data-search="DeployPilot deploy-pilot Systems &amp; IT Sistem ve BT Zero-dependency SSH Docker Compose deployment panel with pre-flight checks, host-key approval, health checks and automatic rollback. Bağımlılıksız SSH Docker Compose yayın paneli: sunucu kontrol listesi, anahtar onayı, sağlık denetimi ve otomatik geri alma. TypeScript Node.js SQLite SSH Docker Compose">
+          <a class="shot-stage" href="projects/deploy-pilot.html" aria-label="DeployPilot details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/deploy-pilot/release-dark-en.png" alt="DeployPilot — Completed release view" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Systems &amp; IT" data-tr="Sistem ve BT">Systems &amp; IT</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.0.0</span>
+                <span class="badge badge-ok" data-en="15 core (29 w/ SSH) + smoke" data-tr="15 çekirdek (29 SSH&#x27;li) + smoke">15 core (29 w/ SSH) + smoke</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/deploy-pilot.html">DeployPilot</a></h3>
+            <p class="card-desc" data-en="Zero-dependency SSH Docker Compose deployment panel with pre-flight checks, host-key approval, health checks and automatic rollback." data-tr="Bağımlılıksız SSH Docker Compose yayın paneli: sunucu kontrol listesi, anahtar onayı, sağlık denetimi ve otomatik geri alma.">Zero-dependency SSH Docker Compose deployment panel with pre-flight checks, host-key approval, health checks and automatic rollback.</p>
+            <div class="tech-list"><span class="tech-tag">TypeScript</span><span class="tech-tag">Node.js</span><span class="tech-tag">SQLite</span><span class="tech-tag">SSH</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/deploy-pilot.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/deploy-pilot" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/deploy-pilot/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="files" data-tech="rust" data-search="BackupGuard backup-guard Files, Games &amp; Vaults Dosya, Oyun ve Kasa Encrypted local backup vault (Argon2id + XChaCha20-Poly1305) that test-restores every version, detects bit rot and includes a standalone CLI restorer. Her sürümü test geri yüklemeden geçiren, bit-rot tespit edip onaran Argon2id + XChaCha20-Poly1305 şifreli yerel yedekleme kasası. Rust Argon2id XChaCha20-Poly1305 RustCrypto">
+          <a class="shot-stage" href="projects/backup-guard.html" aria-label="BackupGuard details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/backup-guard/plans-dark-en.png" alt="BackupGuard — Verified backup plans" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Files, Games &amp; Vaults" data-tr="Dosya, Oyun ve Kasa">Files, Games &amp; Vaults</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.1.0</span>
+                <span class="badge badge-ok" data-en="86 Rust + 15 UI steps" data-tr="86 Rust + 15 arayüz adımı">86 Rust + 15 UI steps</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/backup-guard.html">BackupGuard</a></h3>
+            <p class="card-desc" data-en="Encrypted local backup vault (Argon2id + XChaCha20-Poly1305) that test-restores every version, detects bit rot and includes a standalone CLI restorer." data-tr="Her sürümü test geri yüklemeden geçiren, bit-rot tespit edip onaran Argon2id + XChaCha20-Poly1305 şifreli yerel yedekleme kasası.">Encrypted local backup vault (Argon2id + XChaCha20-Poly1305) that test-restores every version, detects bit rot and includes a standalone CLI restorer.</p>
+            <div class="tech-list"><span class="tech-tag">Rust</span><span class="tech-tag">Argon2id</span><span class="tech-tag">XChaCha20-Poly1305</span><span class="tech-tag">RustCrypto</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/backup-guard.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/backup-guard" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/backup-guard/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="files" data-tech="csharp" data-search="GameSave game-save Files, Games &amp; Vaults Dosya, Oyun ve Kasa Automatic game-save vault that waits for quiet writes, deduplicates by SHA-256, diffs versions and restores atomically. Oyun yazmayı bitirene dek bekleyen, SHA-256 ile tekilleştiren, sürüm farkı gösteren ve ya hep ya hiç geri yükleyen oyun kayıt kasası. C# / .NET 10 SQLite SHA-256 FileSystemWatcher">
+          <a class="shot-stage" href="projects/game-save.html" aria-label="GameSave details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/game-save/vault-dark-en.png" alt="GameSave — Game save snapshots" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Files, Games &amp; Vaults" data-tr="Dosya, Oyun ve Kasa">Files, Games &amp; Vaults</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.1.0</span>
+                <span class="badge badge-ok" data-en="115 unit + 17 UI pass" data-tr="115 birim + 17 arayüz geçti">115 unit + 17 UI pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/game-save.html">GameSave</a></h3>
+            <p class="card-desc" data-en="Automatic game-save vault that waits for quiet writes, deduplicates by SHA-256, diffs versions and restores atomically." data-tr="Oyun yazmayı bitirene dek bekleyen, SHA-256 ile tekilleştiren, sürüm farkı gösteren ve ya hep ya hiç geri yükleyen oyun kayıt kasası.">Automatic game-save vault that waits for quiet writes, deduplicates by SHA-256, diffs versions and restores atomically.</p>
+            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">SQLite</span><span class="tech-tag">SHA-256</span><span class="tech-tag">FileSystemWatcher</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/game-save.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/game-save" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/game-save/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="files" data-tech="csharp" data-search="ModVault mod-vault Files, Games &amp; Vaults Dosya, Oyun ve Kasa Offline deterministic game mod manager with Zip Slip/bomb protection, file conflict resolution, vanilla SHA-256 backup and shareable profiles. Zip Slip/bomba korumalı, dosya çakışması denetçili, SHA-256 vanilla yedekli ve profil paylaşımlı çevrimdışı mod yöneticisi. C# / .NET 10 SQLite WAL SHA-256 SafeZipExtractor">
+          <a class="shot-stage" href="projects/mod-vault.html" aria-label="ModVault details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/mod-vault/modvault-dark-en.png" alt="ModVault — Mods and conflict inspector" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Files, Games &amp; Vaults" data-tr="Dosya, Oyun ve Kasa">Files, Games &amp; Vaults</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.0.0</span>
+                <span class="badge badge-ok" data-en="3 integration + smoke pass" data-tr="3 entegrasyon + smoke geçti">3 integration + smoke pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/mod-vault.html">ModVault</a></h3>
+            <p class="card-desc" data-en="Offline deterministic game mod manager with Zip Slip/bomb protection, file conflict resolution, vanilla SHA-256 backup and shareable profiles." data-tr="Zip Slip/bomba korumalı, dosya çakışması denetçili, SHA-256 vanilla yedekli ve profil paylaşımlı çevrimdışı mod yöneticisi.">Offline deterministic game mod manager with Zip Slip/bomb protection, file conflict resolution, vanilla SHA-256 backup and shareable profiles.</p>
+            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">SQLite WAL</span><span class="tech-tag">SHA-256</span><span class="tech-tag">SafeZipExtractor</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/mod-vault.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/mod-vault" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/mod-vault/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="create" data-tech="rust" data-search="StoryForge story-forge Media &amp; Commerce Medya ve E-Ticaret Local-first novel and book writing studio where each book is a single SQLite file with chapters, timeline, world notes and EPUB 3 export. Her kitabın tek bir SQLite dosyası olduğu, bölümler, zaman çizelgesi, evren notları ve EPUB 3 dışa aktarımı sunan çevrimdışı yazma stüdyosu. Rust Tauri 2 TypeScript React SQLite">
+          <a class="shot-stage" href="projects/story-forge.html" aria-label="StoryForge details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/story-forge/write-light-en.png" alt="StoryForge — Chapter writing view" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Media &amp; Commerce" data-tr="Medya ve E-Ticaret">Media &amp; Commerce</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.0.0</span>
+                <span class="badge badge-ok" data-en="25 Rust + 7 JS + 12 UI" data-tr="25 Rust + 7 JS + 12 pencere">25 Rust + 7 JS + 12 UI</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/story-forge.html">StoryForge</a></h3>
+            <p class="card-desc" data-en="Local-first novel and book writing studio where each book is a single SQLite file with chapters, timeline, world notes and EPUB 3 export." data-tr="Her kitabın tek bir SQLite dosyası olduğu, bölümler, zaman çizelgesi, evren notları ve EPUB 3 dışa aktarımı sunan çevrimdışı yazma stüdyosu.">Local-first novel and book writing studio where each book is a single SQLite file with chapters, timeline, world notes and EPUB 3 export.</p>
+            <div class="tech-list"><span class="tech-tag">Rust</span><span class="tech-tag">Tauri 2</span><span class="tech-tag">TypeScript</span><span class="tech-tag">React</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/story-forge.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/story-forge" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/story-forge/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="create" data-tech="python" data-search="MockupForge mockup-forge Media &amp; Commerce Medya ve E-Ticaret Local product mockup studio with perspective/cylinder warping, automatic fold displacement, custom photo templates and cancellable batch ZIP export. Perspektif/silindir bükme, otomatik kıvrım uyumu, kendi fotoğrafından şablon ve iptal edilebilir toplu ZIP sunan yerel mockup stüdyosu. Python Pillow NumPy Canvas">
+          <a class="shot-stage" href="projects/mockup-forge.html" aria-label="MockupForge details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/mockup-forge/studio-light-en.png" alt="MockupForge — Mockup studio" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Media &amp; Commerce" data-tr="Medya ve E-Ticaret">Media &amp; Commerce</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.0.0</span>
+                <span class="badge badge-ok" data-en="61 unit + 10 UI pass" data-tr="61 birim + 10 arayüz geçti">61 unit + 10 UI pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/mockup-forge.html">MockupForge</a></h3>
+            <p class="card-desc" data-en="Local product mockup studio with perspective/cylinder warping, automatic fold displacement, custom photo templates and cancellable batch ZIP export." data-tr="Perspektif/silindir bükme, otomatik kıvrım uyumu, kendi fotoğrafından şablon ve iptal edilebilir toplu ZIP sunan yerel mockup stüdyosu.">Local product mockup studio with perspective/cylinder warping, automatic fold displacement, custom photo templates and cancellable batch ZIP export.</p>
+            <div class="tech-list"><span class="tech-tag">Python</span><span class="tech-tag">Pillow</span><span class="tech-tag">NumPy</span><span class="tech-tag">Canvas</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/mockup-forge.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/mockup-forge" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/mockup-forge/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="create" data-tech="python" data-search="VoiceForge voice-forge Media &amp; Commerce Medya ve E-Ticaret Offline audio cleaner and multi-speaker voice-over studio: STFT noise reduction, 80 Hz rumble filter, Peak/RMS loudness, waveform editing and batch ZIP. STFT gürültü azaltma, 80 Hz filtre, Peak/RMS normalizasyon, dalga formu editörü ve çok konuşmacılı yerel seslendirme stüdyosu. Python NumPy STFT DSP Windows SAPI">
+          <a class="shot-stage" href="projects/voice-forge.html" aria-label="VoiceForge details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/voice-forge/editor-dark-en.png" alt="VoiceForge — Waveform audio editor" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Media &amp; Commerce" data-tr="Medya ve E-Ticaret">Media &amp; Commerce</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.0.0</span>
+                <span class="badge badge-ok" data-en="77 unit + smoke pass" data-tr="77 birim + smoke geçti">77 unit + smoke pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/voice-forge.html">VoiceForge</a></h3>
+            <p class="card-desc" data-en="Offline audio cleaner and multi-speaker voice-over studio: STFT noise reduction, 80 Hz rumble filter, Peak/RMS loudness, waveform editing and batch ZIP." data-tr="STFT gürültü azaltma, 80 Hz filtre, Peak/RMS normalizasyon, dalga formu editörü ve çok konuşmacılı yerel seslendirme stüdyosu.">Offline audio cleaner and multi-speaker voice-over studio: STFT noise reduction, 80 Hz rumble filter, Peak/RMS loudness, waveform editing and batch ZIP.</p>
+            <div class="tech-list"><span class="tech-tag">Python</span><span class="tech-tag">NumPy</span><span class="tech-tag">STFT DSP</span><span class="tech-tag">Windows SAPI</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/voice-forge.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/voice-forge" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/voice-forge/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="create" data-tech="typescript" data-search="SubtitleForge subtitle-forge Media &amp; Commerce Medya ve E-Ticaret Zero-dependency offline subtitle studio: speech-snapping waveform, 12-rule broadcast QC (Netflix/BBC/YouTube), one-click repair and SRT/VTT/ASS/SBV batch ZIP. Bağımlılıksız çevrimdışı altyazı stüdyosu: konuşmaya mıknatıslanan dalga formu, 12 kurallı yayın denetimi, tek tık onarım ve SRT/VTT/ASS/SBV toplu ZIP. TypeScript Node.js Canvas Waveform Zero Dependencies">
+          <a class="shot-stage" href="projects/subtitle-forge.html" aria-label="SubtitleForge details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/subtitle-forge/studio-dark-en.png" alt="SubtitleForge — Waveform studio &amp; QC" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Media &amp; Commerce" data-tr="Medya ve E-Ticaret">Media &amp; Commerce</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.1.0</span>
+                <span class="badge badge-ok" data-en="105 unit + 14 UI + smoke" data-tr="105 birim + 14 arayüz + smoke">105 unit + 14 UI + smoke</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/subtitle-forge.html">SubtitleForge</a></h3>
+            <p class="card-desc" data-en="Zero-dependency offline subtitle studio: speech-snapping waveform, 12-rule broadcast QC (Netflix/BBC/YouTube), one-click repair and SRT/VTT/ASS/SBV batch ZIP." data-tr="Bağımlılıksız çevrimdışı altyazı stüdyosu: konuşmaya mıknatıslanan dalga formu, 12 kurallı yayın denetimi, tek tık onarım ve SRT/VTT/ASS/SBV toplu ZIP.">Zero-dependency offline subtitle studio: speech-snapping waveform, 12-rule broadcast QC (Netflix/BBC/YouTube), one-click repair and SRT/VTT/ASS/SBV batch ZIP.</p>
+            <div class="tech-list"><span class="tech-tag">TypeScript</span><span class="tech-tag">Node.js</span><span class="tech-tag">Canvas Waveform</span><span class="tech-tag">Zero Dependencies</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/subtitle-forge.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/subtitle-forge" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/subtitle-forge/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="create" data-tech="typescript" data-search="CreatorDesk creator-desk Media &amp; Commerce Medya ve E-Ticaret Offline video production desk: 6-stage Kanban, mirrored full-screen teleprompter, script-linked shot lists, multi-currency sponsor ledger and .ics/ZIP export. Çevrimdışı video yapım masası: 6 aşamalı Kanban, aynalamalı tam ekran prompter, çekim listesi, çok para birimli sponsor takibi ve .ics/ZIP dışa aktarma. TypeScript Node.js SQLite Teleprompter iCalendar">
+          <a class="shot-stage" href="projects/creator-desk.html" aria-label="CreatorDesk details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/creator-desk/creatordesk-light-en.png" alt="CreatorDesk — 6-stage production Kanban" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Media &amp; Commerce" data-tr="Medya ve E-Ticaret">Media &amp; Commerce</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.1.1</span>
+                <span class="badge badge-ok" data-en="74 unit + 27 UI pass" data-tr="74 birim + 27 arayüz geçti">74 unit + 27 UI pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/creator-desk.html">CreatorDesk</a></h3>
+            <p class="card-desc" data-en="Offline video production desk: 6-stage Kanban, mirrored full-screen teleprompter, script-linked shot lists, multi-currency sponsor ledger and .ics/ZIP export." data-tr="Çevrimdışı video yapım masası: 6 aşamalı Kanban, aynalamalı tam ekran prompter, çekim listesi, çok para birimli sponsor takibi ve .ics/ZIP dışa aktarma.">Offline video production desk: 6-stage Kanban, mirrored full-screen teleprompter, script-linked shot lists, multi-currency sponsor ledger and .ics/ZIP export.</p>
+            <div class="tech-list"><span class="tech-tag">TypeScript</span><span class="tech-tag">Node.js</span><span class="tech-tag">SQLite</span><span class="tech-tag">Teleprompter</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/creator-desk.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/creator-desk" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/creator-desk/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="ai" data-tech="python" data-search="DocMind doc-mind AI &amp; Docs Yapay Zekâ ve Belgeler Local research &amp; document search studio: incremental folder sync, Turkish-aware Boolean FTS5, exact page/section citations (p.N/§N) and Markdown digests. Yerel araştırma ve belge arama stüdyosu: artımlı klasör senkronu, Türkçe Boolean FTS5, sayfa/bölüm atıfları (p.N/§N) ve Markdown araştırma özeti. Python SQLite FTS5 PDF Parser Optional Ollama">
+          <a class="shot-stage" href="projects/doc-mind.html" aria-label="DocMind details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/doc-mind/docmind-dark-en.png" alt="DocMind — Search with exact page citations" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="AI &amp; Docs" data-tr="Yapay Zekâ ve Belgeler">AI &amp; Docs</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.1.0</span>
+                <span class="badge badge-ok" data-en="91 unit + 22 UI pass" data-tr="91 birim + 22 arayüz geçti">91 unit + 22 UI pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/doc-mind.html">DocMind</a></h3>
+            <p class="card-desc" data-en="Local research &amp; document search studio: incremental folder sync, Turkish-aware Boolean FTS5, exact page/section citations (p.N/§N) and Markdown digests." data-tr="Yerel araştırma ve belge arama stüdyosu: artımlı klasör senkronu, Türkçe Boolean FTS5, sayfa/bölüm atıfları (p.N/§N) ve Markdown araştırma özeti.">Local research &amp; document search studio: incremental folder sync, Turkish-aware Boolean FTS5, exact page/section citations (p.N/§N) and Markdown digests.</p>
+            <div class="tech-list"><span class="tech-tag">Python</span><span class="tech-tag">SQLite FTS5</span><span class="tech-tag">PDF Parser</span><span class="tech-tag">Optional Ollama</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/doc-mind.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/doc-mind" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/doc-mind/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="ai" data-tech="python" data-search="ModelBench model-bench AI &amp; Docs Yapay Zekâ ve Belgeler Local LLM benchmark &amp; blind arena: streaming TTFT, P50/P95/P99 token latency, GPU temp/VRAM/RAM guardrails, Elo duels and JSON/Python/Turkish format checks. Yerel LLM performans ve kör düello aracı: ilk token süresi, P50/P95/P99 gecikme, GPU sıcaklık/VRAM/RAM sınırları, Elo ve JSON/Python/Türkçe biçim denetimleri. Python SQLite Ollama nvidia-smi">
+          <a class="shot-stage" href="projects/model-bench.html" aria-label="ModelBench details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/model-bench/modelbench-dark-en.png" alt="ModelBench — Real streaming runs on RTX 4060" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="AI &amp; Docs" data-tr="Yapay Zekâ ve Belgeler">AI &amp; Docs</span>
+              <div class="badges">
+                
+                <span class="badge badge-ver">v1.1.1</span>
+                <span class="badge badge-ok" data-en="83 unit + 40 UI pass" data-tr="83 birim + 40 arayüz geçti">83 unit + 40 UI pass</span>
+              </div>
+            </div>
+            <h3 class="card-title"><a href="projects/model-bench.html">ModelBench</a></h3>
+            <p class="card-desc" data-en="Local LLM benchmark &amp; blind arena: streaming TTFT, P50/P95/P99 token latency, GPU temp/VRAM/RAM guardrails, Elo duels and JSON/Python/Turkish format checks." data-tr="Yerel LLM performans ve kör düello aracı: ilk token süresi, P50/P95/P99 gecikme, GPU sıcaklık/VRAM/RAM sınırları, Elo ve JSON/Python/Türkçe biçim denetimleri.">Local LLM benchmark &amp; blind arena: streaming TTFT, P50/P95/P99 token latency, GPU temp/VRAM/RAM guardrails, Elo duels and JSON/Python/Turkish format checks.</p>
+            <div class="tech-list"><span class="tech-tag">Python</span><span class="tech-tag">SQLite</span><span class="tech-tag">Ollama</span><span class="tech-tag">nvidia-smi</span></div>
+            <div class="card-actions">
+              <a class="btn btn-sm btn-primary" href="projects/model-bench.html" data-en="Details" data-tr="İncele">Details</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/model-bench" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/model-bench/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="surface interactive catalog-card" data-cat="it" data-tech="csharp" data-search="Mihenk mihenk Systems &amp; IT Sistem ve BT One Windows program unifying 9 tools: PC health, internet outages, network devices, ports, firewall, disk space, files and support bundles. 9 aracı birleştiren tek Windows programı: PC sağlığı, internet kesintileri, ağ cihazları, portlar, güvenlik duvarı, disk alanı, dosyalar ve destek paketi. C# / .NET 10 WinForms + WebView2 SQLite WAL xUnit">
+          <a class="shot-stage" href="projects/mihenk.html" aria-label="Mihenk details">
+            <div class="shot-frame">
+              <img src="assets/screenshots/mihenk-checks-dark-en.png" alt="Mihenk screenshot" loading="lazy" decoding="async">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="cat-label" data-en="Systems &amp; IT" data-tr="Sistem ve BT">Systems &amp; IT</span>
+              <div class="badges">
+                <span class="badge" data-en="Classic" data-tr="Klasik">Classic</span>
+                <span class="badge badge-ver">v0.4.1</span>
                 <span class="badge badge-ok" data-en="250 / 250 tests" data-tr="250 / 250 test">250 / 250 tests</span>
               </div>
             </div>
             <h3 class="card-title"><a href="projects/mihenk.html">Mihenk</a></h3>
-            <p class="card-desc" data-en="One Windows program for PC health, internet outages, network devices, ports, firewall, disk space, files and support bundles. Everything runs locally, without an account." data-tr="Bilgisayar sağlığı, internet kesintileri, ağdaki cihazlar, portlar, güvenlik duvarı, disk alanı, dosyalar ve destek paketi için tek Windows programı. Her şey bilgisayarında çalışır, hesap istemez.">One Windows program for PC health, internet outages, network devices, ports, firewall, disk space, files and support bundles. Everything runs locally, without an account.</p>
+            <p class="card-desc" data-en="One Windows program unifying 9 tools: PC health, internet outages, network devices, ports, firewall, disk space, files and support bundles." data-tr="9 aracı birleştiren tek Windows programı: PC sağlığı, internet kesintileri, ağ cihazları, portlar, güvenlik duvarı, disk alanı, dosyalar ve destek paketi.">One Windows program unifying 9 tools: PC health, internet outages, network devices, ports, firewall, disk space, files and support bundles.</p>
             <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">SQLite WAL</span><span class="tech-tag">xUnit</span></div>
             <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/mihenk.html" data-en="Case Study &rarr;" data-tr="İncele &rarr;">Case Study &rarr;</a>
+              <a class="btn btn-sm btn-primary" href="projects/mihenk.html" data-en="Details" data-tr="İncele">Details</a>
               <a class="btn btn-sm" href="https://github.com/zaferaltun05/mihenk" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/mihenk/releases/download/v0.4.1/Mihenk-0.4.1-win-x64.zip" data-en="Download" data-tr="İndir">Download</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/mihenk/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
             </div>
           </div>
         </article>
-        <article class="bento-tile interactive feat-card" data-project-card>
+        <article class="surface interactive catalog-card" data-cat="create" data-tech="csharp" data-search="PrintReady print-ready Media &amp; Commerce Medya ve E-Ticaret Print and DTF/sublimation image quality inspector: DPI, transparency, detached pixel islands, halo residue heatmap and batch check. Baskı ve DTF/süblimasyon görseli kalite kontrol aracı: DPI, şeffaflık, kopuk piksel adacıkları, yarı saydam kalıntı ısı haritası ve toplu kontrol. C# / .NET 10 WinForms + WebView2 Pixel Island Engine">
           <a class="shot-stage" href="projects/print-ready.html" aria-label="PrintReady details">
             <div class="shot-frame">
-              <img src="assets/screenshots/print-ready-app-dark-en.png" alt="PrintReady application screenshot" loading="lazy" width="720" height="450">
+              <img src="assets/screenshots/print-ready-app-dark-en.png" alt="PrintReady screenshot" loading="lazy" decoding="async">
             </div>
           </a>
           <div class="card-body">
-            <div class="card-top">
-              <span class="card-idx">02 // PRINT-READY</span>
+            <div class="card-meta">
+              <span class="cat-label" data-en="Media &amp; Commerce" data-tr="Medya ve E-Ticaret">Media &amp; Commerce</span>
               <div class="badges">
-                <span class="badge badge-ver" data-gh-repo="zaferaltun05/print-ready" data-gh-version>v1.3.1</span>
+                <span class="badge" data-en="Classic" data-tr="Klasik">Classic</span>
+                <span class="badge badge-ver">v1.3.1</span>
                 <span class="badge badge-ok" data-en="8 / 8 tests" data-tr="8 / 8 test">8 / 8 tests</span>
               </div>
             </div>
             <h3 class="card-title"><a href="projects/print-ready.html">PrintReady</a></h3>
-            <p class="card-desc" data-en="Print and DTF/sublimation image quality inspector: DPI, transparency, detached pixel islands, semi-transparent halo residue heatmap, and batch check." data-tr="Baskı ve DTF/süblimasyon görseli kalite kontrol aracı: DPI, şeffaflık, kopuk piksel adacıkları, yarı saydam kalıntı ısı haritası ve toplu kontrol.">Print and DTF/sublimation image quality inspector: DPI, transparency, detached pixel islands, semi-transparent halo residue heatmap, and batch check.</p>
-            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">Pixel Island Engine</span><span class="tech-tag">xUnit</span></div>
+            <p class="card-desc" data-en="Print and DTF/sublimation image quality inspector: DPI, transparency, detached pixel islands, halo residue heatmap and batch check." data-tr="Baskı ve DTF/süblimasyon görseli kalite kontrol aracı: DPI, şeffaflık, kopuk piksel adacıkları, yarı saydam kalıntı ısı haritası ve toplu kontrol.">Print and DTF/sublimation image quality inspector: DPI, transparency, detached pixel islands, halo residue heatmap and batch check.</p>
+            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">WinForms + WebView2</span><span class="tech-tag">Pixel Island Engine</span></div>
             <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/print-ready.html" data-en="Case Study &rarr;" data-tr="İncele &rarr;">Case Study &rarr;</a>
+              <a class="btn btn-sm btn-primary" href="projects/print-ready.html" data-en="Details" data-tr="İncele">Details</a>
               <a class="btn btn-sm" href="https://github.com/zaferaltun05/print-ready" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/print-ready/releases/download/v1.3.1/PrintReady-1.3.1-win-x64.zip" data-en="Download" data-tr="İndir">Download</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/print-ready/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
             </div>
           </div>
         </article>
-        <article class="bento-tile interactive feat-card" data-project-card>
+        <article class="surface interactive catalog-card" data-cat="it" data-tech="csharp" data-search="ServerDeck server-deck Systems &amp; IT Sistem ve BT Lightweight self-hosted server monitor with secure first-run setup, real-time CPU/RAM history charts and Windows/Linux collectors. Güvenli ilk kurulum, gerçek zamanlı CPU/RAM geçmiş grafikleri, Windows/Linux toplayıcıları ve Docker/systemd desteği sunan hafif sunucu paneli. C# / .NET 10 ASP.NET Core Docker + systemd">
           <a class="shot-stage" href="projects/server-deck.html" aria-label="ServerDeck details">
             <div class="shot-frame">
-              <img src="assets/screenshots/server-deck-app-dark-en.png" alt="ServerDeck application screenshot" loading="lazy" width="720" height="450">
+              <img src="assets/screenshots/server-deck-app-dark-en.png" alt="ServerDeck screenshot" loading="lazy" decoding="async">
             </div>
           </a>
           <div class="card-body">
-            <div class="card-top">
-              <span class="card-idx">03 // SERVER-DECK</span>
+            <div class="card-meta">
+              <span class="cat-label" data-en="Systems &amp; IT" data-tr="Sistem ve BT">Systems &amp; IT</span>
               <div class="badges">
-                <span class="badge badge-ver" data-gh-repo="zaferaltun05/server-deck" data-gh-version>v1.2.1</span>
+                <span class="badge" data-en="Classic" data-tr="Klasik">Classic</span>
+                <span class="badge badge-ver">v1.2.1</span>
                 <span class="badge badge-ok" data-en="5 / 5 tests" data-tr="5 / 5 test">5 / 5 tests</span>
               </div>
             </div>
             <h3 class="card-title"><a href="projects/server-deck.html">ServerDeck</a></h3>
-            <p class="card-desc" data-en="Lightweight self-hosted server monitor with secure first-run admin setup, real-time CPU/RAM history charts, Windows and Linux collectors, and Docker/systemd deploy." data-tr="Güvenli ilk kurulum akışı, gerçek zamanlı CPU/RAM geçmiş grafikleri, Windows/Linux toplayıcıları ve Docker/systemd desteği sunan hafif sunucu paneli.">Lightweight self-hosted server monitor with secure first-run admin setup, real-time CPU/RAM history charts, Windows and Linux collectors, and Docker/systemd deploy.</p>
-            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">ASP.NET Core</span><span class="tech-tag">Zero Runtime NuGet</span><span class="tech-tag">Docker + systemd</span></div>
+            <p class="card-desc" data-en="Lightweight self-hosted server monitor with secure first-run setup, real-time CPU/RAM history charts and Windows/Linux collectors." data-tr="Güvenli ilk kurulum, gerçek zamanlı CPU/RAM geçmiş grafikleri, Windows/Linux toplayıcıları ve Docker/systemd desteği sunan hafif sunucu paneli.">Lightweight self-hosted server monitor with secure first-run setup, real-time CPU/RAM history charts and Windows/Linux collectors.</p>
+            <div class="tech-list"><span class="tech-tag">C# / .NET 10</span><span class="tech-tag">ASP.NET Core</span><span class="tech-tag">Docker + systemd</span></div>
             <div class="card-actions">
-              <a class="btn btn-sm btn-primary" href="projects/server-deck.html" data-en="Case Study &rarr;" data-tr="İncele &rarr;">Case Study &rarr;</a>
+              <a class="btn btn-sm btn-primary" href="projects/server-deck.html" data-en="Details" data-tr="İncele">Details</a>
               <a class="btn btn-sm" href="https://github.com/zaferaltun05/server-deck" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn btn-sm" href="https://github.com/zaferaltun05/server-deck/releases/download/v1.2.1/ServerDeck-1.2.1-win-x64.zip" data-en="Download" data-tr="İndir">Download</a>
+              <a class="btn btn-sm" href="https://github.com/zaferaltun05/server-deck/releases/latest" target="_blank" rel="noopener" data-en="Download" data-tr="İndir">Download</a>
             </div>
           </div>
         </article>
         </div>
-      </div>
-    </section>
 
-    <section class="section" id="more-tools">
-      <div class="container">
-        <div class="sec-head">
-          <div>
-            <span class="sec-eyebrow">// 02_INSIDE_MIHENK</span>
-            <h2 data-en="What is inside Mihenk" data-tr="Mihenk&#x27;in içinde ne var">What is inside Mihenk</h2>
-            <p class="sec-sub" data-en="Nine small tools that used to be separate programs, rebuilt as one." data-tr="Eskiden ayrı olan dokuz küçük aracın tek programda toplanmış hâli.">Nine small tools that used to be separate programs, rebuilt as one.</p>
-          </div>
-        </div>
-
-        <div class="compact-bento three">
-        <article class="bento-tile interactive compact-card">
-          <a class="shot-stage" href="projects/mihenk.html" tabindex="-1" aria-hidden="true">
-            <div class="shot-frame"><img src="assets/screenshots/mihenk-checks-dark-en.png" alt="" loading="lazy" width="480" height="309"></div>
-          </a>
-          <div class="card-body">
-            <h3 class="card-title" data-en="Checks" data-tr="Kontroller">Checks</h3>
-            <p class="card-desc" data-en="Disk, updates, drivers, startup, services, errors and battery in one list, with what to do about each." data-tr="Disk, güncellemeler, sürücüler, başlangıç, hizmetler, hatalar ve pil tek listede, her biri için ne yapılacağıyla.">Disk, updates, drivers, startup, services, errors and battery in one list, with what to do about each.</p>
-          </div>
-        </article>
-        <article class="bento-tile interactive compact-card">
-          <a class="shot-stage" href="projects/mihenk.html" tabindex="-1" aria-hidden="true">
-            <div class="shot-frame"><img src="assets/screenshots/mihenk-devices-dark-en.png" alt="" loading="lazy" width="480" height="309"></div>
-          </a>
-          <div class="card-body">
-            <h3 class="card-title" data-en="Internet and network" data-tr="İnternet ve ağ">Internet and network</h3>
-            <p class="card-desc" data-en="Outage history with a PDF report for the provider, a step-by-step network test, devices on the network, ports in use and firewall rules." data-tr="Sağlayıcıya gösterilecek PDF raporlu kesinti geçmişi, adım adım ağ testi, ağdaki cihazlar, kullanılan portlar ve güvenlik duvarı kuralları.">Outage history with a PDF report for the provider, a step-by-step network test, devices on the network, ports in use and firewall rules.</p>
-          </div>
-        </article>
-        <article class="bento-tile interactive compact-card">
-          <a class="shot-stage" href="projects/mihenk.html" tabindex="-1" aria-hidden="true">
-            <div class="shot-frame"><img src="assets/screenshots/mihenk-disk-dark-en.png" alt="" loading="lazy" width="480" height="309"></div>
-          </a>
-          <div class="card-body">
-            <h3 class="card-title" data-en="Disk and files" data-tr="Disk ve dosyalar">Disk and files</h3>
-            <p class="card-desc" data-en="A map of what takes up space, copies of the same file, bulk renaming with undo, and covering personal data in documents." data-tr="Neyin yer kapladığını gösteren harita, kopya dosyalar, geri alınabilen toplu düzenleme ve belgelerdeki kişisel bilgileri karartma.">A map of what takes up space, copies of the same file, bulk renaming with undo, and covering personal data in documents.</p>
-          </div>
-        </article>
+        <div id="catalog-empty" class="empty-state" role="status" aria-live="polite">
+          <p data-en="No projects match the current search or filter combination." data-tr="Mevcut arama veya filtrelerle eşleşen proje bulunamadı.">No projects match the current search or filter combination.</p>
+          <button id="catalog-reset" class="btn btn-primary" type="button" data-en="Reset filters" data-tr="Filtreleri sıfırla">Reset filters</button>
         </div>
       </div>
     </section>
 
-    <section class="section" id="troubleshooting">
+    <section class="section" id="inside-mihenk">
       <div class="container">
         <div class="sec-head">
           <div>
-            <h2 data-en="Troubleshooting notes" data-tr="Sorun çözme notları">Troubleshooting notes</h2>
-            <p class="sec-sub" data-en="Real problems from a Windows PC, from the first symptom to the tested fix." data-tr="Bir Windows bilgisayardaki gerçek sorunlar; ilk belirtiden denenmiş çözüme kadar.">Real problems from a Windows PC, from the first symptom to the tested fix.</p>
+            <h2 data-en="Inside Mihenk" data-tr="Mihenk&#x27;in İçindekiler">Inside Mihenk</h2>
+            <p class="sec-sub" data-en="Nine earlier Windows diagnostic tools consolidated into one local-first program (v0.4.1, 250 automated tests)." data-tr="Daha önce ayrı olan dokuz Windows teşhis aracının tek yerel programda birleşmiş hâli (v0.4.1, 250 otomatik test).">Nine earlier Windows diagnostic tools consolidated into one local-first program (v0.4.1, 250 automated tests).</p>
           </div>
+          <a class="btn btn-sm" href="projects/mihenk.html" data-en="Open Mihenk page" data-tr="Mihenk sayfasını aç">Open Mihenk page</a>
         </div>
-        <div class="compact-bento three">
-          <article class="bento-tile interactive compact-card">
+
+        <div class="compact-bento">
+          <article class="surface interactive compact-card">
+            <a class="shot-stage" href="projects/mihenk.html" tabindex="-1" aria-hidden="true">
+              <div class="shot-frame"><img src="assets/screenshots/mihenk-checks-dark-en.png" alt="" loading="lazy"></div>
+            </a>
+            <div class="card-body">
+              <h3 class="card-title" data-en="System checks" data-tr="Sistem kontrolleri">System checks</h3>
+              <p class="card-desc" data-en="Disk, updates, drivers, startup, services, errors and battery in one list, with clear next actions." data-tr="Disk, güncellemeler, sürücüler, başlangıç, hizmetler, hatalar ve pil tek listede, her biri için net çözüm adımlarıyla.">Disk, updates, drivers, startup, services, errors and battery in one list, with clear next actions.</p>
+            </div>
+          </article>
+          <article class="surface interactive compact-card">
+            <a class="shot-stage" href="projects/mihenk.html" tabindex="-1" aria-hidden="true">
+              <div class="shot-frame"><img src="assets/screenshots/mihenk-devices-dark-en.png" alt="" loading="lazy"></div>
+            </a>
+            <div class="card-body">
+              <h3 class="card-title" data-en="Internet and network" data-tr="İnternet ve ağ">Internet and network</h3>
+              <p class="card-desc" data-en="Outage history with a PDF report for the ISP, step-by-step network tests, LAN devices, open ports and firewall rules." data-tr="Sağlayıcıya sunulacak PDF raporlu kesinti geçmişi, adım adım ağ testi, yerel ağ cihazları, açık portlar ve güvenlik duvarı kuralları.">Outage history with a PDF report for the ISP, step-by-step network tests, LAN devices, open ports and firewall rules.</p>
+            </div>
+          </article>
+          <article class="surface interactive compact-card">
+            <a class="shot-stage" href="projects/mihenk.html" tabindex="-1" aria-hidden="true">
+              <div class="shot-frame"><img src="assets/screenshots/mihenk-disk-dark-en.png" alt="" loading="lazy"></div>
+            </a>
+            <div class="card-body">
+              <h3 class="card-title" data-en="Disk and files" data-tr="Disk ve dosyalar">Disk and files</h3>
+              <p class="card-desc" data-en="Storage map, duplicate finder, undoable bulk renaming and redacting personal data in PDFs and images." data-tr="Disk haritası, kopya dosyalar, geri alınabilen toplu adlandırma ve PDF/resimlerdeki kişisel bilgileri karartma.">Storage map, duplicate finder, undoable bulk renaming and redacting personal data in PDFs and images.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="troubleshooting">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 data-en="Troubleshooting Notes" data-tr="Sorun Çözme Notları">Troubleshooting Notes</h2>
+            <p class="sec-sub" data-en="Three real problems diagnosed on a Windows PC, from first symptom to verified fix." data-tr="Bir Windows bilgisayarda karşılaşılan üç gerçek sorun; ilk belirtiden doğrulanmış çözüme kadar.">Three real problems diagnosed on a Windows PC, from first symptom to verified fix.</p>
+          </div>
+          <a class="btn btn-sm" href="projects/troubleshooting.html" data-en="Read all notes" data-tr="Tüm notları oku">Read all notes</a>
+        </div>
+        <div class="compact-bento">
+          <article class="surface interactive compact-card">
             <div class="card-body">
               <h3 class="card-title"><a href="projects/troubleshooting.html#unreliable-connection" data-en="A site that is reachable and unreachable at the same time" data-tr="Hem açılan hem açılmayan site">A site that is reachable and unreachable at the same time</a></h3>
-              <p class="card-desc" data-en="The network test said google.com could not be reached, but the internet was working." data-tr="Ağ testi google.com için erişilemiyor diyordu, ama internet çalışıyordu.">The network test said google.com could not be reached, but the internet was working.</p>
+              <p class="card-desc" data-en="The network test reported google.com as unreachable while the browser loaded pages normally." data-tr="Ağ testi google.com için erişilemiyor diyordu, ancak tarayıcı sayfaları sorunsuz açıyordu.">The network test reported google.com as unreachable while the browser loaded pages normally.</p>
             </div>
           </article>
-          <article class="bento-tile interactive compact-card">
+          <article class="surface interactive compact-card">
             <div class="card-body">
               <h3 class="card-title"><a href="projects/troubleshooting.html#firewall-rule" data-en="A firewall rule that blocked nothing" data-tr="Hiçbir şeyi engellemeyen güvenlik duvarı kuralı">A firewall rule that blocked nothing</a></h3>
-              <p class="card-desc" data-en="A rule to block a test program was added without an error, yet the program still went online." data-tr="Bir deneme programını engelleyen kural hatasız eklendi, ama program yine de internete çıkıyordu.">A rule to block a test program was added without an error, yet the program still went online.</p>
+              <p class="card-desc" data-en="An outbound block rule was created without error, yet the test executable still connected online." data-tr="Bir deneme programını engelleyen kural hatasız eklendi, ancak program yine de internete çıkıyordu.">An outbound block rule was created without error, yet the test executable still connected online.</p>
             </div>
           </article>
-          <article class="bento-tile interactive compact-card">
+          <article class="surface interactive compact-card">
             <div class="card-body">
               <h3 class="card-title"><a href="projects/troubleshooting.html#dns-cache" data-en="An error message nobody could read" data-tr="Okunamayan hata mesajı">An error message nobody could read</a></h3>
-              <p class="card-desc" data-en="Clearing the DNS cache failed on Windows 11, and the Turkish error text came out garbled." data-tr="Windows 11’de DNS önbelleğini temizlemek başarısız oldu, Türkçe hata metni de bozuk çıktı.">Clearing the DNS cache failed on Windows 11, and the Turkish error text came out garbled.</p>
+              <p class="card-desc" data-en="Clearing the DNS cache failed on Windows 11, and the Turkish error output came back garbled." data-tr="Windows 11'de DNS önbelleğini temizleme başarısız oldu ve Türkçe hata metni bozuk karakterlerle döndü.">Clearing the DNS cache failed on Windows 11, and the Turkish error output came back garbled.</p>
             </div>
           </article>
         </div>
@@ -258,51 +883,47 @@
       <div class="container">
         <div class="sec-head">
           <div>
-            <span class="sec-eyebrow">// 03_SKILLS_AND_METHODOLOGY</span>
-            <h2 data-en="Capabilities, Stack &amp; Workflow" data-tr="Yetenekler, Teknoloji Yığını ve Süreç">Capabilities, Stack &amp; Workflow</h2>
-            <p class="sec-sub" data-en="Grounded in real tooling, automated verification, and transparent engineering notes." data-tr="Gerçek araçlar, otomatik doğrulama ve şeffaf mühendislik notlarına dayanır.">Grounded in real tooling, automated verification, and transparent engineering notes.</p>
+            <h2 data-en="Capabilities, Stack &amp; Engineering Standards" data-tr="Yetenekler, Teknoloji Yığını ve Mühendislik Standartları">Capabilities, Stack &amp; Engineering Standards</h2>
+            <p class="sec-sub" data-en="Local-first architecture, automated verification and transparent disclosure of test scope." data-tr="Yerel mimari, otomatik doğrulama ve test kapsamının şeffaf paylaşımı.">Local-first architecture, automated verification and transparent disclosure of test scope.</p>
           </div>
         </div>
 
         <div class="skills-bento">
-          <div class="bento-tile skill-tile">
-            <span class="tile-kicker">// CORE_DOMAINS</span>
-            <h3 data-en="IT &amp; Systems Focus" data-tr="BT ve Sistem Odak Alanları">IT &amp; Systems Focus</h3>
+          <div class="surface skill-tile">
+            <h3 data-en="Core Focus Areas" data-tr="Temel Odak Alanları">Core Focus Areas</h3>
             <ul class="skill-list">
-              <li data-en="IT Support &amp; Windows 10/11 Troubleshooting" data-tr="BT Destek ve Windows 10/11 Sorun Giderme">IT Support &amp; Windows 10/11 Troubleshooting</li>
-              <li data-en="Network Diagnostics (DNS, ICMP, TCP, HTTP)" data-tr="Ağ Teşhisi (DNS, ICMP, TCP, HTTP)">Network Diagnostics (DNS, ICMP, TCP, HTTP)</li>
-              <li data-en="Windows &amp; Linux System Administration" data-tr="Windows ve Linux Sistem Yönetimi">Windows &amp; Linux System Administration</li>
-              <li data-en="Local-First Desktop &amp; CLI Automation" data-tr="Yerel Masaüstü ve CLI Otomasyonu">Local-First Desktop &amp; CLI Automation</li>
-              <li data-en="Cisco Networking Academy (Packet Tracer)" data-tr="Cisco Networking Academy (Packet Tracer)">Cisco Networking Academy (Packet Tracer)</li>
+              <li data-en="IT Support &amp; Windows 10/11 Systems Troubleshooting" data-tr="BT Destek ve Windows 10/11 Sistem Sorun Giderme">IT Support &amp; Windows 10/11 Systems Troubleshooting</li>
+              <li data-en="Network Diagnostics (DNS, VLAN, ACL, NAT, ICMP, TCP/HTTP)" data-tr="Ağ Teşhisi (DNS, VLAN, ACL, NAT, ICMP, TCP/HTTP)">Network Diagnostics (DNS, VLAN, ACL, NAT, ICMP, TCP/HTTP)</li>
+              <li data-en="Windows &amp; Linux Server Administration (Docker, SSH, systemd)" data-tr="Windows ve Linux Sunucu Yönetimi (Docker, SSH, systemd)">Windows &amp; Linux Server Administration (Docker, SSH, systemd)</li>
+              <li data-en="Local-First Desktop, Cryptography &amp; Automation Tooling" data-tr="Yerel Masaüstü, Şifreleme ve Otomasyon Araçları">Local-First Desktop, Cryptography &amp; Automation Tooling</li>
+              <li data-en="AI Agent Workflows &amp; Local LLM Evaluation" data-tr="Yapay Zekâ Ajan İş Akışları ve Yerel LLM Ölçümü">AI Agent Workflows &amp; Local LLM Evaluation</li>
             </ul>
           </div>
 
-          <div class="bento-tile skill-tile">
-            <span class="tile-kicker">// TECH_STACK</span>
+          <div class="surface skill-tile">
             <h3 data-en="Technologies &amp; Tooling" data-tr="Teknolojiler ve Araçlar">Technologies &amp; Tooling</h3>
             <div class="stack-pills">
               <span class="stack-pill">C# / .NET 10</span>
               <span class="stack-pill">WinForms + WebView2</span>
               <span class="stack-pill">ASP.NET Core</span>
-              <span class="stack-pill">SQLite WAL</span>
-              <span class="stack-pill">WMI / PowerShell</span>
-              <span class="stack-pill">xUnit</span>
-              <span class="stack-pill">Docker &amp; systemd</span>
-              <span class="stack-pill">GitHub Actions</span>
-              <span class="stack-pill">Python</span>
               <span class="stack-pill">TypeScript</span>
-              <span class="stack-pill">Node.js</span>
-              <span class="stack-pill">PostgreSQL</span>
-              <span class="stack-pill">React / Next.js</span>
-              <span class="stack-pill">Unity / Lua</span>
+              <span class="stack-pill">Node.js 22/24</span>
+              <span class="stack-pill">React</span>
+              <span class="stack-pill">Python 3.11+</span>
+              <span class="stack-pill">Pillow / NumPy</span>
+              <span class="stack-pill">Rust / Tauri 2</span>
+              <span class="stack-pill">RustCrypto / rustls</span>
+              <span class="stack-pill">SQLite WAL / FTS5</span>
+              <span class="stack-pill">xUnit / pytest</span>
+              <span class="stack-pill">Docker &amp; SSH</span>
+              <span class="stack-pill">GitHub Actions</span>
             </div>
           </div>
 
-          <div class="bento-tile skill-tile">
-            <span class="tile-kicker">// TRANSPARENCY</span>
-            <h3 data-en="AI-Assisted Development" data-tr="Yapay Zekâ Destekli Geliştirme">AI-Assisted Development</h3>
-            <p data-en="These projects were built through an AI-assisted engineering workflow combining human product direction, architecture decisions, and independent audit with AI coding assistants." data-tr="Bu projeler; insan ürün yönlendirmesi, mimari kararlar ve bağımsız denetim ile yapay zekâ kodlama asistanlarını birleştiren bir mühendislik süreciyle geliştirildi.">These projects were built through an AI-assisted engineering workflow combining human product direction, architecture decisions, and independent audit with AI coding assistants.</p>
-            <p data-en="Every repo includes automated tests, CI workflows, Dependabot, SHA-256 release verification, and explicit notes on environment-specific tests that were not run (such as 24-hour soak runs or physical multi-OEM laptop hardware)." data-tr="Her repoda otomatik testler, CI iş akışları, Dependabot, SHA-256 sürüm doğrulaması ve yerel ortamda çalıştırılamayan testlerin (24 saatlik kararlılık veya çoklu-OEM fiziksel laptop donanımı gibi) açık notları yer alır.">Every repo includes automated tests, CI workflows, Dependabot, SHA-256 release verification, and explicit notes on environment-specific tests that were not run (such as 24-hour soak runs or physical multi-OEM laptop hardware).</p>
+          <div class="surface skill-tile">
+            <h3 data-en="Transparent AI-Assisted Process" data-tr="Şeffaf Yapay Zekâ Destekli Süreç">Transparent AI-Assisted Process</h3>
+            <p data-en="These projects are built through a structured engineering workflow combining human product direction, architecture decisions and independent cross-agent review." data-tr="Bu projeler; insan ürün yönlendirmesi, mimari kararlar ve bağımsız çapraz denetimi birleştiren disiplinli bir mühendislik süreciyle geliştirildi.">These projects are built through a structured engineering workflow combining human product direction, architecture decisions and independent cross-agent review.</p>
+            <p data-en="Every repository ships with automated tests, SHA-256 checksums, zero telemetry and explicit KNOWN_LIMITATIONS notes documenting what was not tested on physical hardware." data-tr="Her depo otomatik testler, SHA-256 doğrulama özetleri, sıfır telemetri ve fiziksel donanımda denenmeyen kısımları açıkça belirten KNOWN_LIMITATIONS notları içerir.">Every repository ships with automated tests, SHA-256 checksums, zero telemetry and explicit KNOWN_LIMITATIONS notes documenting what was not tested on physical hardware.</p>
           </div>
         </div>
       </div>
@@ -311,11 +932,10 @@
 
   <footer class="site-footer" id="contact">
     <div class="container">
-      <div class="bento-tile footer-cta">
+      <div class="surface footer-cta">
         <div>
-          <span class="tile-kicker" style="margin-bottom:6px">// 04_GET_IN_TOUCH</span>
-          <h3 data-en="Open to IT Support &amp; Junior Systems Opportunities" data-tr="BT Destek ve Junior Sistem Yönetimi Fırsatlarına Açık">Open to IT Support &amp; Junior Systems Opportunities</h3>
-          <p data-en="Based in Istanbul · Computer Engineering studies on hold (International Balkan University, former president of IBU Esports)." data-tr="İstanbul · Bilgisayar Mühendisliği, kaydı dondurulmuş (Uluslararası Balkan Üniversitesi, eski IBU Esports başkanı).">Based in Istanbul · Computer Engineering studies on hold (International Balkan University, former president of IBU Esports).</p>
+          <h3 data-en="Open to IT Support, Systems &amp; Software Opportunities" data-tr="BT Destek, Sistem Yönetimi ve Yazılım Fırsatlarına Açık">Open to IT Support, Systems &amp; Software Opportunities</h3>
+          <p data-en="Based in Istanbul · Computer Engineering studies on hold (International Balkan University)." data-tr="İstanbul · Bilgisayar Mühendisliği, kaydı dondurulmuş (Uluslararası Balkan Üniversitesi).">Based in Istanbul · Computer Engineering studies on hold (International Balkan University).</p>
         </div>
         <div class="hero-actions">
           <a class="btn btn-primary" href="mailto:zafer.s.altun@gmail.com" data-en="Email Zafer" data-tr="E-posta Gönder">Email Zafer</a>

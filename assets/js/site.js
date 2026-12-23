@@ -1,67 +1,196 @@
-/* Portfolio interactivity: Theme, EN/TR i18n, Filters, Enhanced Lightbox, Live GitHub Release Sync */
+/* Portfolio interactivity: Theme, EN/TR i18n, Live Search + Category/Tech Filters, Mobile Menu, Lightbox */
 (function () {
   'use strict';
 
   const THEME_KEY = 'zafer_portfolio_theme';
   const LANG_KEY = 'zafer_portfolio_lang';
-  const GH_CACHE_PREFIX = 'zafer_gh_rel_';
-  const GH_CACHE_TTL_MS = 15 * 60 * 1000;
 
-  // 1. Theme (Default Dark, respects saved preference or OS)
+  // 1. Theme (Dark / Light)
   function getPreferredTheme() {
-    const saved = localStorage.getItem(THEME_KEY);
-    if (saved === 'light' || saved === 'dark') return saved;
+    try {
+      const saved = localStorage.getItem(THEME_KEY);
+      if (saved === 'light' || saved === 'dark') return saved;
+    } catch (_) {}
     return window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
   }
+
   function applyTheme(theme) {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem(THEME_KEY, theme);
+    try { localStorage.setItem(THEME_KEY, theme); } catch (_) {}
     const btn = document.getElementById('theme-toggle');
     if (btn) {
-      btn.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
-      btn.textContent = theme === 'dark' ? 'LIGHT' : 'DARK';
+      const isDark = theme === 'dark';
+      const lang = document.documentElement.lang || 'en';
+      btn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+      if (lang === 'tr') {
+        btn.textContent = isDark ? 'Açık' : 'Koyu';
+        btn.setAttribute('aria-label', isDark ? 'Açık temaya geç' : 'Koyu temaya geç');
+      } else {
+        btn.textContent = isDark ? 'Light' : 'Dark';
+        btn.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
+      }
     }
   }
 
   // 2. Language (EN / TR)
   function getPreferredLang() {
-    const saved = localStorage.getItem(LANG_KEY);
-    if (saved === 'en' || saved === 'tr') return saved;
+    try {
+      const saved = localStorage.getItem(LANG_KEY);
+      if (saved === 'en' || saved === 'tr') return saved;
+    } catch (_) {}
     return (navigator.language || 'en').toLowerCase().startsWith('tr') ? 'tr' : 'en';
   }
+
   function applyLang(lang) {
     document.documentElement.lang = lang;
-    localStorage.setItem(LANG_KEY, lang);
+    try { localStorage.setItem(LANG_KEY, lang); } catch (_) {}
+
     document.querySelectorAll('[data-en][data-tr]').forEach(function (el) {
       el.textContent = lang === 'tr' ? el.getAttribute('data-tr') : el.getAttribute('data-en');
     });
+    document.querySelectorAll('[data-placeholder-en][data-placeholder-tr]').forEach(function (el) {
+      el.setAttribute('placeholder', lang === 'tr' ? el.getAttribute('data-placeholder-tr') : el.getAttribute('data-placeholder-en'));
+    });
+
     const btn = document.getElementById('lang-toggle');
     if (btn) {
       btn.textContent = lang === 'tr' ? 'EN' : 'TR';
       btn.setAttribute('aria-label', lang === 'tr' ? 'Switch to English' : 'Türkçeye geç');
     }
+
+    // Refresh theme button label & catalog count in new language
+    applyTheme(document.documentElement.getAttribute('data-theme') || 'dark');
+    if (typeof window.__updateCatalogCount === 'function') {
+      window.__updateCatalogCount();
+    }
   }
 
-  // 3. Category filter (Home page — filters both featured & compact grids)
-  function initFilters() {
-    const buttons = document.querySelectorAll('.filter-btn[data-filter]');
-    const cards = document.querySelectorAll('[data-project-card][data-cat]');
-    if (!buttons.length || !cards.length) return;
-    buttons.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        const filter = btn.getAttribute('data-filter');
-        buttons.forEach(function (b) { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
-        btn.classList.add('active');
-        btn.setAttribute('aria-pressed', 'true');
-        cards.forEach(function (card) {
-          const cat = card.getAttribute('data-cat');
-          card.style.display = (filter === 'all' || cat === filter) ? '' : 'none';
-        });
+  // 3. Mobile navigation menu
+  function initMobileMenu() {
+    const toggle = document.getElementById('menu-toggle');
+    const nav = document.getElementById('primary-nav');
+    if (!toggle || !nav) return;
+
+    toggle.addEventListener('click', function () {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+
+    nav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
       });
     });
   }
 
-  // 4. Enhanced Lightbox with Next/Prev + Keyboard Navigation
+  // 4. Live Search + Category + Technology Filters (Home catalog)
+  function initCatalogFilters() {
+    const searchInput = document.getElementById('project-search');
+    const catButtons = document.querySelectorAll('.filter-btn[data-cat-filter]');
+    const techButtons = document.querySelectorAll('.filter-btn[data-tech-filter]');
+    const cards = Array.prototype.slice.call(document.querySelectorAll('.catalog-card[data-cat]'));
+    const countEl = document.getElementById('catalog-count');
+    const emptyEl = document.getElementById('catalog-empty');
+    const resetBtn = document.getElementById('catalog-reset');
+
+    if (!cards.length) return;
+
+    let activeCat = 'all';
+    let activeTech = 'all';
+    let query = '';
+
+    function normalize(str) {
+      return (str || '').toLocaleLowerCase('tr-TR').trim();
+    }
+
+    function update() {
+      const q = normalize(query);
+      let visible = 0;
+
+      cards.forEach(function (card) {
+        const cat = card.getAttribute('data-cat') || '';
+        const tech = card.getAttribute('data-tech') || '';
+        const hay = normalize(card.getAttribute('data-search') || card.textContent);
+
+        const matchCat = activeCat === 'all' || cat === activeCat;
+        const matchTech = activeTech === 'all' || tech === activeTech;
+        const matchQuery = !q || hay.indexOf(q) !== -1;
+
+        const show = matchCat && matchTech && matchQuery;
+        card.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+
+      if (countEl) {
+        const lang = document.documentElement.lang || 'en';
+        countEl.textContent = lang === 'tr'
+          ? (visible + ' / ' + cards.length + ' proje')
+          : (visible + ' of ' + cards.length + ' projects');
+      }
+      if (emptyEl) {
+        emptyEl.classList.toggle('visible', visible === 0);
+      }
+    }
+
+    window.__updateCatalogCount = update;
+
+    catButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeCat = btn.getAttribute('data-cat-filter') || 'all';
+        catButtons.forEach(function (b) {
+          const isMe = b === btn;
+          b.classList.toggle('active', isMe);
+          b.setAttribute('aria-pressed', isMe ? 'true' : 'false');
+        });
+        update();
+      });
+    });
+
+    techButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeTech = btn.getAttribute('data-tech-filter') || 'all';
+        techButtons.forEach(function (b) {
+          const isMe = b === btn;
+          b.classList.toggle('active', isMe);
+          b.setAttribute('aria-pressed', isMe ? 'true' : 'false');
+        });
+        update();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', function () {
+        query = searchInput.value;
+        update();
+      });
+    }
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        activeCat = 'all';
+        activeTech = 'all';
+        query = '';
+        if (searchInput) searchInput.value = '';
+        catButtons.forEach(function (b) {
+          const isAll = b.getAttribute('data-cat-filter') === 'all';
+          b.classList.toggle('active', isAll);
+          b.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+        });
+        techButtons.forEach(function (b) {
+          const isAll = b.getAttribute('data-tech-filter') === 'all';
+          b.classList.toggle('active', isAll);
+          b.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+        });
+        update();
+        if (searchInput) searchInput.focus();
+      });
+    }
+
+    update();
+  }
+
+  // 5. Lightbox for Detail Pages (Keyboard + Next/Prev)
   function initLightbox() {
     const imgs = Array.prototype.slice.call(document.querySelectorAll('.shot-card img'));
     if (!imgs.length) return;
@@ -112,55 +241,7 @@
     });
   }
 
-  // 5. Progressive GitHub Release API Sync (graceful static fallback)
-  function syncGitHubReleases() {
-    const nodes = document.querySelectorAll('[data-gh-repo]');
-    if (!nodes.length || typeof fetch !== 'function') return;
-
-    const repoMap = {};
-    nodes.forEach(function (el) {
-      const repo = el.getAttribute('data-gh-repo');
-      if (!repoMap[repo]) repoMap[repo] = [];
-      repoMap[repo].push(el);
-    });
-
-    Object.keys(repoMap).forEach(function (repo) {
-      const cacheKey = GH_CACHE_PREFIX + repo;
-      try {
-        const cachedRaw = localStorage.getItem(cacheKey);
-        if (cachedRaw) {
-          const cached = JSON.parse(cachedRaw);
-          if (cached && cached.tag && (Date.now() - cached.ts) < GH_CACHE_TTL_MS) {
-            applyReleaseData(repoMap[repo], cached.tag, cached.url);
-            return;
-          }
-        }
-      } catch (_) {}
-
-      fetch('https://api.github.com/repos/' + repo + '/releases/latest', {
-        headers: { 'Accept': 'application/vnd.github+json' }
-      })
-        .then(function (res) { return res.ok ? res.json() : null; })
-        .then(function (data) {
-          if (!data || !data.tag_name) return;
-          const tag = data.tag_name;
-          const url = data.html_url || ('https://github.com/' + repo + '/releases');
-          try {
-            localStorage.setItem(cacheKey, JSON.stringify({ tag: tag, url: url, ts: Date.now() }));
-          } catch (_) {}
-          applyReleaseData(repoMap[repo], tag, url);
-        })
-        .catch(function () {});
-    });
-  }
-
-  function applyReleaseData(elements, tag, url) {
-    elements.forEach(function (el) {
-      if (el.hasAttribute('data-gh-version')) el.textContent = tag;
-      if (el.hasAttribute('data-gh-release-link') && url) el.setAttribute('href', url);
-    });
-  }
-
+  // Initialize
   applyTheme(getPreferredTheme());
   applyLang(getPreferredLang());
 
@@ -177,7 +258,7 @@
     });
   }
 
-  initFilters();
+  initMobileMenu();
+  initCatalogFilters();
   initLightbox();
-  syncGitHubReleases();
 })();

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ModelBench (v1.1.1) — Zafer Altun</title>
+  <meta name="description" content="Local LLM benchmark &amp; blind arena: streaming TTFT, P50/P95/P99 token latency, GPU temp/VRAM/RAM guardrails, Elo duels and JSON/Python/Turkish format checks.">
+  <meta property="og:title" content="ModelBench (v1.1.1) — Open-Source Project by Zafer Altun">
+  <meta property="og:description" content="Local LLM benchmark &amp; blind arena: streaming TTFT, P50/P95/P99 token latency, GPU temp/VRAM/RAM guardrails, Elo duels and JSON/Python/Turkish format checks.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://zaferaltun05.github.io/projects/model-bench.html">
+  <meta property="og:image" content="https://zaferaltun05.github.io/assets/screenshots/model-bench/modelbench-dark-en.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://zaferaltun05.github.io/projects/model-bench.html">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    :root { --proj-accent: hsl(78, 62%, 34%); --proj-soft: hsla(78, 62%, 34%, 0.12); }
+    [data-theme="dark"] { --proj-accent: hsl(78, 74%, 64%); --proj-soft: hsla(78, 74%, 64%, 0.16); }
+    [data-theme="dark"] .btn-proj { color: #0a100d; font-weight: 700; }
+    [data-theme="dark"] .btn-proj:hover { color: #0a100d; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content" data-tr="İçeriğe geç">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">ZA</span>
+        <span>Zafer Altun</span>
+      </a>
+      <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html#featured" data-en="Featured" data-tr="Öne Çıkanlar">Featured</a>
+        <a href="../index.html#catalog" data-en="All Projects (21)" data-tr="Tüm Projeler (21)">All Projects (21)</a>
+        <a href="../index.html#inside-mihenk" data-en="Inside Mihenk" data-tr="Mihenk">Inside Mihenk</a>
+        <a href="../index.html#skills" data-en="Stack" data-tr="Yetenekler">Stack</a>
+        <a href="../index.html#contact" data-en="Contact" data-tr="İletişim">Contact</a>
+      </nav>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language">TR</button>
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-pressed="true" aria-label="Toggle color theme">Light</button>
+        <button id="menu-toggle" class="ctrl-btn menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu" data-en="Menu" data-tr="Menü">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
+      <span aria-hidden="true">/</span>
+      <a href="../index.html#catalog" data-en="Projects" data-tr="Projeler">Projects</a>
+      <span aria-hidden="true">/</span>
+      <span>model-bench</span>
+    </nav>
+
+    <section class="surface detail-aura">
+      <span class="sec-eyebrow" style="color:var(--proj-accent)" data-en="AI &amp; Docs" data-tr="Yapay Zekâ ve Belgeler">AI &amp; Docs</span>
+      <h1 class="detail-title">ModelBench</h1>
+      <p class="detail-lead" data-en="Local LLM benchmark &amp; blind arena: streaming TTFT, P50/P95/P99 token latency, GPU temp/VRAM/RAM guardrails, Elo duels and JSON/Python/Turkish format checks." data-tr="Yerel LLM performans ve kör düello aracı: ilk token süresi, P50/P95/P99 gecikme, GPU sıcaklık/VRAM/RAM sınırları, Elo ve JSON/Python/Türkçe biçim denetimleri.">Local LLM benchmark &amp; blind arena: streaming TTFT, P50/P95/P99 token latency, GPU temp/VRAM/RAM guardrails, Elo duels and JSON/Python/Turkish format checks.</p>
+      <div class="hero-actions">
+        <a class="btn btn-proj" href="https://github.com/zaferaltun05/model-bench/releases/latest" target="_blank" rel="noopener" data-en="Download Latest Release" data-tr="Son Sürümü İndir">Download Latest Release</a>
+        <a class="btn" href="https://github.com/zaferaltun05/model-bench" target="_blank" rel="noopener" data-en="GitHub Source" data-tr="GitHub Kaynak Kodu">GitHub Source</a>
+        <a class="btn" href="https://github.com/zaferaltun05/model-bench/issues" target="_blank" rel="noopener" data-en="Report an Issue" data-tr="Sorun Bildir">Report an Issue</a>
+      </div>
+
+      <div class="detail-specs">
+        <div class="dspec"><span class="dspec-k" data-en="Version" data-tr="Sürüm">Version</span><span class="dspec-v">v1.1.1</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Platform" data-tr="Platform">Platform</span><span class="dspec-v">Python 3.11+ / Ollama &amp; OpenAI-compat</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Verified Tests" data-tr="Doğrulanmış Test">Verified Tests</span><span class="dspec-v" style="color:var(--ok)" data-en="83 unit + 40 UI pass" data-tr="83 birim + 40 arayüz geçti">83 unit + 40 UI pass</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Repository" data-tr="Depo">Repository</span><span class="dspec-v">model-bench</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="License" data-tr="Lisans">License</span><span class="dspec-v">MIT</span></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:16px">
+      <div class="sec-head">
+        <div>
+          <h2 data-en="Application Screenshots" data-tr="Uygulama Ekran Görüntüleri">Application Screenshots</h2>
+          <p class="sec-sub" data-en="Captured directly from the local build. Click any image for full-screen Lightbox preview (arrow keys and Esc supported)." data-tr="Doğrudan yerel derlemeden yakalanmıştır. Tam ekran Lightbox görünümü için görsele tıklayın (ok tuşları ve Esc desteklenir).">Captured directly from the local build. Click any image for full-screen Lightbox preview (arrow keys and Esc supported).</p>
+        </div>
+      </div>
+      <div class="detail-shots">
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/model-bench/modelbench-dark-en.png" alt="ModelBench — Real streaming runs on RTX 4060" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Real streaming runs on RTX 4060" data-tr="RTX 4060 üzerinde gerçek ölçümler">Real streaming runs on RTX 4060</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+        <figure class="surface interactive shot-card">
+          <div class="shot-stage"><div class="shot-frame"><img src="../assets/screenshots/model-bench/modelbench-light-tr.png" alt="ModelBench — Blind duel results (TR)" loading="lazy" decoding="async"></div></div>
+          <figcaption><span data-en="Blind duel results (TR)" data-tr="Kör düello sonucu (TR)">Blind duel results (TR)</span><span data-en="Click to zoom" data-tr="Büyütmek için tıklayın">Click to zoom</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:10px">
+      <div class="detail-bento">
+        <div class="surface panel-a">
+          <h3 data-en="Problem Solved" data-tr="Çözdüğü Sorun">Problem Solved</h3>
+          <p data-en="Public leaderboards rarely tell you how a quantised model actually streams, heats up or formats output on your own GPU." data-tr="Genel skor tabloları bir modelin kendi ekran kartınızda gerçekte nasıl aktığını, ısındığını veya biçim kurallarına uyduğunu göstermez.">Public leaderboards rarely tell you how a quantised model actually streams, heats up or formats output on your own GPU.</p>
+          <h3 data-en="Technical Architecture" data-tr="Teknik Mimari">Technical Architecture</h3>
+          <p data-en="Measures token timing directly on the SSE stream of Ollama or OpenAI-compatible local servers, enforces live temperature/VRAM/RAM stop limits and separates real model Elo from mock fixtures." data-tr="Ollama veya OpenAI uyumlu yerel sunucuların akışından doğrudan zamanlama ölçer; canlı sıcaklık/VRAM/RAM durdurma sınırları uygular ve gerçek model Elo tablosunu test düzeneğinden ayırır.">Measures token timing directly on the SSE stream of Ollama or OpenAI-compatible local servers, enforces live temperature/VRAM/RAM stop limits and separates real model Elo from mock fixtures.</p>
+          <h3 data-en="Runtime Requirements" data-tr="Çalışma Zamanı Gereksinimleri">Runtime Requirements</h3>
+          <p data-en="Python 3.11 or newer and a current browser. Runs locally without cloud services." data-tr="Python 3.11 veya üstü ve güncel bir tarayıcı. Bulut servisi olmadan yerel çalışır.">Python 3.11 or newer and a current browser. Runs locally without cloud services.</p>
+        </div>
+        <div class="surface panel-b">
+          <h3 data-en="Key Features" data-tr="Temel Özellikler">Key Features</h3>
+          <ul>
+              <li data-en="Streaming TTFT, inter-token P50/P95/P99, tokens/sec and cold vs warm load" data-tr="Akışta ilk token, token aralığı P50/P95/P99, token/sn ve soğuk/sıcak yükleme">Streaming TTFT, inter-token P50/P95/P99, tokens/sec and cold vs warm load</li>
+              <li data-en="Live GPU temperature, VRAM and RAM guardrails with automatic stop" data-tr="Ölçüm sırasında işleyen GPU sıcaklığı, VRAM ve RAM durdurma sınırları">Live GPU temperature, VRAM and RAM guardrails with automatic stop</li>
+              <li data-en="Blind side-by-side duels with Elo ranking and format checks (JSON, Python, Turkish)" data-tr="Kör düello, Elo sıralaması ve biçim denetimleri (JSON, Python, Türkçe)">Blind side-by-side duels with Elo ranking and format checks (JSON, Python, Turkish)</li>
+              <li data-en="Memory estimator plus Markdown, JSON and CSV export" data-tr="Bellek tahmini ve Markdown, JSON, CSV dışa aktarma">Memory estimator plus Markdown, JSON and CSV export</li>
+          </ul>
+          <h3 style="margin-top:22px" data-en="Technologies Used" data-tr="Kullanılan Teknolojiler">Technologies Used</h3>
+          <div class="stack-pills"><span class="stack-pill">Python</span><span class="stack-pill">SQLite</span><span class="stack-pill">Ollama</span><span class="stack-pill">nvidia-smi</span></div>
+          <div class="test-cmd-box">
+            <strong data-en="Verified test runs: " data-tr="Doğrulanmış test çalıştırmaları: ">Verified test runs: </strong>python -m pytest (83/83), ui-check.mjs (40/40 Edge &amp; Chrome); live RTX 4060 runs: qwen2.5:7b 50.4 tok/s, gemma4:12b 19.9 tok/s
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:6px">
+      <div class="notice-box">
+        <strong data-en="Known Limitations &amp; Integrity: " data-tr="Bilinen Sınırlamalar ve Bütünlük: ">Known Limitations &amp; Integrity: </strong>
+        <span data-en="GPU telemetry requires an NVIDIA card with nvidia-smi. Verified with Ollama on Windows (qwen2.5:7b 50.4 tok/s, gemma4:12b 19.9 tok/s); LM Studio, llama.cpp and AMD/Intel GPUs were not tested." data-tr="GPU ölçümü nvidia-smi bulunan NVIDIA kart ister. Windows&#x27;ta Ollama ile doğrulandı (qwen2.5:7b 50,4 tok/sn, gemma4:12b 19,9 tok/sn); LM Studio, llama.cpp ve AMD/Intel GPU denenmedi.">GPU telemetry requires an NVIDIA card with nvidia-smi. Verified with Ollama on Windows (qwen2.5:7b 50.4 tok/s, gemma4:12b 19.9 tok/s); LM Studio, llama.cpp and AMD/Intel GPUs were not tested.</span>
+        <span data-en=" Verify release downloads against SHA256SUMS.txt." data-tr=" Sürüm indirmelerini SHA256SUMS.txt ile doğrulayın."> Verify release downloads against SHA256SUMS.txt.</span>
+      </div>
+
+      <nav class="pager-nav" aria-label="Project navigation">
+        <a class="btn" href="doc-mind.html">&larr; DocMind</a>
+        <a class="btn" href="../index.html#catalog" data-en="All projects" data-tr="Tüm projeler">All projects</a>
+        <a class="btn" href="agent-deck.html">AgentDeck &rarr;</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Zafer Sezer Altun &middot; MIT License</span>
+        <div class="footer-links">
+          <a href="https://github.com/zaferaltun05/model-bench" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/zaferaltun05/model-bench/releases/latest" target="_blank" rel="noopener" data-en="Releases" data-tr="Sürümler">Releases</a>
+          <a href="../index.html" data-en="Portfolio" data-tr="Portföy">Portfolio</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>
