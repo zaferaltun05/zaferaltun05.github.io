@@ -101,7 +101,8 @@
     let query = '';
 
     function normalize(str) {
-      return (str || '').toLocaleLowerCase('tr-TR').trim();
+      // "IT" and "it" must match, and so must "İ", "I" and "ı".
+      return (str || '').toLocaleLowerCase('tr-TR').replace(/ı/g, 'i').trim();
     }
 
     function update() {

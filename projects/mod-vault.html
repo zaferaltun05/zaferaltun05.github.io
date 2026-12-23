@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ModVault (v1.0.0) — Zafer Altun</title>
+  <title>ModVault (v1.1.0) — Zafer Altun</title>
   <meta name="description" content="Offline deterministic game mod manager with Zip Slip/bomb protection, file conflict resolution, vanilla SHA-256 backup and shareable profiles.">
-  <meta property="og:title" content="ModVault (v1.0.0) — Open-Source Project by Zafer Altun">
+  <meta property="og:title" content="ModVault (v1.1.0) — Open-Source Project by Zafer Altun">
   <meta property="og:description" content="Offline deterministic game mod manager with Zip Slip/bomb protection, file conflict resolution, vanilla SHA-256 backup and shareable profiles.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://zaferaltun05.github.io/projects/mod-vault.html">
   <meta property="og:image" content="https://zaferaltun05.github.io/assets/screenshots/mod-vault/modvault-dark-en.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://zaferaltun05.github.io/projects/mod-vault.html">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/style.css">
   <style>
     :root { --proj-accent: hsl(14, 62%, 34%); --proj-soft: hsla(14, 62%, 34%, 0.12); }
@@ -64,9 +65,9 @@
       </div>
 
       <div class="detail-specs">
-        <div class="dspec"><span class="dspec-k" data-en="Version" data-tr="Sürüm">Version</span><span class="dspec-v">v1.0.0</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Version" data-tr="Sürüm">Version</span><span class="dspec-v">v1.1.0</span></div>
         <div class="dspec"><span class="dspec-k" data-en="Platform" data-tr="Platform">Platform</span><span class="dspec-v">Windows 10/11 x64</span></div>
-        <div class="dspec"><span class="dspec-k" data-en="Verified Tests" data-tr="Doğrulanmış Test">Verified Tests</span><span class="dspec-v" style="color:var(--ok)" data-en="3 integration + smoke pass" data-tr="3 entegrasyon + smoke geçti">3 integration + smoke pass</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Verified Tests" data-tr="Doğrulanmış Test">Verified Tests</span><span class="dspec-v" style="color:var(--ok)" data-en="125 unit + 24 UI checks" data-tr="125 birim + 24 arayüz denetimi">125 unit + 24 UI checks</span></div>
         <div class="dspec"><span class="dspec-k" data-en="Repository" data-tr="Depo">Repository</span><span class="dspec-v">mod-vault</span></div>
         <div class="dspec"><span class="dspec-k" data-en="License" data-tr="Lisans">License</span><span class="dspec-v">MIT</span></div>
       </div>
@@ -111,12 +112,12 @@
               <li data-en="Deterministic load order with dependency and incompatibility checks" data-tr="Bağımlılık ve uyumsuzluk denetimli belirleyici yükleme sırası">Deterministic load order with dependency and incompatibility checks</li>
               <li data-en="Per-file conflict viewer showing which mod wins" data-tr="Her dosyada hangi modun geçerli olduğunu gösteren çakışma görünümü">Per-file conflict viewer showing which mod wins</li>
               <li data-en="SHA-256 vanilla backup and one-click full restoration" data-tr="SHA-256 vanilla yedekleme ve tek tıkla tam geri yükleme">SHA-256 vanilla backup and one-click full restoration</li>
-              <li data-en="Shareable .mvprofile.json manifests and hardened 127.0.0.1 UI" data-tr="Paylaşılabilir .mvprofile.json manifestleri ve sertleştirilmiş 127.0.0.1 arayüz">Shareable .mvprofile.json manifests and hardened 127.0.0.1 UI</li>
+              <li data-en="Shareable .mvpack profiles with order, rules and choices, but no mod files" data-tr="Sıra, kural ve seçimleri taşıyan, mod dosyası içermeyen paylaşılabilir .mvpack profilleri">Shareable .mvpack profiles with order, rules and choices, but no mod files</li>
           </ul>
           <h3 style="margin-top:22px" data-en="Technologies Used" data-tr="Kullanılan Teknolojiler">Technologies Used</h3>
           <div class="stack-pills"><span class="stack-pill">C# / .NET 10</span><span class="stack-pill">SQLite WAL</span><span class="stack-pill">SHA-256</span><span class="stack-pill">SafeZipExtractor</span></div>
           <div class="test-cmd-box">
-            <strong data-en="Verified test runs: " data-tr="Doğrulanmış test çalıştırmaları: ">Verified test runs: </strong>dotnet test -c Release (3/3 isolated Zip Slip/conflict/rollback/security), package.ps1 -SmokeTest (--self-check PASS)
+            <strong data-en="Verified test runs: " data-tr="Doğrulanmış test çalıştırmaları: ">Verified test runs: </strong>dotnet test -c Release (125/125), node scripts/ui-e2e.mjs (24 checks), package.ps1 -SmokeTest
           </div>
         </div>
       </div>

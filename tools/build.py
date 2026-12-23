@@ -157,7 +157,7 @@ def build_index() -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zafer Altun — Open-Source Systems, AI &amp; Desktop Engineering Portfolio</title>
-  <meta name="description" content="Zafer Sezer Altun — {total_projects} MIT-licensed local-first open-source tools across C#/.NET, TypeScript, Python and Rust with {total_core_tests:,}+ verified automated tests.">
+  <meta name="description" content="Zafer Sezer Altun — {total_projects} MIT-licensed local-first open-source tools across C#/.NET, TypeScript, Python and Rust with {total_core_tests:,} verified automated tests.">
   <meta property="og:title" content="Zafer Altun — Open-Source Engineering Portfolio ({total_projects} Projects)">
   <meta property="og:description" content="Local-first desktop, IT, AI, network and media tools built in C#/.NET 10, TypeScript, Python and Rust. Real screenshots, verified tests and SHA-256 releases.">
   <meta property="og:type" content="website">
@@ -165,6 +165,7 @@ def build_index() -> str:
   <meta property="og:image" content="{SITE_URL}/assets/screenshots/agent-deck/tower-dark-en.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="{SITE_URL}/">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -183,7 +184,7 @@ def build_index() -> str:
             </div>
             <h1 class="hero-name">Zafer Altun</h1>
             <p class="hero-role" data-en="Local-first desktop utilities, network labs, AI workbenches and creator tools" data-tr="Yerel çalışan masaüstü araçları, ağ laboratuvarları, yapay zekâ ve üretim uygulamaları">Local-first desktop utilities, network labs, AI workbenches and creator tools</p>
-            <p class="hero-lead" data-en="I build MIT-licensed, offline-capable software in C# / .NET 10, TypeScript, Python and Rust. Every published project ships with automated unit and UI tests, SHA-256 checksums, bilingual EN/TR interfaces and explicit notes on what was and was not tested." data-tr="C# / .NET 10, TypeScript, Python ve Rust ile MIT lisanslı, çevrimdışı çalışabilen yazılımlar geliştiriyorum. Yayınlanan her proje otomatik birim ve arayüz testleri, SHA-256 doğrulaması, EN/TR arayüz ve nelerin denenip nelerin denenmediğine dair açık notlar içerir.">I build MIT-licensed, offline-capable software in C# / .NET 10, TypeScript, Python and Rust. Every published project ships with automated unit and UI tests, SHA-256 checksums, bilingual EN/TR interfaces and explicit notes on what was and was not tested.</p>
+            <p class="hero-lead" data-en="I build MIT-licensed, offline-capable software in C# / .NET 10, TypeScript, Python and Rust. The 18 new projects ship with automated tests, SHA-256 checksums, bilingual EN/TR interfaces and explicit notes on what was and was not tested." data-tr="C# / .NET 10, TypeScript, Python ve Rust ile MIT lisanslı, çevrimdışı çalışabilen yazılımlar geliştiriyorum. Yeni 18 proje otomatik testler, SHA-256 doğrulaması, EN/TR arayüz ve nelerin denenip nelerin denenmediğine dair açık notlar içerir.">I build MIT-licensed, offline-capable software in C# / .NET 10, TypeScript, Python and Rust. The 18 new projects ship with automated tests, SHA-256 checksums, bilingual EN/TR interfaces and explicit notes on what was and was not tested.</p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="#featured" data-en="Explore featured projects" data-tr="Öne çıkan projeleri incele">Explore featured projects</a>
               <a class="btn" href="#catalog" data-en="Browse all {total_projects} projects" data-tr="Tüm {total_projects} projeye göz at">Browse all {total_projects} projects</a>
@@ -198,8 +199,8 @@ def build_index() -> str:
               <span class="metric-lbl" data-en="MIT Open-Source Projects" data-tr="MIT Açık Kaynak Proje">MIT Open-Source Projects</span>
             </div>
             <div class="metric-box">
-              <span class="metric-val">{total_core_tests:,}+</span>
-              <span class="metric-lbl" data-en="Verified Core &amp; UI Tests" data-tr="Doğrulanmış Otomatik Test">Verified Core &amp; UI Tests</span>
+              <span class="metric-val">{total_core_tests:,}</span>
+              <span class="metric-lbl" data-en="Automated Unit &amp; Integration Tests" data-tr="Otomatik Birim ve Entegrasyon Testi">Automated Unit &amp; Integration Tests</span>
             </div>
             <div class="metric-box">
               <span class="metric-val">4</span>
@@ -389,8 +390,8 @@ def build_index() -> str:
 
           <div class="surface skill-tile">
             <h3 data-en="Transparent AI-Assisted Process" data-tr="Şeffaf Yapay Zekâ Destekli Süreç">Transparent AI-Assisted Process</h3>
-            <p data-en="These projects are built through a structured engineering workflow combining human product direction, architecture decisions and independent cross-agent review." data-tr="Bu projeler; insan ürün yönlendirmesi, mimari kararlar ve bağımsız çapraz denetimi birleştiren disiplinli bir mühendislik süreciyle geliştirildi.">These projects are built through a structured engineering workflow combining human product direction, architecture decisions and independent cross-agent review.</p>
-            <p data-en="Every repository ships with automated tests, SHA-256 checksums, zero telemetry and explicit KNOWN_LIMITATIONS notes documenting what was not tested on physical hardware." data-tr="Her depo otomatik testler, SHA-256 doğrulama özetleri, sıfır telemetri ve fiziksel donanımda denenmeyen kısımları açıkça belirten KNOWN_LIMITATIONS notları içerir.">Every repository ships with automated tests, SHA-256 checksums, zero telemetry and explicit KNOWN_LIMITATIONS notes documenting what was not tested on physical hardware.</p>
+            <p data-en="These projects are written with AI coding agents (Claude Code and Antigravity) under human direction. Agents also reviewed each other&#x27;s work." data-tr="Bu projeler, insan yönlendirmesiyle yapay zekâ kodlama ajanları (Claude Code ve Antigravity) kullanılarak yazıldı. Ajanlar birbirinin işini de denetledi.">These projects are written with AI coding agents (Claude Code and Antigravity) under human direction. Agents also reviewed each other&#x27;s work.</p>
+            <p data-en="The new projects have automated tests, SHA-256 checksums, no telemetry and a list of known limits that says what was not tested. The programs are not code-signed." data-tr="Yeni projelerde otomatik testler, SHA-256 özetleri ve nelerin denenmediğini söyleyen bir sınırlar listesi vardır; telemetri yoktur. Programlar kod imzalı değildir.">The new projects have automated tests, SHA-256 checksums, no telemetry and a list of known limits that says what was not tested. The programs are not code-signed.</p>
           </div>
         </div>
       </div>
@@ -469,6 +470,7 @@ def build_detail_page(idx: int, p: dict) -> str:
   <meta property="og:image" content="{og_img}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="{SITE_URL}/projects/{slug}.html">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/style.css">
   <style>
     :root {{ --proj-accent: hsl({hue}, 62%, 34%); --proj-soft: hsla({hue}, 62%, 34%, 0.12); }}

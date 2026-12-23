@@ -12,6 +12,7 @@
   <meta property="og:image" content="https://zaferaltun05.github.io/assets/screenshots/deploy-pilot/release-dark-en.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://zaferaltun05.github.io/projects/deploy-pilot.html">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/style.css">
   <style>
     :root { --proj-accent: hsl(224, 62%, 34%); --proj-soft: hsla(224, 62%, 34%, 0.12); }
@@ -66,7 +67,7 @@
       <div class="detail-specs">
         <div class="dspec"><span class="dspec-k" data-en="Version" data-tr="Sürüm">Version</span><span class="dspec-v">v1.0.0</span></div>
         <div class="dspec"><span class="dspec-k" data-en="Platform" data-tr="Platform">Platform</span><span class="dspec-v">Node.js 22.18+ / SSH</span></div>
-        <div class="dspec"><span class="dspec-k" data-en="Verified Tests" data-tr="Doğrulanmış Test">Verified Tests</span><span class="dspec-v" style="color:var(--ok)" data-en="15 core (29 w/ SSH) + smoke" data-tr="15 çekirdek (29 SSH&#x27;li) + smoke">15 core (29 w/ SSH) + smoke</span></div>
+        <div class="dspec"><span class="dspec-k" data-en="Verified Tests" data-tr="Doğrulanmış Test">Verified Tests</span><span class="dspec-v" style="color:var(--ok)" data-en="29 unit + 11 UI + 4 Docker" data-tr="29 birim + 11 arayüz + 4 Docker">29 unit + 11 UI + 4 Docker</span></div>
         <div class="dspec"><span class="dspec-k" data-en="Repository" data-tr="Depo">Repository</span><span class="dspec-v">deploy-pilot</span></div>
         <div class="dspec"><span class="dspec-k" data-en="License" data-tr="Lisans">License</span><span class="dspec-v">MIT</span></div>
       </div>
@@ -116,7 +117,7 @@
           <h3 style="margin-top:22px" data-en="Technologies Used" data-tr="Kullanılan Teknolojiler">Technologies Used</h3>
           <div class="stack-pills"><span class="stack-pill">TypeScript</span><span class="stack-pill">Node.js</span><span class="stack-pill">SQLite</span><span class="stack-pill">SSH</span><span class="stack-pill">Docker Compose</span></div>
           <div class="test-cmd-box">
-            <strong data-en="Verified test runs: " data-tr="Doğrulanmış test çalıştırmaları: ">Verified test runs: </strong>npm test (15/15 non-SSH; 29/29 with asyncssh), npm run smoke (PASS)
+            <strong data-en="Verified test runs: " data-tr="Doğrulanmış test çalıştırmaları: ">Verified test runs: </strong>npm test (29/29), npm run test:browser (11/11), npm run test:docker (4/4, Linux CI), npm run smoke (PASS)
           </div>
         </div>
       </div>
@@ -125,7 +126,7 @@
     <section class="section" style="padding-top:6px">
       <div class="notice-box">
         <strong data-en="Known Limitations &amp; Integrity: " data-tr="Bilinen Sınırlamalar ve Bütünlük: ">Known Limitations &amp; Integrity: </strong>
-        <span data-en="Tested against a real local SSH server and a mock Docker script, not a production Docker daemon or remote VPS. Always verify on staging first." data-tr="Yerel gerçek SSH sunucusu ve Docker yerine geçen betikle sınandı; gerçek Docker motoru veya uzak sunucuda denenmedi. Önce test sunucusunda deneyin.">Tested against a real local SSH server and a mock Docker script, not a production Docker daemon or remote VPS. Always verify on staging first.</span>
+        <span data-en="The CI deploys to a real Docker engine behind a real SSH server, but on one machine and with a small test application. Not tried on a remote server; use a staging server first." data-tr="CI, gerçek bir SSH sunucusunun arkasındaki gerçek Docker motoruna yayın yapar; ancak tek makinede ve küçük bir deneme uygulamasıyla. Uzak sunucuda denenmedi; önce test sunucusunda deneyin.">The CI deploys to a real Docker engine behind a real SSH server, but on one machine and with a small test application. Not tried on a remote server; use a staging server first.</span>
         <span data-en=" Verify release downloads against SHA256SUMS.txt." data-tr=" Sürüm indirmelerini SHA256SUMS.txt ile doğrulayın."> Verify release downloads against SHA256SUMS.txt.</span>
       </div>
 
